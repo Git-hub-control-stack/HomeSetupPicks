@@ -18,7 +18,7 @@ Read yourself honestly. "My laptop is fine, it just gets warm and I am on calls"
 
 ### 1. KLIM Ultimate RGB Laptop Cooling Pad - Best for a Quiet Home Office
 
-**HSP Score: 8.9 / 10** - The home-office default: one big, slow fan that cools without a sound you notice.
+**HSP Score: 8.9 / 10** - The home-office default: one big fan, for a laptop that runs warm rather than hot.
 
 Scorecard: Capability 8.5/10 - Versatility 8.5/10 - Build 8.5/10 - Value 8.5/10 - Fit 9.8/10
 
@@ -93,7 +93,7 @@ This is the one for the laptop that gets so hot it slows itself down. Instead of
 
 ## Quick verdict
 
-Pick by the laptop in front of you, not by the longest feature list. Warm laptop, lots of calls, quiet is everything? The **[KLIM Ultimate RGB Laptop Cooling Pad](https://www.amazon.co.uk/dp/B07NNQXTQT?linkCode=ll2&tag=homesetuppicks-21)** moves air with one big slow fan and almost no noise. A machine that works properly hard, where you would rather not lose a USB port or most of your quiet? The **[KLIM Wind Laptop Cooling Pad](https://www.amazon.co.uk/dp/B019IU5HI2?linkCode=ll2&tag=homesetuppicks-21)** is the all-rounder for most desks. A big laptop that actually throttles? The **[IETS GT500 Turbo-Fan Laptop Cooling Pad](https://www.amazon.co.uk/dp/B09D6J56NS?linkCode=ll2&tag=homesetuppicks-21)** blows the hardest, as long as you can live with the noise at full speed. If you are not sure a pad is even the right fix, our [laptop stand and cooling explainer](laptop-stand-cooling-explained.html) walks through what a stand does versus what a pad does, and our [best laptop stand guide](best-laptop-stand-uk.html) covers the passive, fanless option if posture rather than heat is your real problem.
+Pick by the laptop in front of you, not by the longest feature list. Warm laptop, lots of calls, quiet is everything? The **[KLIM Ultimate RGB Laptop Cooling Pad](https://www.amazon.co.uk/dp/B07NNQXTQT?linkCode=ll2&tag=homesetuppicks-21)** moves air with a single large fan. A machine that works properly hard, where you would rather not lose a USB port or most of your quiet? The **[KLIM Wind Laptop Cooling Pad](https://www.amazon.co.uk/dp/B019IU5HI2?linkCode=ll2&tag=homesetuppicks-21)** is the all-rounder for most desks. A big laptop that actually throttles? The **[IETS GT500 Turbo-Fan Laptop Cooling Pad](https://www.amazon.co.uk/dp/B09D6J56NS?linkCode=ll2&tag=homesetuppicks-21)** blows the hardest, as long as you can live with the noise at full speed. If you are not sure a pad is even the right fix, our [laptop stand and cooling explainer](laptop-stand-cooling-explained.html) walks through what a stand does versus what a pad does, and our [best laptop stand guide](best-laptop-stand-uk.html) covers the passive, fanless option if posture rather than heat is your real problem.
 
 ## How noise and airflow trade off
 
