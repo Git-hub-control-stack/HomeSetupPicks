@@ -6,21 +6,21 @@ Two monitors change the maths. A single arm only has to balance one screen over 
 
 ### 1. BONTEC Gas Spring Dual Monitor Stand (13-32in, 9kg per arm, VESA 75/100) - Best Overall
 
-**HSP Score: 9.2 / 10** - Gas-spring arms, 9kg each, both VESA patterns, 13 to 32 inch. The sensible default.
+**HSP Score: 9.2 / 10** - Gas-spring arms, 9kg load rating, both VESA patterns, 13 to 32 inch. The sensible default.
 
 Scorecard: Capability 9.8/10 - Versatility 9.4/10 - Build 8.0/10 - Value 8.9/10 - Fit 9.4/10
 
-Fit for this guide: The gas-spring default for two everyday screens, smooth to reposition and rated to nine kilograms on each arm.
+Fit for this guide: The gas-spring default for two everyday screens, rated to nine kilograms.
 
-This is the one to reach for first because it fits the two-screen setup most people actually have: a pair of 24 to 27 inch panels, with the headroom to take a 32 inch screen if one of them is larger. Its listing rates each arm to 9kg and takes both VESA patterns (75x75 and 100x100), on a C-clamp or a grommet mount, so it suits the monitor you own and the desk you own. The gas spring is the reason it leads over the budget pick: you nudge a screen up, down or into portrait and it stays put, rather than needing a tool and a re-tighten each time you change seats. Tilt, swivel and a full 360-degree rotation are listed on each head. The number to check first is that 9kg per-arm rating against your heavier monitor, stand excluded.
+This is the one to reach for first because it fits the two-screen setup most people actually have: a pair of 24 to 27 inch panels, with the headroom to take a 32 inch screen if one of them is larger. Its listing gives a "9KG Max Load" and takes both VESA patterns (75x75 and 100x100), on a C-clamp or a grommet mount, so it suits the monitor you own and the desk you own. The gas spring arms named in its listing are the reason it leads over the budget pick. Tilt, swivel and a full 360-degree rotation are listed on each head. The number to check first is that 9kg figure against your heavier monitor, stand excluded.
 
 **Pros**
-- ✓ 9kg per arm with both VESA patterns, the two figures that decide fit for each screen
-- ✓ Gas spring holds position after a one-handed nudge, no tool needed to re-level
+- ✓ A 9kg load rating with both VESA patterns, the two figures to check against your monitors
+- ✓ Adjustable gas spring arms over a 13 to 32 inch range, the widest here
 - ✓ C-clamp and grommet mounting both listed, so an awkward desk edge has a fallback
 
 **Cons**
-- ✗ A heavy 32in panel sits near the 9kg per-arm ceiling, with little headroom left
+- ✗ A heavy 32in panel sits near the 9kg ceiling, with little headroom left
 - ✗ Publishes no warranty figure we could verify, unlike the premium pick's decade
 
 **Who it's for:** Anyone putting two ordinary screens at eye level and wanting to reposition them without tools.
@@ -38,7 +38,7 @@ Scorecard: Capability 9.4/10 - Versatility 9.4/10 - Build 8.0/10 - Value 8.9/10 
 
 Fit for this guide: The spend-less route for two ordinary monitors, full-motion arms that each carry up to ten kilograms.
 
-The honest budget case: if your two screens are a common size and your desk has a normal edge, this steel mount does the job that matters, which is to get both panels off their factory stands and up to a shared eye level. Each arm is rated to 10kg over 13 to 27 inch screens, with both VESA patterns and a choice of C-clamp or grommet, and the heads tilt, swivel and rotate through 360 degrees with height adjustment up to 430mm. The trade against the overall pick is the movement: these are full-motion friction arms, not gas spring, so you loosen, move and retighten rather than nudging a balanced screen by hand. For a setup you position once and leave, that is a fair saving rather than a real loss.
+If your two screens are 27 inches or smaller and your desk has a normal edge, this steel mount gets both panels off their factory stands and up to a shared eye level. Its listing gives a maximum of 10kg per arm over 13 to 27 inch screens, with both VESA patterns, a choice of C-clamp or grommet, full-motion arms with 360-degree rotation and height adjustment up to 430mm. Going by the two listings, the overall pick reaches 32 inch screens where this one stops at 27, and only the overall pick's listing names gas spring arms.
 
 **Pros**
 - ✓ 10kg per arm, the highest per-arm rating here, in steel over a 13 to 27 inch range
@@ -46,11 +46,11 @@ The honest budget case: if your two screens are a common size and your desk has 
 - ✓ Height adjusts up to 430mm, with tilt, swivel and full rotation on each head
 
 **Cons**
-- ✗ Friction arms, not gas spring, so repositioning means loosen, move and retighten
+- ✗ Its listing does not name gas spring arms, so pick the overall BONTEC if you want gas spring arms
 - ✗ Tops out at 27 inch per screen, so a 32 inch panel is outside its stated range
 
-**Who it's for:** Two everyday monitors, a normal desk edge, and a preference for spending less on a set-and-leave setup.
-**Who it's not for:** Anyone who reconfigures their screens daily, or runs a panel above 27 inches.
+**Who it's for:** Two everyday monitors up to 27 inches, a normal desk edge, and a preference for spending less.
+**Who it's not for:** Anyone who runs a panel above 27 inches.
 
 [Check price](https://www.amazon.co.uk/dp/B01MR397OH?linkCode=ll2&tag=homesetuppicks-21)
 
@@ -64,11 +64,10 @@ Scorecard: Capability 9.4/10 - Versatility 9.4/10 - Build 9.8/10 - Value 8.5/10 
 
 Fit for this guide: The buy-once pick for side-by-side screens, Constant Force arms and a ten-year warranty from Ergotron.
 
-The LX Dual is what you buy when the setup has to last and move smoothly for years rather than months. Ergotron rates it for two screens up to 27 inches each, across a published 3.2 to 9.1kg per-arm range, on a desk clamp or grommet, with two articulating arms on one pole so each screen pans, tilts and rotates on its own. Instead of a gas spring it uses Ergotron's Constant Force lift, which is the mechanism the 10-year warranty is really insuring; that warranty says more about the internals than any adjective could. The honest caveat is in the value score: a pair of ordinary monitors never loads this envelope or wears out a cheaper arm's joints inside its life, so you are paying for longevity you may not need.
+The LX Dual is the pick for a two-screen setup you want to buy once. Ergotron rates it for two screens up to 27 inches each, across a published 3.2 to 9.1kg per-arm range, and the kit holds a desk clamp mount, a grommet mount, two articulating arms and two extension brackets. Ergotron backs it with a 10-year warranty. The catch is that two ordinary monitors are well served by either BONTEC, so much of what the Ergotron adds is the warranty.
 
 **Pros**
 - ✓ Ergotron's 10-year warranty, the only verified warranty figure among these three
-- ✓ Constant Force lift instead of a gas cartridge, the part that longevity really rests on
 - ✓ Aluminium build on a single desk-clamp or grommet pole, so two screens take one mount point
 
 **Cons**
@@ -76,7 +75,7 @@ The LX Dual is what you buy when the setup has to last and move smoothly for yea
 - ✗ Built for screens up to 27 inches, so a larger panel wants a different Ergotron entirely
 
 **Who it's for:** Anyone who wants the dual mount bought once and forgotten, or runs the screens hard all day.
-**Who it's not for:** A pair of standard monitors on a budget - the overall pick covers that for far less.
+**Who it's not for:** A pair of standard monitors on a budget - either BONTEC pick covers that job.
 
 [Check price](https://www.amazon.co.uk/dp/B0036FQ23A?linkCode=ll2&tag=homesetuppicks-21)
 
@@ -84,7 +83,7 @@ The LX Dual is what you buy when the setup has to last and move smoothly for yea
 
 ## Quick verdict
 
-For most two-screen desks the **[BONTEC Gas Spring Dual Monitor Stand (13-32in, 9kg per arm, VESA 75/100)](https://www.amazon.co.uk/dp/B0DSKYHTRK?linkCode=ll2&tag=homesetuppicks-21)** is the dual arm to buy: a 9kg per-arm rating, both VESA patterns, and a gas spring that lets you reposition a screen by hand. The budget route asks one question first - do you set your screens once and leave them? If so, the **[BONTEC Dual Monitor Arm (13-27in, 10kg per arm, VESA 75/100)](https://www.amazon.co.uk/dp/B01MR397OH?linkCode=ll2&tag=homesetuppicks-21)** does the two-screen job in steel for less. And if you want the mount bought once with a decade-long warranty behind it, it's the **[Ergotron LX Dual Side-by-Side Arm (two screens to 27in, 3.2-9.1kg per arm)](https://www.amazon.co.uk/dp/B0036FQ23A?linkCode=ll2&tag=homesetuppicks-21)**.
+For most two-screen desks the **[BONTEC Gas Spring Dual Monitor Stand (13-32in, 9kg per arm, VESA 75/100)](https://www.amazon.co.uk/dp/B0DSKYHTRK?linkCode=ll2&tag=homesetuppicks-21)** is the dual arm to buy: a 9kg load rating, both VESA patterns, and adjustable gas spring arms. If both your screens are 27 inches or under, the **[BONTEC Dual Monitor Arm (13-27in, 10kg per arm, VESA 75/100)](https://www.amazon.co.uk/dp/B01MR397OH?linkCode=ll2&tag=homesetuppicks-21)** does the two-screen job on full-motion steel arms. And if you want the mount bought once with a decade-long warranty behind it, it's the **[Ergotron LX Dual Side-by-Side Arm (two screens to 27in, 3.2-9.1kg per arm)](https://www.amazon.co.uk/dp/B0036FQ23A?linkCode=ll2&tag=homesetuppicks-21)**.
 
 ## What a second screen adds to the maths
 
@@ -96,9 +95,17 @@ A dual arm is bought on the same ideas as a single arm, with one extra load on e
 
 Getting the two heights right is the same job as on a single screen: bring the top of each panel level with your eyes. Our [monitor height guide](monitor-height-explained.html) walks through the HSE rule, and a dual arm makes matching the two easy because you set each one by hand.
 
+## Laying out two screens side by side
+
+Two screens side by side take up a lot of desk width. A 27 inch widescreen panel is about 60 centimetres wide, so two of them edge to edge span around 120 centimetres, and each arm has to carry its screen's centre about half a screen width out from the pole. The size range on a listing is quoted per screen, so it does not on its own promise that two of the largest size will sit side by side with room between them. If you are near the top of the range, check how far each arm reaches, and confirm whether a listing's load figure is per arm or for both screens together before you match it to your monitors.
+
+Angling the pair in a shallow V brings the outer edges toward you, and that takes up more of the desk's depth than two flat screens do. Our guide to [how deep a home office desk should be](how-deep-should-a-home-office-desk-be.html) covers how much depth two screens want.
+
+If the two screens are different sizes, put the one you use most straight in front of you and the other to the side you glance at less. Stacking one screen above the other is a different job: a 27 inch panel is about 34 centimetres tall, so the upper screen sits well above seated eye level. None of the three listing titles here mentions stacking, so if you want one screen above the other, check that the listing says it can.
+
 ## How we chose
 
-Home Setup Picks is new, and we would rather be straight about method than imply long-term testing we have not done: these are spec-checked picks. We verified each product's live UK listing, read the published figures that matter for a two-screen mount - per-arm weight rating, screen-size range, VESA support, mount type, movement mechanism, warranty - and scored all three against the same rubric we use on every guide. Where a listing publishes less, the score reflects that rather than filling the gap with optimism, which is why the two BONTEC picks carry no warranty figure. No sponsored placements, and no prices or star ratings repeated here, because listings drift and you should check the live page.
+These are spec-checked picks: we have not mounted any of the three ourselves. We verified each product's live UK listing, read the published figures that matter for a two-screen mount - per-arm weight rating, screen-size range, VESA support, mount type, movement mechanism, warranty - and scored all three against the same rubric we use on every guide. Where a listing publishes less, the score reflects that rather than filling the gap with optimism, which is why the two BONTEC picks carry no warranty figure. No sponsored placements, and no prices or star ratings repeated here, because listings drift and you should check the live page.
 
 ## FAQ
 
@@ -109,7 +116,7 @@ A: Usually yes, as long as each screen sits inside the arm's stated size range a
 A: Each monitor just needs one of the patterns the arm supports (75x75 or 100x100 on these picks); the two screens do not have to match each other. Check the back of each monitor for the four-hole square, or search its model number plus "VESA". A screen with no holes needs its maker's adapter plate first.
 
 **Q: Does a two-screen setup need extra cable management?**
-A: A second screen adds another set of power and video cables across the desk, so a mount that routes them down the pole or crossbar keeps the clean-desk win. Our [desk mat and cable management guide](best-desk-mat-and-cable-management-uk.html) covers the rest of the run.
+A: A second screen adds another set of power and video cables across the desk, so check whether a mount's listing mentions cable routing down the pole, and plan on clips or a tray if it does not. Our [desk mat and cable management guide](best-desk-mat-and-cable-management-uk.html) covers the rest of the run.
 
 **Q: Will a dual arm fit my desk?**
 A: A dual clamp grips the same kind of edge a single arm needs, but it carries both screens together, so a flimsy or very thin top feels that combined load. Glass tops, very thick edges and spots over a support beam are the usual blockers; a grommet mount through a cable hole is the fallback where the listing includes one. Our [desk-fit guide](monitor-arm-desk-fit-explained.html) measures it properly.
