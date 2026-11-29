@@ -2,7 +2,7 @@ Hero images - source and licence record
 =========================================
 Pexels photos: https://www.pexels.com/license/ (free for commercial use, no attribution required).
 Owned photos: the editor's own product photographs. All cropped to 1200x630.
-Updated 2026-11-27 via fetch_heroes.py
+Updated 2026-11-29 via fetch_heroes.py
 
 accessories.jpg  Josh Sorenson  https://www.pexels.com/photo/black-flat-screen-computer-monitor-1714208/
 audio.jpg  Melike  B  https://www.pexels.com/photo/white-apple-airpods-on-macbook-10357008/
@@ -25,6 +25,7 @@ posts/best-speakerphone-for-work-calls-uk.jpg  Cedric Fauntleroy  https://www.pe
 posts/best-standing-desk-small-home-office-uk.jpg  LinkedIn Sales Navigator  https://www.pexels.com/photo/a-woman-wearing-a-blazer-using-a-smartphone-3867848/
 posts/best-under-desk-keyboard-tray-uk.jpg  Skylar Kang  https://www.pexels.com/photo/modern-workplace-with-computer-and-portable-radio-on-wooden-table-6368906/
 posts/best-usb-microphone-for-home-office-uk.jpg  Pexels  https://pixabay.com/photos/audio-microphone-1844798/ (Pixabay)
+posts/best-wall-mounted-folding-desk-uk.jpg  Max Vakhtbovych  https://www.pexels.com/photo/laptop-placed-on-table-near-lamp-in-room-6180728/
 posts/best-webcam-for-work-calls-uk.jpg  Aksa2011  https://pixabay.com/photos/camera-webcam-computer-internet-1219748/ (Pixabay)
 posts/best-wrist-rest-uk.jpg  Pew Nguyen  https://www.pexels.com/photo/colorful-mechanical-keyboard-on-wooden-desk-38094555/
 posts/corner-desk-vs-straight-desk.jpg  astralpixel  https://pixabay.com/photos/ai-generated-home-office-10522549/ (Pixabay)
