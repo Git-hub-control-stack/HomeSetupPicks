@@ -4,7 +4,7 @@ Two monitors change the maths. A single arm only has to balance one screen over 
 
 ## Top picks
 
-### 1. BONTEC Gas Spring Dual Monitor Stand (13-32in, 9kg per arm, VESA 75/100) - Best Overall
+### 1. BONTEC Gas Spring Dual Monitor Stand (13-32in, 9kg Max Load, VESA 75/100) - Best Overall
 
 **HSP Score: 9.2 / 10** - Gas-spring arms, 9kg load rating, both VESA patterns, 13 to 32 inch. The sensible default.
 
@@ -12,7 +12,7 @@ Scorecard: Capability 9.8/10 - Versatility 9.4/10 - Build 8.0/10 - Value 8.9/10 
 
 Fit for this guide: The gas-spring default for two everyday screens, rated to nine kilograms.
 
-This is the one to reach for first because it fits the two-screen setup most people actually have: a pair of 24 to 27 inch panels, with the headroom to take a 32 inch screen if one of them is larger. Its listing gives a "9KG Max Load" and takes both VESA patterns (75x75 and 100x100), on a C-clamp or a grommet mount, so it suits the monitor you own and the desk you own. The gas spring arms named in its listing are the reason it leads over the budget pick. Tilt, swivel and a full 360-degree rotation are listed on each head. The number to check first is that 9kg figure against your heavier monitor, stand excluded.
+This is the one to reach for first because it fits the two-screen setup most people actually have: a pair of 24 to 27 inch panels, with the headroom to take a 32 inch screen if one of them is larger. Its listing gives a "9KG Max Load" and takes both VESA patterns (75x75 and 100x100), on a C-clamp or a grommet mount, so it suits the monitor you own and the desk you own. The gas spring arms named in its listing are the reason it leads over the budget pick. Tilt, swivel and a full 360-degree rotation are listed on each head. Its title does not say whether that 9kg is per arm or for both screens together, so check it against the combined weight of your two monitors, stands excluded.
 
 **Pros**
 - ✓ A 9kg load rating with both VESA patterns, the two figures to check against your monitors
@@ -20,11 +20,11 @@ This is the one to reach for first because it fits the two-screen setup most peo
 - ✓ C-clamp and grommet mounting both listed, so an awkward desk edge has a fallback
 
 **Cons**
-- ✗ A heavy 32in panel sits near the 9kg ceiling, with little headroom left
+- ✗ If the 9kg covers both screens, a heavy 32in panel leaves little for the second one
 - ✗ Publishes no warranty figure we could verify, unlike the premium pick's decade
 
 **Who it's for:** Anyone putting two ordinary screens at eye level and wanting to reposition them without tools.
-**Who it's not for:** Owners of two heavy or very large panels, who should weigh each one and read the premium pick.
+**Who it's not for:** Owners of two heavy panels, who should weigh each one and read the premium pick.
 
 [Check price](https://www.amazon.co.uk/dp/B0DSKYHTRK?linkCode=ll2&tag=homesetuppicks-21)
 
@@ -41,7 +41,7 @@ Fit for this guide: The spend-less route for two ordinary monitors, full-motion 
 If your two screens are 27 inches or smaller and your desk has a normal edge, this steel mount gets both panels off their factory stands and up to a shared eye level. Its listing gives a maximum of 10kg per arm over 13 to 27 inch screens, with both VESA patterns, a choice of C-clamp or grommet, full-motion arms with 360-degree rotation and height adjustment up to 430mm. Going by the two listings, the overall pick reaches 32 inch screens where this one stops at 27, and only the overall pick's listing names gas spring arms.
 
 **Pros**
-- ✓ 10kg per arm, the highest per-arm rating here, in steel over a 13 to 27 inch range
+- ✓ 10kg per arm, the highest load figure here, in steel over a 13 to 27 inch range
 - ✓ Both VESA patterns and both mount types (C-clamp or grommet) listed
 - ✓ Height adjusts up to 430mm, with tilt, swivel and full rotation on each head
 
@@ -83,7 +83,7 @@ The LX Dual is the pick for a two-screen setup you want to buy once. Ergotron ra
 
 ## Quick verdict
 
-For most two-screen desks the **[BONTEC Gas Spring Dual Monitor Stand (13-32in, 9kg per arm, VESA 75/100)](https://www.amazon.co.uk/dp/B0DSKYHTRK?linkCode=ll2&tag=homesetuppicks-21)** is the dual arm to buy: a 9kg load rating, both VESA patterns, and adjustable gas spring arms. If both your screens are 27 inches or under, the **[BONTEC Dual Monitor Arm (13-27in, 10kg per arm, VESA 75/100)](https://www.amazon.co.uk/dp/B01MR397OH?linkCode=ll2&tag=homesetuppicks-21)** does the two-screen job on full-motion steel arms. And if you want the mount bought once with a decade-long warranty behind it, it's the **[Ergotron LX Dual Side-by-Side Arm (two screens to 27in, 3.2-9.1kg per arm)](https://www.amazon.co.uk/dp/B0036FQ23A?linkCode=ll2&tag=homesetuppicks-21)**.
+For most two-screen desks the **[BONTEC Gas Spring Dual Monitor Stand (13-32in, 9kg Max Load, VESA 75/100)](https://www.amazon.co.uk/dp/B0DSKYHTRK?linkCode=ll2&tag=homesetuppicks-21)** is the dual arm to buy: a 9kg load rating, both VESA patterns, and adjustable gas spring arms. If both your screens are 27 inches or under, the **[BONTEC Dual Monitor Arm (13-27in, 10kg per arm, VESA 75/100)](https://www.amazon.co.uk/dp/B01MR397OH?linkCode=ll2&tag=homesetuppicks-21)** does the two-screen job on full-motion steel arms. And if you want the mount bought once with a decade-long warranty behind it, it's the **[Ergotron LX Dual Side-by-Side Arm (two screens to 27in, 3.2-9.1kg per arm)](https://www.amazon.co.uk/dp/B0036FQ23A?linkCode=ll2&tag=homesetuppicks-21)**.
 
 ## What a second screen adds to the maths
 
@@ -105,12 +105,12 @@ If the two screens are different sizes, put the one you use most straight in fro
 
 ## How we chose
 
-These are spec-checked picks: we have not mounted any of the three ourselves. We verified each product's live UK listing, read the published figures that matter for a two-screen mount - per-arm weight rating, screen-size range, VESA support, mount type, movement mechanism, warranty - and scored all three against the same rubric we use on every guide. Where a listing publishes less, the score reflects that rather than filling the gap with optimism, which is why the two BONTEC picks carry no warranty figure. No sponsored placements, and no prices or star ratings repeated here, because listings drift and you should check the live page.
+These are spec-checked picks: we have not mounted any of the three ourselves. We verified each product's live UK listing, read the published figures that matter for a two-screen mount - weight rating, screen-size range, VESA support, mount type, movement mechanism, warranty - and scored all three against the same rubric we use on every guide. Where a listing publishes less, the score reflects that rather than filling the gap with optimism, which is why the two BONTEC picks carry no warranty figure. No sponsored placements, and no prices or star ratings repeated here, because listings drift and you should check the live page.
 
 ## FAQ
 
 **Q: Can I mount two different-sized monitors on one arm?**
-A: Usually yes, as long as each screen sits inside the arm's stated size range and under its per-arm weight rating on its own. A matched pair is routine on all three picks; mixing a small panel with a much larger one only works on the arm whose range reaches the bigger screen, which here is the overall BONTEC with its wider span.
+A: Usually yes, as long as each screen sits inside the arm's stated size range and under its per-arm weight rating on its own. A matched pair is routine on all three picks; mixing a small panel with a much larger one only works on the arm whose range reaches the bigger screen, which here is the overall BONTEC with its wider span. Confirm whether its 9kg max load is per arm or for both screens before you pair a heavy large panel with a second one.
 
 **Q: Do both my monitors need the same VESA pattern?**
 A: Each monitor just needs one of the patterns the arm supports (75x75 or 100x100 on these picks); the two screens do not have to match each other. Check the back of each monitor for the four-hole square, or search its model number plus "VESA". A screen with no holes needs its maker's adapter plate first.
