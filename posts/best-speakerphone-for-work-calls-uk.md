@@ -29,28 +29,28 @@ Fit the Speak2 40 and you can stop thinking about your call audio - it just work
 
 ---
 
-### 2. Anker PowerConf S330 USB Conference Speaker (Plug-and-Play) - Best Budget
+### 2. EMEET M0 Plus Conference Speakerphone (4 Mics, USB-C and Bluetooth) - Best Budget
 
-**HSP Score: 8.6 / 10** - The same plug-in simplicity with a 360-degree pickup.
+**HSP Score: 8.6 / 10** - Four mics with a 360-degree pickup, listed for 8 people.
 
-Scorecard: Capability 8.5/10 - Versatility 8.0/10 - Build 8.9/10 - Value 8.9/10 - Fit 8.9/10
+Scorecard: Capability 8.5/10 - Versatility 8.5/10 - Build 8.0/10 - Value 8.9/10 - Fit 8.9/10
 
-Fit for this guide: The pared-back way onto a real speakerphone: four microphones and one USB cable, without the Jabras' platform certification.
+Fit for this guide: A small-group unit for when a colleague or two joins you, though its 360-degree pickup also hears the room at a solo desk.
 
-The PowerConf S330 covers the same brief with fewer frills. It is a wired USB unit too, its four microphones running off one cable with no pairing step and no battery to top up, so it keeps the Jabra's plug-in-and-go simplicity. The difference is in the pickup: its microphones listen in a 360-degree pattern, all the way round the unit, so on your own at a desk it also hears the room beside and behind you. It connects over USB-C or USB-A, so it will meet an older laptop halfway. For a home desk where calls are a daily fixture rather than the whole job, it does the core work well, and the move up to the Jabra is really about the platform certification.
+The EMEET M0 Plus comes at the job from the meeting-table side. Its title lists four AI microphones with 360-degree voice pickup and noise reduction, and it connects by USB-C or over Bluetooth, so it can plug into the laptop or pair with it. The title pitches it at 8 people, with a daisy chain to link units for 16. That is more than a solo desk needs. Its title says it is compatible with leading software rather than naming a certification, so the move up to the Jabras is about buttons certified to drive the app. Pick it when there is often more than one voice at your end of the call.
 
 **Pros**
-- ✓ A wired USB unit with four microphones and nothing to pair or charge
-- ✓ Listed for USB-C and USB-A, so older laptops are covered as well as newer ones
+- ✓ A choice of a USB-C lead or a Bluetooth link
+- ✓ Listed for 8 people, or 16 with a second unit daisy-chained, for a few people round the table
 
 **Cons**
 - ✗ Its 360-degree pickup listens all the way round, so on a solo desk it also hears the room behind you
-- ✗ It does not carry a named platform certification the way the Jabras do, so the on-unit mute is not guaranteed to drive every meeting app
+- ✗ Listed as compatible with leading software, where the Jabras are certified for named apps
 
-**Who it's for:** Anyone who wants a real speakerphone for daily calls and has no need for wireless or a named platform certification.
-**Who it's not for:** Anyone who needs the on-unit buttons to reliably drive Teams, Zoom or Meet, or who shares a larger space.
+**Who it's for:** Two or three people sharing one desk or small table on the same call.
+**Who it's not for:** Anyone who calls alone from a busy room.
 
-[Check price](https://www.amazon.co.uk/dp/B09FJ7LWX4?linkCode=ll2&tag=homesetuppicks-21)
+[Check price](https://www.amazon.co.uk/dp/B0922P8YM4?linkCode=ll2&tag=homesetuppicks-21)
 
 ---
 
@@ -70,7 +70,7 @@ The Speak2 55 is the Speak2 40 with the cable cut. Underneath it is the same aud
 
 **Cons**
 - ✗ It shares the 40's microphones and speaker, so it sounds the same on a call
-- ✗ You have to keep it charged, a small chore the wired models never ask of you
+- ✗ You have to keep it charged, a small chore the wired Speak2 40 never asks of you
 
 **Who it's for:** Anyone who carries their calls between rooms, or who mainly uses Microsoft Teams.
 **Who it's not for:** Anyone at a fixed desk who only ever calls from that desk, where the wired Speak2 40 does the same job.
@@ -81,19 +81,19 @@ The Speak2 55 is the Speak2 40 with the cable cut. Underneath it is the same aud
 
 ## Quick verdict
 
-For most people setting up a home desk the speakerphone to buy is the **[Jabra Speak2 40 Portable Speakerphone (Wired, 4 Noise-Cancelling Mics)](https://www.amazon.co.uk/dp/B0BWKF3XK1?linkCode=ll2&tag=homesetuppicks-21)**: a wired unit that plugs in, stays put and gets full-duplex calls right, certified for Zoom and Google Meet. If you want the same plug-in simplicity in a pared-back unit, the **[Anker PowerConf S330 USB Conference Speaker (Plug-and-Play)](https://www.amazon.co.uk/dp/B09FJ7LWX4?linkCode=ll2&tag=homesetuppicks-21)** gives you four microphones and a USB-C or USB-A connection for older laptops, trading away the platform certification. And if you need to move between rooms or you call mostly on Microsoft Teams, the **[Jabra Speak2 55 Wireless Speakerphone (Bluetooth, Battery, Multipoint)](https://www.amazon.co.uk/dp/B0BWKDDXTR?linkCode=ll2&tag=homesetuppicks-21)** adds Bluetooth, a day of battery and multipoint, on the same audio as the 40.
+For most people setting up a home desk the speakerphone to buy is the **[Jabra Speak2 40 Portable Speakerphone (Wired, 4 Noise-Cancelling Mics)](https://www.amazon.co.uk/dp/B0BWKF3XK1?linkCode=ll2&tag=homesetuppicks-21)**: a wired unit that plugs in, stays put and gets full-duplex calls right, certified for Zoom and Google Meet. If your calls sometimes take in a colleague or two round the desk, the **[EMEET M0 Plus Conference Speakerphone (4 Mics, USB-C and Bluetooth)](https://www.amazon.co.uk/dp/B0922P8YM4?linkCode=ll2&tag=homesetuppicks-21)** is listed for 8 people and connects by USB-C or Bluetooth. And if you need to move between rooms or you call mostly on Microsoft Teams, the **[Jabra Speak2 55 Wireless Speakerphone (Bluetooth, Battery, Multipoint)](https://www.amazon.co.uk/dp/B0BWKDDXTR?linkCode=ll2&tag=homesetuppicks-21)** adds Bluetooth, a day of battery and multipoint, on the same audio as the 40.
 
 ## Wired USB or Bluetooth speakerphone? The choice that settles most of it
 
-Before the microphone count or the brand, settle one thing: do you want a cable. At a desk you sit at every day, a wired USB speakerphone is usually the easier life. It is ready the instant your machine wakes, it never drops a connection halfway through a call, and it never picks the worst possible moment to run its battery down. The Speak2 40 and the PowerConf S330 are both wired for exactly that reason. Bluetooth earns its keep when you move: if your calls happen at the desk on Monday and the spare room on Tuesday, or you simply want the desk clear of one more lead, a wireless unit like the Speak2 55 is worth the habit of charging it. If you are honestly at the same desk all week, going cable-free buys a freedom you will never actually use.
+Before the microphone count or the brand, settle one thing: do you want a cable. At a desk you sit at every day, a wired USB speakerphone is usually the easier life. It is ready the instant your machine wakes, it never drops a connection halfway through a call, and it never picks the worst possible moment to run its battery down. The Speak2 40 is wired for exactly that reason. Bluetooth earns its keep when you move: if your calls happen at the desk on Monday and the spare room on Tuesday, or you simply want the desk clear of one more lead, a wireless unit like the Speak2 55 is worth the habit of charging it. If you are honestly at the same desk all week, going cable-free buys a freedom you will never actually use.
 
 ## Portable speakerphones and calls from a mobile
 
-The listing titles call the Speak2 40 a portable speakerphone and the Speak2 55 compact and portable. Portable means something different for each, though. The 40 and the PowerConf S330 are wired USB units with no battery in their specs, so wherever they go, a laptop has to go too. The 55 is the one with its own battery, so it can sit on a hotel desk or a dining table and take a call with no computer anywhere near it. That also makes it the straightforward choice for a mobile phone: pair it over Bluetooth as you would any wireless speaker and the call runs through it, with the microphones on the table rather than in your hand. A wired unit and a phone are a less certain match. A phone with a USB-C port may accept a USB speakerphone, but none of the listings we hold for the 40 or the S330 promises that, so treat it as something to try rather than a reason to buy.
+The listing titles call the Speak2 40 a portable speakerphone and the Speak2 55 compact and portable. Portable means something different for each, though. The 40 is a wired USB unit with no battery in its specs, so wherever it goes, a laptop has to go too. The 55 is the one with its own battery, so it can sit on a hotel desk or a dining table and take a call with no computer anywhere near it. The EMEET connects over Bluetooth too; check its listing for a battery before you count on it away from a lead. That also makes the 55 the straightforward choice for a mobile phone: pair it over Bluetooth as you would any wireless speaker and the call runs through it, with the microphones on the table rather than in your hand. A wired unit and a phone are a less certain match. A phone with a USB-C port may accept a USB speakerphone, but none of the listings we hold for the 40 promises that, so treat it as something to try rather than a reason to buy.
 
 ## Using one as a conference call speaker for a small meeting
 
-If you want a conference call speaker for meetings, first work out which of two jobs it has, because only one of them belongs on this page. If it is you plus one or two others pulled up round a desk or a small table, the PowerConf S330 is the better fit of the three: its listing calls it a USB conference speaker, and its pickup covers the full circle around it rather than one seat. Put it in the middle of the group, not at one end, so nobody is talking to the back of it. A real meeting room is a different purchase. Once you are past a handful of seats, look for a unit whose maker states the room size or the number of people it covers. None of the three here is sold on a room figure in the listings we hold, so for a full meeting room we would look past all three.
+If you want a conference call speaker for meetings, first work out which of two jobs it has, because only one of them belongs on this page. If it is you plus one or two others pulled up round a desk or a small table, the EMEET M0 Plus is the better fit of the three: its title calls it a conference speakerphone with 360-degree voice pickup, so it covers the full circle around it rather than one seat. Put it in the middle of the group, not at one end, so nobody is talking to the back of it. A real meeting room is a different purchase. Once you are past a handful of seats, look for a unit whose maker states the room size or the number of people it covers. The EMEET's title gives one: 8 people, or 16 with units linked on its daisy chain; for a full meeting room past that we would look past all three.
 
 ## The microphone count is really a room measurement
 
@@ -119,7 +119,7 @@ A: It depends on where you sit. A speakerphone is hands-free and natural, with n
 A: Not as well as one built for the job. Many smart speakers will play a call's audio over Bluetooth, but whether they also offer their microphones to your laptop as a call microphone varies from model to model, and they are designed mainly to catch voice commands across a room rather than to carry a two-way conversation. If you want to try yours, check the maker's page says it works as a hands-free call device for a computer; if it does not say so, a speakerphone is the safer buy.
 
 **Q: Will these work with my laptop and my meeting app?**
-A: If the laptop has a free USB port, yes, and the Speak2 55 can also join over Bluetooth. The Speak2 40 has both USB-A and USB-C connections, the S330 connects over USB-C or USB-A, and the 55 takes a USB lead as well. To Teams, Zoom or Meet each one is just an audio device, found with no driver or download; pick it as the microphone and speaker in the app's audio settings. The certification covered above only decides whether the mute and call buttons on top also work inside the app.
+A: If the laptop has a free USB port, yes, and the Speak2 55 and the EMEET can also join over Bluetooth. The Speak2 40 has both USB-A and USB-C connections, the EMEET connects over USB-C, and the 55 takes a USB lead as well. To Teams, Zoom or Meet each one is just an audio device, found with no driver or download; pick it as the microphone and speaker in the app's audio settings. The certification covered above only decides whether the mute and call buttons on top also work inside the app.
 
 ---
 
