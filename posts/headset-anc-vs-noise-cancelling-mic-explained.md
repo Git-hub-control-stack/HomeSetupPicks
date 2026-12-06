@@ -24,9 +24,9 @@ Plenty of home desks end up with both, headphones for listening and a separate d
 
 Because the two features are independent, the only reliable way to buy is to find each line on the listing separately and not let the headline word stand in for both. The three headsets in our [office headset guide](best-office-headset-for-work-calls-uk.html) land in three different places:
 
-- The Logitech H390 is a wired USB headset with a noise-cancelling boom microphone and no ANC on the audio side at all. It answers the caller-side problem and leaves the other one alone.
-- The Jabra Evolve2 65 puts its effort into the microphone too, a three-mic system aimed at your voice, while on your ears it leans on the seal of its cushions rather than active noise cancellation. Watch the model name here, though: the near-identically named Evolve2 65 Flex does add hybrid ANC, so the badge on the box will not settle it for you.
-- The Poly Voyager Focus 2 is the one that carries both. Its ANC is switchable between high, low and off on the audio side, and a four-microphone noise-cancelling boom with Acoustic Fence handles the voice side.
+- The Logitech H390 is a wired headset with a noise-cancelling microphone and no ANC on the audio side at all. It answers the caller-side problem and leaves the other one alone.
+- The Jabra Evolve2 65 puts its effort into the microphone too, a three-microphone system, while on your ears it leans on the seal of its cushions rather than active noise cancellation. Check the exact model name before you buy, though: a headset range can carry ANC on one version and not on a near-identically named sibling.
+- The Poly Voyager Focus 2 is the one that carries both. Its ANC is switchable between high, low and off on the audio side, and a multiple-microphone noise-cancelling boom with Acoustic Fence handles the voice side.
 
 Two of those three have no true ANC, and all three take care of the microphone. That is the usual shape for a work headset, because the caller-side problem is the common one. Which of them suits your desk is its own question, and the [office headset guide](best-office-headset-for-work-calls-uk.html) works through it; the aim here is only to stop one word on the box from standing in for two different jobs.
 
