@@ -66,34 +66,34 @@ If the wooden shelf's single fixed height is the sticking point, this is the fix
 
 ---
 
-### 3. FITUEYES Glass Monitor Riser - Best Glass Monitor Riser
+### 3. FITUEYES 56cm Glass Monitor Riser - Best Glass Monitor Riser
 
-**HSP Score: 8.2 / 10** - The near-invisible lift: a clear 38.5 cm deck for a pared-back desk.
+**HSP Score: 8.2 / 10** - The minimalist lift: a 56 cm glass deck for a pared-back desk.
 
 Scorecard: Capability 8.0/10 - Versatility 8.0/10 - Build 8.0/10 - Value 8.5/10 - Fit 8.5/10
 
-Fit for this guide: For a minimalist or glass-topped desk: the glass riser hides in a clean setup and wipes down in seconds, fingerprints aside.
+Fit for this guide: For a minimalist or glass-topped desk: a plain glass deck that wipes down in seconds, fingerprints aside.
 
-This is the one for a desk you keep deliberately bare. The FITUEYES is a single sheet of glass, a 38.5 cm deck wide enough for a monitor's stand to sit on, and on a glass-topped or pared-back setup it reads as next to nothing: no shelf bulk, no visible frame, just the screen lifted a touch higher. It wipes clean with a cloth where a textured wooden top would not, which is part of its charm on a tidy desk. Be clear about the cost of the look, though. There is no storage at all, so it lifts the screen and leaves the clutter beneath exactly as it was, and glass shows every fingerprint and fleck of dust, so a deck that looks immaculate today wants the odd wipe to stay that way. If a clean, barely-there lift is the whole point, that is a fair trade.
+This is the one for a desk you keep deliberately bare. The FITUEYES is a glass monitor stand with a 56 cm deck for the monitor's own stand to sit on, and on a glass-topped or pared-back setup it keeps things spare: no shelf bulk, just the screen lifted a touch higher. It wipes clean with a cloth where a textured wooden top would not, which is part of its charm on a tidy desk. The cost of the look is plain enough, though: glass shows every fingerprint and fleck of dust, so a deck that looks immaculate today wants the odd wipe to stay that way. If a clean, plain lift is the whole point, that is a fair trade.
 
 **Pros**
-- ✓ A clear glass deck recedes into a minimalist or glass-topped desk
+- ✓ A 56 cm glass deck that suits a minimalist or glass-topped desk
 - ✓ Wipes clean in moments, with no textured surface to trap dust
 
 **Cons**
-- ✗ No storage at all, so it lifts the screen and does nothing for clutter
+- ✗ If you need a drawer or shelf for clutter, check the listing before you buy
 - ✗ Glass shows every fingerprint and wants the odd wipe to stay clear
 
-**Who it's for:** A minimalist or glass-topped desk where the riser should be seen as little as possible and wipe clean easily.
+**Who it's for:** A minimalist or glass-topped desk where the riser should stay plain and wipe clean easily.
 **Who it's not for:** Anyone who wants storage under the screen, or who would rather not be wiping fingerprints off a surface.
 
-[Check price](https://www.amazon.co.uk/dp/B06ZZJ2LPY?linkCode=ll2&tag=homesetuppicks-21)
+[Check price](https://www.amazon.co.uk/dp/B07CMPQSBL?linkCode=ll2&tag=homesetuppicks-21)
 
 ---
 
 ## Quick verdict
 
-Let your desk and your screen settle this, not the length of a spec sheet. After a warm shelf that lifts the monitor and tidies the keyboard away with nothing to assemble? The **[BONTEC 2-Tier Wooden Monitor Riser](https://www.amazon.co.uk/dp/B01M4S7ZGM?linkCode=ll2&tag=homesetuppicks-21)** is the one most people should look at first. Want to set the height yourself and gain a drawer? The **[LORYERGO Height-Adjustable Metal Monitor Riser](https://www.amazon.co.uk/dp/B08C7X7XZX?linkCode=ll2&tag=homesetuppicks-21)** suits a desk that keeps changing. Keeping the desk deliberately bare? The **[FITUEYES Glass Monitor Riser](https://www.amazon.co.uk/dp/B06ZZJ2LPY?linkCode=ll2&tag=homesetuppicks-21)** lifts the screen and barely shows. Still torn between a passive riser and a clamp-on arm? Our [monitor riser versus monitor arm guide](monitor-riser-vs-monitor-arm.html) weighs the two, and the [best monitor arm guide](best-monitor-arm-uk.html) covers the arm route if you go that way.
+Let your desk and your screen settle this, not the length of a spec sheet. After a warm shelf that lifts the monitor and tidies the keyboard away with nothing to assemble? The **[BONTEC 2-Tier Wooden Monitor Riser](https://www.amazon.co.uk/dp/B01M4S7ZGM?linkCode=ll2&tag=homesetuppicks-21)** is the one most people should look at first. Want to set the height yourself and gain a drawer? The **[LORYERGO Height-Adjustable Metal Monitor Riser](https://www.amazon.co.uk/dp/B08C7X7XZX?linkCode=ll2&tag=homesetuppicks-21)** suits a desk that keeps changing. Keeping the desk deliberately bare? The **[FITUEYES 56cm Glass Monitor Riser](https://www.amazon.co.uk/dp/B07CMPQSBL?linkCode=ll2&tag=homesetuppicks-21)** lifts the screen with nothing else on show. Still torn between a passive riser and a clamp-on arm? Our [monitor riser versus monitor arm guide](monitor-riser-vs-monitor-arm.html) weighs the two, and the [best monitor arm guide](best-monitor-arm-uk.html) covers the arm route if you go that way.
 
 ## Riser, arm or laptop stand: which is which
 
@@ -101,11 +101,11 @@ These three names get muddled, and buying the wrong one is the usual slip. A ris
 
 ## Load and stability: match the riser to the screen
 
-The fact the commodity lists skip over is weight. A riser has to hold a screen steady at a raised height, and a shelf that bows under a heavy monitor is worse than no riser at all. The number to read on the listing is the stated load rating, and the sensible move is to leave real headroom over your screen's weight rather than buying right to the limit. The wooden pick here is rated to 30 kg, far more than any single desktop monitor weighs, so it stays steady under a big panel. The metal and glass picks are sized for a normal single monitor; the honest rule is to check a riser's rated load against your screen's weight, which the monitor's own spec sheet lists, before you buy. Footprint matters next to weight: a riser narrower than your monitor's base leaves the stand hanging off the edge, so measure the foot of your screen against the platform, not only the kilograms.
+The fact the commodity lists skip over is weight. A riser has to hold a screen steady at a raised height, and a shelf that bows under a heavy monitor is worse than no riser at all. The number to read on the listing is the stated load rating, and the sensible move is to leave real headroom over your screen's weight rather than buying right to the limit. The wooden pick here is rated to 30 kg, far more than any single desktop monitor weighs, so it stays steady under a big panel. For the metal and glass picks, the honest rule is to find the rated load on the full listing and set it against your screen's weight, which the monitor's own spec sheet lists, before you buy. Footprint matters next to weight: a riser narrower than your monitor's base leaves the stand hanging off the edge, so measure the foot of your screen against the platform, not only the kilograms.
 
 ## Storage: a drawer, a shelf, or nothing
 
-What a riser does with the space underneath genuinely separates the three, and it is worth weighing before you choose. The wooden pick stacks two tiers, so it lifts the screen and gives the clutter somewhere to sit in one move. The metal pick goes further with a pull-out drawer, which hides pens and oddments out of sight rather than parking them on an open shelf. The glass pick does nothing here by design: it lifts the screen and leaves the desk beneath as tidy or as cluttered as you keep it. If clawing back desk space is half of why you want a riser, that steers you to the wooden shelf or the metal drawer; if you only want the lift and a clean surface, the glass is honest about doing that one thing.
+What a riser does with the space underneath genuinely separates the three, and it is worth weighing before you choose. The wooden pick stacks two tiers, so it lifts the screen and gives the clutter somewhere to sit in one move. The metal pick goes further with a pull-out drawer, which hides pens and oddments out of sight rather than parking them on an open shelf. The glass pick is sold as a plain stand: it lifts the screen and leaves the desk beneath as tidy or as cluttered as you keep it. If clawing back desk space is half of why you want a riser, that steers you to the wooden shelf or the metal drawer; if you only want the lift and a clean surface, the glass is honest about doing that one thing.
 
 ## Does a riser get the screen to a better height?
 
@@ -113,7 +113,7 @@ It is worth being careful here, since risers are easy to oversell. A riser lifts
 
 ## How we chose
 
-Material is what separates one riser from the next, so we sorted by that first and chose a single clear pick for wood, for metal and for glass, rather than grading a row of near-twins by review count. The three that resulted are genuinely different objects: a fixed two-tier wooden shelf, a height-adjustable metal frame with a drawer, and a plain glass deck. Every number on this page is lifted from the product's own listing: the wooden shelf's 30 kg load rating, its two tiers, the metal pick's adjustable height and drawer, the glass deck's 38.5 cm width. Where a listing stayed silent on a figure, we left it out rather than guessing. We have not lived with any of these for a year, so they count as spec-checked rather than hands-on, and every verdict turns on the design and build in front of us. The shortlist is limited to risers you can actually order through Amazon UK, which ruled out a few nice pieces sold only direct from their makers. Prices and star ratings appear nowhere here on purpose, since both drift week by week and a number that looks right today may mislead you by the time you are reading this.
+Material is what separates one riser from the next, so we sorted by that first and chose a single clear pick for wood, for metal and for glass, rather than grading a row of near-twins by review count. The three that resulted are genuinely different objects: a fixed two-tier wooden shelf, a height-adjustable metal frame with a drawer, and a plain glass deck. Every number on this page is lifted from the product's own listing: the wooden shelf's 30 kg load rating, its two tiers, the metal pick's adjustable height and drawer, the glass deck's 56 cm width. Where a listing stayed silent on a figure, we left it out rather than guessing. We have not lived with any of these for a year, so they count as spec-checked rather than hands-on, and every verdict turns on the design and build in front of us. The shortlist is limited to risers you can actually order through Amazon UK, which ruled out a few nice pieces sold only direct from their makers. Prices and star ratings appear nowhere here on purpose, since both drift week by week and a number that looks right today may mislead you by the time you are reading this.
 
 ## FAQ
 
@@ -121,13 +121,13 @@ Material is what separates one riser from the next, so we sorted by that first a
 A: In short, a riser is a fixed passive shelf for a screen that only needs lifting, while an arm bolts onto the desk, lets the screen move and clears the space beneath it, for more money and with a VESA fitting to match. Our [riser versus arm guide](monitor-riser-vs-monitor-arm.html) weighs the two in full, including the VESA and desk-edge checks, so we will not repeat all of it here.
 
 **Q: How much weight can a monitor riser hold?**
-A: It varies by model, so read the stated load rating on the listing and keep headroom over your screen's weight rather than buying to the limit. The wooden pick here is rated to 30 kg, well beyond any single desktop monitor; the metal and glass picks are sized for a normal single screen. Check a riser's rated load against your monitor's weight, which its own spec sheet lists.
+A: It varies by model, so read the stated load rating on the listing and keep headroom over your screen's weight rather than buying to the limit. The wooden pick here is rated to 30 kg, well beyond any single desktop monitor; for the metal and glass picks, check the rated load on the listing against your monitor's weight, which its own spec sheet lists.
 
 **Q: Can I put a laptop on a monitor riser?**
 A: You can rest a laptop on one, but a riser is built to raise an external monitor to a viewing height, not to hold a laptop at a comfortable typing angle. If it is a laptop screen you want lifted, a laptop stand is the right tool, and our [best laptop stand guide](best-laptop-stand-uk.html) covers those; if the laptop runs hot as well, the [laptop cooling pads](best-laptop-cooling-pad-uk.html) we compared lift it on fans instead. A riser earns its place when a laptop drives a separate monitor that needs to come up.
 
 **Q: Wood, metal or glass - which should I choose?**
-A: Wood is the warm default: a fixed shelf with a second tier, right for most desks. Metal is the adjustable one with a drawer, for a desk that changes or anyone who wants to set the height. Glass is the minimalist pick that barely shows on a tidy or glass-topped desk but offers no storage and shows fingerprints. Match the material to your desk's look and whether storage or adjustment matters more.
+A: Wood is the warm default: a fixed shelf with a second tier, right for most desks. Metal is the adjustable one with a drawer, for a desk that changes or anyone who wants to set the height. Glass is the minimalist pick for a tidy or glass-topped desk, with a surface that shows fingerprints. Match the material to your desk's look and whether storage or adjustment matters more.
 
 **Q: Will a monitor riser help if my screen is too low?**
 A: That is exactly its job. A riser lifts the monitor by a set few inches so the screen sits higher than it did flat on the desk. How high you want it is a personal call that depends on your chair and desk, which is why the adjustable metal pick helps if one fixed height might not suit. See our [monitor height explainer](monitor-height-explained.html) for how people commonly position a screen.
