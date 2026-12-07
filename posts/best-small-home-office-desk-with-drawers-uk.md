@@ -105,7 +105,7 @@ The question behind this guide is a small one that eats a lot of floor: in a tig
 A: In a small room, usually yes, because the desk and the storage then share one footprint instead of claiming two. The trade is that built-in storage is fixed: you cannot move it or add to it later. If you mostly need to file paperwork rather than stash desk clutter, a slim desk plus a movable pedestal can be the more flexible answer.
 
 **Q: How small can a home office desk be and still work?**
-A: A top around 120 cm wide and roughly 50 cm deep, which is where all three of these sit, holds a laptop or a single monitor with a keyboard in front without feeling pinched. Below that the surface starts to force a choice between the screen and the space to write, so 120 cm is a sensible floor for a desk you work at daily rather than occasionally.
+A: A top around 120 cm wide and roughly 50 cm deep, which is where all three of these sit, holds a laptop or a single monitor with a keyboard in front without feeling pinched. Below that the surface starts to force a choice between the screen and the space to write, so 120 cm is a sensible floor for a desk you work at daily rather than occasionally. On a top that size a desk lamp takes room the keyboard wants, which is where a [monitor light bar](best-monitor-light-bar-uk.html) on the screen's top edge earns its place.
 
 **Q: Can these desks take a monitor arm?**
 A: Usually, but check two things on the listing first: that the back edge of the top is clear for a clamp to grip, and that the desktop thickness falls inside the arm's clamp range. On the smallest desk, lifting the screen onto an arm is also a good way to hand the shallow depth back to the keyboard.

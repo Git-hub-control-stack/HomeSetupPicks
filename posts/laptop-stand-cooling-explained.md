@@ -14,7 +14,7 @@ A cooling pad is the active version. It sits under the laptop with its own fans 
 
 ## When the heat is not an airflow problem at all
 
-Neither a stand nor a pad is the answer when the cause sits inside the machine. Fans matted with dust, thermal paste that has dried out over years, a battery that has begun to swell, or a thin ultrabook asked to do work its chassis was never sized for: none of these is touched by the air moving around the case. If a laptop that used to stay cool has started running hot on the same jobs, that is a service question rather than a shopping one, and an accessory only hides it. Clearing the vents, and on an older machine having the insides cleaned, is the honest first move before any stand or pad goes on the list.
+Neither a stand nor a pad is the answer when the cause sits inside the machine. Fans matted with dust, thermal paste that has dried out over years, a battery that has begun to swell, or a thin ultrabook asked to do work its chassis was never sized for: none of these is touched by the air moving around the case. If a laptop that used to stay cool has started running hot on the same jobs, that is a service question rather than a shopping one, and an accessory only hides it. Clearing the vents, and on an older machine having the insides cleaned, is the honest first move before any stand or pad goes on the list. And if it is you rather than the laptop that feels the heat, no laptop accessory helps; a [quiet desk fan](best-quiet-desk-fan-uk.html) cools the person instead.
 
 ## The stronger reason to lift a laptop
 

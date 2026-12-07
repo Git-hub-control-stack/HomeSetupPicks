@@ -60,7 +60,7 @@ This box has one job: the extension block. The listing puts the outside length a
 Most desk-tidying goes wrong because the cables get routed before anyone decides where the power lives. Work outwards from the block instead.
 
 1. The block goes in the box first. Everything downstream is measured from where it ends up, so settle that before a single cable is routed. Block in, its own lead out to the wall, lid closed.
-2. Route by zone rather than by cable. Do the screen first, then anything the desk itself powers, such as a sit-stand motor, then the things you unplug most weeks. Each zone travels to the box as its own bundle, so one bundle can be pulled later without disturbing the others. If the screen hangs on a [monitor arm](best-monitor-arm-uk.html), send its cable down the pole before it joins anything.
+2. Route by zone rather than by cable. Do the screen first, then anything the desk itself powers, such as a sit-stand motor, then the things you unplug most weeks. Each zone travels to the box as its own bundle, so one bundle can be pulled later without disturbing the others. If the screen hangs on a [monitor arm](best-monitor-arm-uk.html), send its cable down the pole before it joins anything, and if a [monitor light bar](best-monitor-light-bar-uk.html) sits on top of it, its lead belongs in the same bundle.
 3. Leave slack wherever the desk moves. On a sit-stand desk, measure every run at full height, never sitting down. The lead that reaches comfortably at desk height is the one that unplugs itself the first time somebody raises the desk to standing.
 4. The mat goes down last. It's the one item you'll want to lift and reposition, and it shouldn't be pinning a bundle you've just dressed.
 
