@@ -31,11 +31,11 @@ The Woozoo is the fan most home offices should start with, because it cools the 
 
 ### 2. Dreo Smart Table Fan (9-inch) - Best Budget
 
-**HSP Score: 8.5 / 10** - A 9-inch oscillating air circulator Dreo sells as a quiet fan, with voice and Wi-Fi control. Our budget pick.
+**HSP Score: 8.6 / 10** - A 9-inch oscillating air circulator Dreo sells as a quiet fan, with voice and Wi-Fi control. Our budget pick.
 
-Scorecard: Capability 8.5/10 - Versatility 8.0/10 - Build 8.0/10 - Value 8.9/10 - Fit 8.9/10
+Scorecard: Capability 8.5/10 - Versatility 8.9/10 - Build 8.0/10 - Value 8.9/10 - Fit 8.5/10
 
-Fit for this guide: An oscillating air circulator with four speeds and a 12-hour timer for a working day at the desk.
+Fit for this guide: Oscillation, four speeds and a 12-hour timer suit a working day, but it has no published noise figure to back the quiet claim.
 
 Where the Dreo goes further than the Woozoo is control. Its listing describes a 9-inch air circulator with 120 and 90 degree oscillation, four speeds and a 12-hour timer, run from a remote, by voice through Alexa, or over Wi-Fi. Dreo calls it a quiet fan for the office, but the listing gives no decibel figure, so there is no number to hold that word to; how loud it runs at the speed you actually use is the part to check once it arrives. Dreo gives no room-size figure either, so it makes no promise about how warm a room it will handle.
 
