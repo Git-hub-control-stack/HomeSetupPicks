@@ -14,7 +14,7 @@ Which way to nudge the slider depends on how that gap looks. If the seat runs to
 
 ## Why a slider is worth looking for when you buy
 
-A seat pan with no slider is a single depth, picked for an average leg, and it suits the people who sit close to that average. A slider widens the span one chair can cover, so it earns its place if your legs are longer or shorter than the norm, or if more than one person shares the seat. It is also the adjustment a budget chair is likeliest to drop, ranking below height, arms and lumbar support, so on a cheaper model it is often what you trade away; our [office chairs under 300 guide](best-office-chair-under-300-uk.html) weighs chairs with that order in mind. If you are choosing between two chairs and your legs sit outside the average, the one with a working slider is the safer fit.
+A seat pan with no slider is a single depth, picked for an average leg, and it suits the people who sit close to that average. A slider widens the span one chair can cover, so it earns its place if your legs are longer or shorter than the norm, or if more than one person shares the seat. For a shorter sitter it often decides whether the backrest reaches the lower back at all, which is why [the best office chair for a short person](best-office-chair-for-short-person-uk.html) leans on chairs that adjust the pan. It is also the adjustment a budget chair is likeliest to drop, ranking below height, arms and lumbar support, so on a cheaper model it is often what you trade away; our [office chairs under 300 guide](best-office-chair-under-300-uk.html) weighs chairs with that order in mind. If you are choosing between two chairs and your legs sit outside the average, the one with a working slider is the safer fit.
 
 ## FAQ
 

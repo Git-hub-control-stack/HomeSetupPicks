@@ -10,7 +10,7 @@ Most office chairs are built around an average-height sitter, and a shorter pers
 
 Scorecard: Capability 9.4/10 - Versatility 9.4/10 - Build 8.9/10 - Value 8.5/10 - Fit 9.4/10
 
-Fit for this guide: The lowest seat here at 42.5 cm and a seat depth that slides in, so a shorter sitter gets feet flat and the back reaching the lower back.
+Fit for this guide: The lowest seat here at 42.5 cm, with a depth that slides in, so a short sitter gets flat feet and real back support.
 
 If every chair you try leaves you reaching for the floor, this is the one to start with, because it is engineered around a petite frame rather than shrunk from a standard shell. Its seat bottoms out at 42.5 cm, lower than the mainstream chairs here manage, and the seat pan slides forward and back so you can shorten it to your thigh. On top of that sit the adjustments a short sitter usually goes without: a lumbar that moves up and down to meet a shorter back, flip-up arms, an adjustable headrest and a fold-out footrest, all on a frame rated to 150 kg. The honest marks against it are the price, the highest of the three, and a listing sold "for women" when nothing about the measurements is gendered. If height is the wall every other chair runs you into, this clears it.
 
@@ -35,7 +35,7 @@ If every chair you try leaves you reaching for the floor, this is the one to sta
 
 Scorecard: Capability 8.9/10 - Versatility 8.9/10 - Build 8.5/10 - Value 8.9/10 - Fit 8.9/10
 
-Fit for this guide: Flip-up arms and an adjustable lumbar on a mesh back, though its seat starts higher than the petite pick so it suits the taller end of short.
+Fit for this guide: Flip-up arms and an adjustable lumbar on a mesh back, with a seat that suits the taller end of short.
 
 If you are nearer five foot four than five foot, you may not need the very lowest seat, and this is the cheapest chair that still gives you the adjustments that matter. The B100 SE is a full-size mesh chair from a mainstream brand, so the back breathes, the lumbar sets to your spine, and the arms flip up. Where it parts company with the pick above is the single number this guide turns on: its seat begins higher than the Muse Petite's, which lands it with the upper end of short rather than the very smallest frames. That is the trade for the lower price. If your feet already meet the floor on most chairs and the real hunt is for something comfortable and adjustable without a specialist price, it does that job squarely.
 
@@ -60,7 +60,7 @@ If you are nearer five foot four than five foot, you may not need the very lowes
 
 Scorecard: Capability 8.5/10 - Versatility 8.0/10 - Build 8.5/10 - Value 8.5/10 - Fit 8.9/10
 
-Fit for this guide: Armless and compact so it tucks fully under a small desk, the pick when floor space matters as much as how low the seat drops.
+Fit for this guide: Armless and compact, so it tucks fully under a small desk where floor space matters as much as seat height.
 
 Sometimes the limit is the room, not your height. In a box room or a bedroom corner, a full chair with fixed arms juts out into the floor and blocks the path even when empty, and that is the problem this one is shaped around. The Sweetcrispy is a small task chair with no arms, a low back and lumbar support, finished in PU leather, and without arms it rolls right beneath the desk and claims only the floor it stands on. For a short sitter the armless shape pays a second dividend: nothing juts out too high to clear a low desk apron or a keyboard tray. The trade-offs are plain. You get no arm support at all, which some will miss across a long day, and a low back holds less of the upper spine than the taller mesh picks. If the desk is tight and the floor is fought over, those are easy trades to make.
 
@@ -85,7 +85,7 @@ For the smallest frames, start with the **[MUSSO E80 Muse Petite Ergonomic Offic
 
 ## Seat height is the number to check first
 
-Before anything else, find the chair's minimum seat height and hold it against the distance from the back of your knee to the floor, because that single figure decides whether your feet rest flat. Sit too high and your legs hang or you perch on your toes, and your weight slides onto the front of the seat instead of back into the support. Most chairs stop around 45 to 46 cm, which serves the upper end of short but strands the smallest sitters, and that gap is exactly why a petite-specific chair earns its place. Our guide to [what height an office chair should be](office-chair-height-explained.html) follows the HSE's own order for setting it. When a chair you otherwise like will not drop low enough, the standard fix is to raise the floor to your feet with a [footrest](best-footrest-under-desk-uk.html).
+Before anything else, find the chair's minimum seat height and hold it against the distance from the back of your knee to the floor, because that single figure decides whether your feet rest flat. Sit too high and your legs hang or you perch on your toes, and your weight slides onto the front of the seat instead of back into the support. Most chairs stop around 45 to 46 cm, which serves the upper end of short but strands the smallest sitters, and that gap is exactly why a petite-specific chair earns its place. [What height an office chair should be](office-chair-height-explained.html) sets out the adjustment order the HSE recommends. When a chair you otherwise like will not drop low enough, raising the floor to meet your feet with a [footrest](best-footrest-under-desk-uk.html) is the simplest workaround.
 
 ## Seat depth and the back-of-the-knee test
 
@@ -93,7 +93,7 @@ The second thing short sitters snag on is seat depth, the run from the backrest 
 
 ## Arms, lumbar and tucking under the desk
 
-Once the seat fits, two details decide how the chair lives in a small room. Armrests come first: arms that flip up or drop let a chair slide under the desk, while fixed ones set too high can block it under a low apron or a keyboard tray, and going armless sidesteps the question. Our guide on [whether a chair needs armrests](office-chair-armrests-explained.html) runs the desk-edge check in full. The lumbar is second: a support you can raise and lower meets a shorter back where it sits, rather than pushing between the shoulder blades the way a pad fixed at average height does. For the frame rating behind a chair and what the figure means, see our guide to [how much weight an office chair can hold](office-chair-weight-limit-explained.html), and if a seat ever sinks, the [gas-lift class](office-chair-gas-lift-class-explained.html) guide covers the near-universal cylinder you can swap. Shopping by price rather than height? Our [best office chair under 300 pounds](best-office-chair-under-300-uk.html) guide sorts chairs by budget instead.
+Once the seat fits, two details decide how the chair lives in a small room. Armrests come first: arms that flip up or drop let a chair slide under the desk, while fixed ones set too high can block it under a low apron or a keyboard tray, and going armless sidesteps the question. [Whether a chair needs armrests](office-chair-armrests-explained.html) walks through that clearance in detail. The lumbar is second: a support you can raise and lower meets a shorter back where it sits, rather than pushing between the shoulder blades the way a pad fixed at average height does. If you want the frame rating explained, [how much weight an office chair can hold](office-chair-weight-limit-explained.html) covers the testing behind the figure; for a seat that slowly sinks, [gas-lift class](office-chair-gas-lift-class-explained.html) covers the cylinder you can swap in. Shopping by price rather than height? Our [best office chair under 300 pounds](best-office-chair-under-300-uk.html) guide sorts chairs by budget instead.
 
 ## How we chose
 
@@ -102,7 +102,7 @@ Rather than rank these by comfort in the abstract, we judged them on the two num
 ## FAQ
 
 **Q: Are petite office chairs just smaller versions of a standard chair?**
-A: The good ones are not. A chair designed for a petite frame re-scales the whole geometry, a seat that travels lower while keeping its full range, a shorter or sliding pan, and a lumbar pitched for a shorter back, rather than simply shaving an inch off an average design. That re-engineering is what lets a specialist pick reach down where a trimmed standard chair cannot.
+A: The good ones are not. A chair designed for a petite frame is built to a different geometry, a seat that travels lower while keeping its full range, a shorter or sliding pan, and a lumbar pitched for a shorter back, rather than simply shaving an inch off an average design. Designing for a small frame from the start is what lets a specialist pick reach down where a trimmed standard chair cannot.
 
 **Q: Should I buy a lower chair or just add a footrest?**
 A: For a chair you already own that will not drop far enough, a footrest is the cheaper fix and does the job. Buying new, a chair that genuinely comes down is cleaner, since it keeps the right height for the desk without a second item underfoot. The two are not exclusive; a footrest can still help on a chair at the bottom of its range.
