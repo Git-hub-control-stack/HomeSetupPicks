@@ -16,19 +16,19 @@ So picture your own desk. Both hands flat on the board for hours? The keyboard b
 
 ## The pick for each job
 
-### 1. HyperX Wrist Rest for Full-Size Keyboards - Best Keyboard Wrist Rest
+### 1. Kensington Duo Gel Ventilated Keyboard Wrist Rest - Best Keyboard Wrist Rest
 
-**HSP Score: 8.7 / 10** - The full-size default: a 45.7 cm gel-infused memory foam bar for the typing hands, on an anti-slip rubber base.
+**HSP Score: 8.7 / 10** - The full-size default: a 48 cm Duo Gel bar for the typing hands, ventilated to stay cool, on a non-skid base.
 
 Scorecard: Capability 8.9/10 - Versatility 8.0/10 - Build 8.0/10 - Value 8.5/10 - Fit 9.4/10
 
-Fit for this guide: The plain default for a full-size board: one gel-infused memory foam pad for the typing hands, on a rubber base that stays put.
+Fit for this guide: The strong-brand full-size default: a ventilated Duo Gel bar for the typing hands, on a non-skid base that stays put.
 
-For a standard board and a typing-heavy day, this is the one to reach for first. It is a single 45.7 cm pad cut to run the width of a full-size keyboard, so both hands land on foam rather than the desk edge. The fill is gel-infused memory foam: the foam moulds to your hand while the gel keeps it from warming up and going soft the way plain foam can. Underneath is an anti-slip natural rubber base, so the bar stays where you put it instead of creeping forward every time your wrists brush it, and the cover carries an anti-fray stitched edge where the hands cross it most. HyperX backs it with a two-year warranty. The honest limits are the price of keeping it simple: at full-size length it overhangs a compact or tenkeyless board, and it is one piece, so the mouse hand is on its own.
+For a standard board and a typing-heavy day, this is the one to reach for first. It is a single Duo Gel bar about 48 cm long, cut to run the full length of a standard keyboard, so both hands land on gel rather than the desk edge. What sets it apart is the ventilation Kensington moulds between the gel: it lets the skin underneath breathe, so the hand stays cool and dry over a long stretch. A non-skid base keeps it from sliding as you type, and Kensington's years of office-accessory kit show in the finish. The honest limits are the price of keeping it simple: at full length it overhangs a compact or tenkeyless board, and it is one piece, so the mouse hand is on its own.
 
 **Pros**
-- ✓ A 45.7 cm pad sized to run the width of a full-size keyboard, so both hands rest on foam
-- ✓ Anti-slip natural rubber base keeps it still, with a stitched edge that resists fraying
+- ✓ A 48 cm Duo Gel bar sized for a full-size keyboard, so both hands rest on gel
+- ✓ Ventilation moulded between the gel keeps the hand cool, on a base that grips the desk
 
 **Cons**
 - ✗ Cut for a full-size board, so it overhangs a compact or tenkeyless keyboard
@@ -37,7 +37,7 @@ For a standard board and a typing-heavy day, this is the one to reach for first.
 **Who it's for:** Anyone on a full-size keyboard who wants a single, stay-put pad for the typing hands and nothing else to think about.
 **Who it's not for:** A compact or tenkeyless board the full-size bar would overhang, or someone who also wants the mouse side cushioned.
 
-[Check price](https://www.amazon.co.uk/dp/B07GP7JXQY?linkCode=ll2&tag=homesetuppicks-21)
+[Check price](https://www.amazon.co.uk/dp/B0178FBICI?linkCode=ll2&tag=homesetuppicks-21)
 
 ---
 
@@ -49,7 +49,7 @@ Scorecard: Capability 8.5/10 - Versatility 8.9/10 - Build 8.0/10 - Value 8.5/10 
 
 Fit for this guide: The kit-the-whole-desk option: a matched keyboard rest, mouse rest and coaster, so both hands get support for the price of one pick.
 
-This is the one for setting a desk up from scratch or giving both hands a cushion in a single buy. It is three pieces: a keyboard rest, a smaller mouse rest and a round coaster, all in silky gel-infused memory foam on a non-slip base. The appeal is the matching: you get the keyboard bar and the mouse pad in one consistent style, rather than two separate pieces that never quite agree. The trade-offs are modest and worth knowing. Gel-infused memory foam moulds well but runs a touch warmer than a firmer straight-gel pad, so hands that run hot may prefer the Kensington's cooler surface, and the bundled coaster is a throw-in you may never unwrap. For covering both hands at once, the set is the sensible buy.
+This is the one for setting a desk up from scratch or giving both hands a cushion in a single buy. It is three pieces: a keyboard rest, a smaller mouse rest and a round coaster, all in silky gel-infused memory foam on a non-slip base. The appeal is the matching: you get the keyboard bar and the mouse pad in one consistent style, rather than two separate pieces that never quite agree. The trade-offs are modest and worth knowing. Gel-infused memory foam moulds well but runs a touch warmer than a firmer straight-gel pad, so hands that run hot may prefer the cooler, firmer feel of a straight-gel pad, and the bundled coaster is a throw-in you may never unwrap. For covering both hands at once, the set is the sensible buy.
 
 **Pros**
 - ✓ Covers both hands, a keyboard rest and a matched mouse rest, in one purchase
@@ -93,15 +93,15 @@ Add this when the keyboard side is fine and it is the mouse hand that is tired b
 
 ## Quick verdict
 
-Let the tired hand and the keyboard you own settle this, not a row of star ratings. Typing all day on a full-size board? The **[HyperX Wrist Rest for Full-Size Keyboards](https://www.amazon.co.uk/dp/B07GP7JXQY?linkCode=ll2&tag=homesetuppicks-21)** is the stay-put bar most people should start with. Setting up a whole desk, or want both hands cushioned at once? The **[Gimars Gel Memory Foam Wrist Rest Set (3-Piece)](https://www.amazon.co.uk/dp/B01M11FLUJ?linkCode=ll2&tag=homesetuppicks-21)** covers the keyboard and the mouse in one matched buy. Only the mouse hand complaining? The **[Kensington Duo Gel Mouse Pad with Wrist Rest](https://www.amazon.co.uk/dp/B018GFBCO8?linkCode=ll2&tag=homesetuppicks-21)** handles that side and leaves the rest of the desk alone. Sorting out the whole sitting position too? Our [under-desk footrest guide](best-footrest-under-desk-uk.html) and [anti-fatigue mat guide](best-anti-fatigue-mat-for-standing-desk-uk.html) cover the other comfort pieces, and the [desk mat and cable guide](best-desk-mat-and-cable-management-uk.html) sorts the surface under it all.
+Let the tired hand and the keyboard you own settle this, not a row of star ratings. Typing all day on a full-size board? The **[Kensington Duo Gel Ventilated Keyboard Wrist Rest](https://www.amazon.co.uk/dp/B0178FBICI?linkCode=ll2&tag=homesetuppicks-21)** is the stay-put bar most people should start with. Setting up a whole desk, or want both hands cushioned at once? The **[Gimars Gel Memory Foam Wrist Rest Set (3-Piece)](https://www.amazon.co.uk/dp/B01M11FLUJ?linkCode=ll2&tag=homesetuppicks-21)** covers the keyboard and the mouse in one matched buy. Only the mouse hand complaining? The **[Kensington Duo Gel Mouse Pad with Wrist Rest](https://www.amazon.co.uk/dp/B018GFBCO8?linkCode=ll2&tag=homesetuppicks-21)** handles that side and leaves the rest of the desk alone. Sorting out the whole sitting position too? Our [under-desk footrest guide](best-footrest-under-desk-uk.html) and [anti-fatigue mat guide](best-anti-fatigue-mat-for-standing-desk-uk.html) cover the other comfort pieces, and the [desk mat and cable guide](best-desk-mat-and-cable-management-uk.html) sorts the surface under it all.
 
 ## Gel or memory foam: what the fill changes
 
-The fill is the choice the thin round-ups skip, and it is a real one. Plain memory foam moulds to the shape of your hand for a soft, sink-in feel, but foam on its own holds heat, so it can turn warm under the wrist over a long stretch. Gel-infused memory foam, which the HyperX bar and the Gimars set both use, runs cooler than plain foam because the gel draws heat away while keeping the mould-to-your-hand give. A straight-gel pad like the Kensington is firmer and cooler still, with less sink, which some people find steadier and others find too hard. There is no right answer: warm hands and a liking for a cool, firm surface point to gel, while a softer, moulded feel points to memory foam. Both memory-foam picks here add gel precisely to keep the warm-foam problem in check.
+The fill is the choice the thin round-ups skip, and it is a real one. Plain memory foam moulds to the shape of your hand for a soft, sink-in feel, but foam on its own holds heat, so it can turn warm under the wrist over a long stretch. Gel-infused memory foam, which the Gimars set uses, runs cooler than plain foam because the gel draws heat away while keeping the mould-to-your-hand give. A straight-gel pad, which both the Kensington keyboard bar and the Kensington mouse pad use, is firmer and cooler still, with less sink, which some people find steadier and others find too hard. There is no right answer: warm hands and a liking for a cool, firm surface point to gel, while a softer, moulded feel points to memory foam. The Gimars set adds gel to its foam precisely to keep the warm-foam problem in check, splitting the difference.
 
 ## Size and a base that stays put
 
-Two practical things decide whether a wrist rest is a pleasure or an irritation, and neither is the headline. The first is length. A keyboard rest wants to match the width of your board: the HyperX pad is 45.7 cm, cut for a full-size keyboard, so on a compact or tenkeyless board it hangs off both ends, and on a full-size board a shorter pad leaves a hand unsupported. Measure the front edge of your keyboard before you buy. The second is the base. A rest that slides forward every time your hands brush it is more nuisance than help, so the grip underneath matters as much as the cushion on top: the HyperX sits on anti-slip natural rubber, and the Gimars and Kensington each use non-slip bases of their own. If a listing is vague about what stops it wandering, treat that as a mark against it.
+Two practical things decide whether a wrist rest is a pleasure or an irritation, and neither is the headline. The first is length. A keyboard rest wants to match the width of your board: a full-size rest like the Kensington bar spans a standard keyboard, so on a compact or tenkeyless one it hangs off both ends, and a shorter pad leaves a hand unsupported. Measure the front edge of your keyboard before you buy. The second is the base. A rest that slides forward every time your hands brush it is more nuisance than help, so the grip underneath matters as much as the cushion on top: the Kensington keyboard bar sits on a non-skid base, and the Gimars set and the Kensington mouse pad each use non-slip bases of their own. If a listing is vague about what stops it wandering, treat that as a mark against it.
 
 ## What a wrist rest is, and what it is not
 
@@ -109,18 +109,18 @@ Worth being plain here, because this category is oversold more than most. A wris
 
 ## How we chose
 
-The sort started with one question, which hand wants the cushion, so the three picks are answers to three different jobs rather than near-copies of each other ranked by how many people bought them. One is a bar for the typing hands, one is a kit for both, and one is a mouse pad with the rest built in. The specifics behind each come straight from the maker and the live listing: HyperX's 45.7 cm pad, its gel-infused memory foam and natural-rubber base; the three pieces and gel memory foam in the Gimars kit; the gel pillow, ventilation channel and wipe-clean top on the Kensington. Anywhere a listing stayed vague, or reached for health language, the claim stayed off the page. None of these have been on our own desks for months, so we mark them spec-checked, not hands-on, and judge each on its design and materials alone. We only shortlist rests that are genuinely orderable from Amazon UK today. You will not find a price, a star rating or a review tally anywhere above, by choice: those move from one week to the next, and a figure that fits now can be wrong by the time this reaches you.
+The sort started with one question, which hand wants the cushion, so the three picks are answers to three different jobs rather than near-copies of each other ranked by how many people bought them. One is a bar for the typing hands, one is a kit for both, and one is a mouse pad with the rest built in. The specifics behind each come straight from the maker and the live listing: the Kensington keyboard bar's full-length Duo Gel and its moulded ventilation; the three pieces and gel memory foam in the Gimars kit; the gel pillow, ventilation channel and wipe-clean top on the Kensington mouse pad. Anywhere a listing stayed vague, or reached for health language, the claim stayed off the page. None of these have been on our own desks for months, so we mark them spec-checked, not hands-on, and judge each on its design and materials alone. We only shortlist rests that are genuinely orderable from Amazon UK today. You will not find a price, a star rating or a review tally anywhere above, by choice: those move from one week to the next, and a figure that fits now can be wrong by the time this reaches you.
 
 ## FAQ
 
 **Q: Do I want a keyboard rest, a mouse rest, or both?**
-A: Follow the tired hand. Typing hands that want a cushion point to a keyboard rest like the HyperX, the single piece to add. For the mouse hand, a mouse pad with a built-in rest like the Kensington handles that side. Covering both, or setting a desk up from scratch, a matched set like the Gimars does the lot in one buy.
+A: Follow the tired hand. Typing hands that want a cushion point to a keyboard rest like the Kensington keyboard bar, the single piece to add. For the mouse hand, a mouse pad with a built-in rest like the Kensington mouse pad handles that side. Covering both, or setting a desk up from scratch, a matched set like the Gimars does the lot in one buy.
 
 **Q: Gel or memory foam - which should I pick?**
-A: Neither is better outright; they feel different. Memory foam moulds and feels soft but holds warmth; gel is firmer and runs cooler. Gel-infused memory foam, which two of our picks use, splits the difference by keeping the soft mould while shedding some heat. If your hands tend to run hot, lean gel; if you want the pad to give and mould under the wrist, lean memory foam.
+A: Neither is better outright; they feel different. Memory foam moulds and feels soft but holds warmth; gel is firmer and runs cooler. Gel-infused memory foam, which the Gimars set uses, splits the difference by keeping the soft mould while shedding some heat. If your hands tend to run hot, lean gel; if you want the pad to give and mould under the wrist, lean memory foam.
 
 **Q: Does the size of the wrist rest matter?**
-A: For a keyboard rest, yes. It wants to match your board: the HyperX is 45.7 cm for a full-size keyboard, so it overhangs a compact or tenkeyless board, and a pad shorter than your keyboard leaves a hand unsupported. Measure the front edge of your keyboard first. A mouse rest is less fussy, since it only has to suit the one hand.
+A: For a keyboard rest, yes. It wants to match your board: a full-size rest spans a standard keyboard and hangs off a compact or tenkeyless one, while a pad shorter than your board leaves a hand unsupported. Measure the front edge of your keyboard first. A mouse rest is less fussy, since it only has to suit the one hand.
 
 **Q: Will a wrist rest sort out sore wrists?**
 A: We will not tell you it will. A wrist rest is a comfort item, a softer place to settle your hands between typing, and nothing on this page is a health claim. If your wrists or hands are genuinely bothering you, speak to a GP or physiotherapist rather than relying on a pad. What a good rest offers is comfort over a long session, not a remedy.
