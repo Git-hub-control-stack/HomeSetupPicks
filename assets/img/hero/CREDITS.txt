@@ -2,7 +2,7 @@ Hero images - source and licence record
 =========================================
 Pexels photos: https://www.pexels.com/license/ (free for commercial use, no attribution required).
 Owned photos: the editor's own product photographs. All cropped to 1200x630.
-Updated 2026-12-09 via fetch_heroes.py
+Updated 2026-12-15 via fetch_heroes.py
 
 accessories.jpg  Josh Sorenson  https://www.pexels.com/photo/black-flat-screen-computer-monitor-1714208/
 audio.jpg  Melike  B  https://www.pexels.com/photo/white-apple-airpods-on-macbook-10357008/
@@ -47,6 +47,7 @@ posts/office-chair-gas-lift-class-explained.jpg  晶 朱  https://www.pexels.com
 posts/office-chair-height-explained.jpg  Curtis Adams  https://www.pexels.com/photo/brown-wooden-table-with-chair-4682135/
 posts/office-chair-mesh-vs-fabric-explained.jpg  Aheed Baithul Nafia  https://www.pexels.com/photo/conference-room-with-chairs-and-table-17739893/
 posts/office-chair-seat-depth-explained.jpg  Jakub Zerdzicki  https://www.pexels.com/photo/chairs-by-desk-in-office-with-large-windows-16926422/
+posts/office-chair-sinking-explained.jpg  Andrey Matveev  https://www.pexels.com/photo/black-gas-lift-cylinders-on-yellow-background-33453387/
 posts/office-chair-tilt-tension-explained.jpg  Alpha En  https://www.pexels.com/photo/modern-home-office-with-ergonomic-chair-and-monitor-31726650/
 posts/office-chair-weight-limit-explained.jpg  minhphuc .workspace  https://www.pexels.com/photo/modern-home-office-setup-with-stylish-decor-30836165/
 posts/screen-glare-explained.jpg  Jakub Zerdzicki  https://www.pexels.com/photo/modern-office-desk-with-sunlit-laptop-and-monitor-34109327/
