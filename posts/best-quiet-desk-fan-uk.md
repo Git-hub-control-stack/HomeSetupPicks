@@ -1,6 +1,6 @@
 # Best Quiet Desk Fan UK 2026
 
-For a quiet desk fan, the one we would buy is the Iris Ohyama Woozoo, an oscillating table fan that sweeps air around the room and the only one here with a published noise figure: Iris Ohyama rates it at 35 decibels. Our budget pick is the Dreo, a 9-inch oscillating air circulator that Dreo sells as a quiet fan. A desk fan earns its place in a home office only if you can forget it is on. The moment it rattles or drones it starts competing with your own thoughts, and it turns up on every call as a wash of background hiss. The catch is that quiet and powerful tend to pull against each other. A fan gentle enough to sit beside your keyboard rarely moves much air past it, and the one that keeps a whole room comfortable is often the one you reach to switch off when someone dials in. Where a maker's figure is all there is to go on, this guide says so rather than dressing a marketing number up as a measurement.
+For a quiet desk fan, the one we would buy is the Iris Ohyama Woozoo, an oscillating table fan that sweeps air around the room, rated by Iris Ohyama at 35 decibels. Our budget pick is the EasyAcc, a 9-inch USB desk fan that EasyAcc rates lower still at 25 decibels, though it is built to cool you at the desk rather than the whole room. A desk fan earns its place in a home office only if you can forget it is on. The moment it rattles or drones it starts competing with your own thoughts, and it turns up on every call as a wash of background hiss. The catch is that quiet and powerful tend to pull against each other. A fan gentle enough to sit beside your keyboard rarely moves much air past it, and the one that keeps a whole room comfortable is often the one you reach to switch off when someone dials in. Where a maker's figure is all there is to go on, this guide says so rather than dressing a marketing number up as a measurement.
 
 ## Two fans for a quiet home office
 
@@ -19,7 +19,7 @@ The Woozoo is the fan most home offices should start with, because it cools the 
 - ✓ Ten speed settings and a remote, so the slow end is easy to reach once a call starts
 
 **Cons**
-- ✗ Its listing names a remote, where the Dreo's adds Alexa
+- ✗ A full table fan that wants a bit of desk or floor space, where a small USB fan tucks in beside the keyboard
 - ✗ The 35 decibels comes with no speed attached, so expect more noise at the top of its 10 settings
 
 **Who it's for:** Anyone who wants one fan to keep a whole home office moving and oscillating, and can give it a bit of desk or floor space.
@@ -29,34 +29,34 @@ The Woozoo is the fan most home offices should start with, because it cools the 
 
 ---
 
-### 2. Dreo Smart Table Fan (9-inch) - Best Budget
+### 2. EasyAcc 9-inch USB Desk Fan - Best Budget
 
-**HSP Score: 8.6 / 10** - A 9-inch oscillating air circulator Dreo sells as a quiet fan, with voice and Wi-Fi control. Our budget pick.
+**HSP Score: 8.5 / 10** - A 9-inch USB desk fan with EasyAcc's own 25-decibel quiet figure and a head that tilts to aim. Our budget pick.
 
-Scorecard: Capability 8.5/10 - Versatility 8.9/10 - Build 8.0/10 - Value 8.9/10 - Fit 8.5/10
+Scorecard: Capability 8.5/10 - Versatility 8.0/10 - Build 8.5/10 - Value 8.9/10 - Fit 8.5/10
 
-Fit for this guide: Oscillation, four speeds and a 12-hour timer suit a working day, but it has no published noise figure to back the quiet claim.
+Fit for this guide: The only pick here with a published quiet figure, EasyAcc's 25 decibels, running off USB, though just two speeds and a hand-tilted head.
 
-Where the Dreo goes further than the Woozoo is control. Its listing describes a 9-inch air circulator with 120 and 90 degree oscillation, four speeds and a 12-hour timer, run from a remote, by voice through Alexa, or over Wi-Fi. Dreo calls it a quiet fan for the office, but the listing gives no decibel figure, so there is no number to hold that word to; how loud it runs at the speed you actually use is the part to check once it arrives. Dreo gives no room-size figure either, so it makes no promise about how warm a room it will handle.
+Where the EasyAcc parts from the Woozoo is purpose: it is a personal fan, not a room one. EasyAcc lists a 9-inch USB desk fan with two speeds and a head that tilts through 180 degrees, so you aim it at yourself rather than sweep it across a room. What earns it the budget slot is the number on the box: EasyAcc rates it at 25 decibels, lower than the Woozoo's 35, so on paper it is the quieter of the two at its gentlest. As with any fan that figure comes with no speed attached, so read it as the floor it can reach rather than the level it runs at all day, and with two speeds rather than ten there is less room to trim the breeze. It runs off USB, which means a spare port or a plug adapter rather than its own mains lead.
 
 **Pros**
-- ✓ Dreo lists 120 and 90 degree oscillation, so it can sweep air rather than hold one stream on you
-- ✓ Remote, voice and Wi-Fi control, four speeds and a 12-hour timer
+- ✓ A published decibel figure at the budget end, where many cheap fans give none, so the quiet claim has a number behind it
+- ✓ Runs off a USB port and has a metal body, so it sits light on the desk and moves easily between rooms
 
 **Cons**
-- ✗ No published noise figure, so quiet is Dreo's word rather than a decibel rating
-- ✗ No room-coverage figure from Dreo, where the Woozoo gives one
+- ✗ Two speeds and a head you tilt by hand, where the Woozoo oscillates on its own across ten settings
+- ✗ A personal fan aimed at you, not a room one, so it gives no coverage figure the way the Woozoo does
 
-**Who it's for:** Anyone who would rather control the fan by voice than reach for a remote.
+**Who it's for:** Anyone cooling themselves at the desk who wants the lowest decibel rating in this guide, not a whole room of airflow.
 **Who it's not for:** Anyone cooling a whole room, where the Woozoo's stated 43 square metres is the clearer promise.
 
-[Check price](https://www.amazon.co.uk/dp/B0BSNCGBDH?linkCode=ll2&tag=homesetuppicks-21)
+[Check price](https://www.amazon.co.uk/dp/B07PM9PBQY?linkCode=ll2&tag=homesetuppicks-21)
 
 ---
 
 ## Quick verdict
 
-For most home offices the fan we would run is the **[Iris Ohyama Woozoo Table Fan](https://www.amazon.co.uk/dp/B07TC59P3J?linkCode=ll2&tag=homesetuppicks-21)**: it oscillates to work the whole room and has a slow end to its 10 speeds for calls. As our budget pick, the **[Dreo Smart Table Fan (9-inch)](https://www.amazon.co.uk/dp/B0BSNCGBDH?linkCode=ll2&tag=homesetuppicks-21)** oscillates as well and can be run through Alexa. We looked for a premium fan to sit above both and did not find one today that we could stand behind and link to a buyable listing, so this guide stays at two picks. We will add a third when one is worth the money.
+For most home offices the fan we would run is the **[Iris Ohyama Woozoo Table Fan](https://www.amazon.co.uk/dp/B07TC59P3J?linkCode=ll2&tag=homesetuppicks-21)**: it oscillates to work the whole room and has a slow end to its 10 speeds for calls. As our budget pick, the **[EasyAcc 9-inch USB Desk Fan](https://www.amazon.co.uk/dp/B07PM9PBQY?linkCode=ll2&tag=homesetuppicks-21)** aims a quieter rated 25 decibels at your own chair and runs off a USB port. We looked for a premium fan to sit above both and did not find one today that we could stand behind and link to a buyable listing, so this guide stays at two picks. We will add a third when one is worth the money.
 
 ## How silent can a desk fan be?
 
@@ -73,7 +73,7 @@ If it is the laptop itself that runs hot rather than you, a fan is the wrong too
 
 ## How we chose
 
-The order here comes down to one thing we kept checking against: could you leave this fan running all day, calls included, and stop noticing it was on? Coverage and oscillation are what make the Woozoo the answer for a whole room, so it leads, with the Dreo as our budget pick. We have not lived with either fan ourselves, so both sit in the spec-checked tier rather than the hands-on one, and every noise and airflow figure on this page is the maker's own rating lifted from the live listing, never something we measured or guessed. Nobody paid for a place here, and you will not find a price or a star count anywhere on the page, because both drift from week to week and a number pinned down today would only mislead you later.
+The order here comes down to one thing we kept checking against: could you leave this fan running all day, calls included, and stop noticing it was on? Coverage and oscillation are what make the Woozoo the answer for a whole room, so it leads, with the EasyAcc as our budget pick. We have not lived with either fan ourselves, so both sit in the spec-checked tier rather than the hands-on one, and every noise and airflow figure on this page is the maker's own rating lifted from the live listing, never something we measured or guessed. Nobody paid for a place here, and you will not find a price or a star count anywhere on the page, because both drift from week to week and a number pinned down today would only mislead you later.
 
 ## FAQ
 
@@ -81,10 +81,10 @@ The order here comes down to one thing we kept checking against: could you leave
 A: There is no agreed line, and makers do not all measure the same way, so treat a decibel rating as a guide: lower is quieter, and distance and fan speed change what you hear. The Woozoo here is rated at 35 decibels by its maker. If your calls run through a [conference call speaker](best-speakerphone-for-work-calls-uk.html) on the desk, which hears the room around it rather than just your mouth, the gentle setting is the one to run.
 
 **Q: Which of these two should I buy?**
-A: If you want to cool the whole room, the oscillating Iris Ohyama Woozoo is the all-round choice. If you would rather run it through Alexa or over Wi-Fi, take the Dreo.
+A: If you want to cool the whole room, the oscillating Iris Ohyama Woozoo is the all-round choice. If you want the quietest rated fan here pointed at your own chair, with a USB port to run it from, take the EasyAcc.
 
 **Q: Is an air circulator different from a normal desk fan?**
-A: A little. An air circulator, like the Dreo, is shaped to throw a tighter, further-reaching column of air rather than a soft nearby breeze, so it reaches you from a bit further back. For a desk that mostly means you can set it to one side instead of square in front of your face.
+A: A little. An air circulator, like the Woozoo, is shaped to throw a tighter, further-reaching column of air and sweep it around a room, where a personal desk fan like the EasyAcc points a gentler breeze at you from close by. For most desks that means the circulator can sit off to one side while the personal fan works best within arm's reach.
 
 **Q: Will a desk fan help me stay cool on video calls?**
 A: It can keep the air around you moving, which is the comfort most home workers are after in summer. Point an oscillating fan so it sweeps past you rather than straight at a microphone, and keep it on a low speed on calls so the other side does not hear it.
