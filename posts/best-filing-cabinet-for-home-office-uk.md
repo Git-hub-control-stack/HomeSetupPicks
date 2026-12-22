@@ -38,12 +38,12 @@ Scorecard: Capability 8.5/10 - Versatility 8.9/10 - Build 8.9/10 - Value 8.5/10 
 
 Fit for this guide: The under-desk pedestal that looks like furniture, with a lockable Foolscap drawer and a five-year warranty.
 
-A pedestal is the piece built to live permanently under one end of a desk, and this is the one that does it without looking like office surplus. Its listing gives two drawers in a Canadian Oak finish, with the lower drawer set up to take A4 and the deeper Foolscap suspension files, and the whole unit locks and rolls on casters. At 40.4 by 50 by 59.5 cm it is taller and deeper than the overall pick, which is the trade for that proper Foolscap drawer, and the five-year warranty is longer than anything the other two publish. The catch is capacity: two drawers with one of them given over to the shallow top tray means this holds less than a three-drawer cabinet, so it suits the desk that needs one tidy filing drawer close to hand rather than the room that needs to store everything.
+A pedestal is the piece built to live permanently under one end of a desk, and this is the one that does it without looking like office surplus. Its listing gives two drawers in a Canadian Oak finish, with the lower drawer set up to take A4 and the deeper Foolscap suspension files, and the whole unit locks and rolls on casters. At 40.4 by 50 by 59.5 cm it is taller and deeper than the overall pick, which is the trade for that proper Foolscap drawer, and it comes with a five-year warranty. The catch is capacity: two drawers with one of them given over to the shallow top tray means this holds less than a three-drawer cabinet, so it suits the desk that needs one tidy filing drawer close to hand rather than the room that needs to store everything.
 
 **Pros**
 - ✓ A proper Foolscap filing drawer, not just a shallow letter-size tray
 - ✓ Canadian Oak finish reads as furniture, so it suits a room rather than a cupboard
-- ✓ Five-year warranty, the longest stated among these three picks
+- ✓ Five-year warranty
 
 **Cons**
 - ✗ Two drawers with one filing drawer, so it holds less than a three-drawer cabinet
@@ -64,12 +64,12 @@ Scorecard: Capability 9.4/10 - Versatility 8.5/10 - Build 9.8/10 - Value 8.5/10 
 
 Fit for this guide: The heavy-duty choice when you file a lot of paper: three Foolscap drawers in a lockable steel cabinet that ships assembled.
 
-When the filing is the point rather than an afterthought, this is the cabinet to buy. It is a full-height welded-steel unit at 62 by 47 by 101.5 cm, with three deep drawers that each take Foolscap suspension files and open to 100 percent extension, so you reach the file at the very back rather than fishing for it. Two features earn the build score: it locks with two keys, and it has an anti-tilt interlock, which lets only one loaded drawer open at a time and so lowers the risk of a full cabinet tipping forward. It ships assembled, which matters on a steel unit this size, and the slides carry a long stated guarantee. The trade is plain in its shape: at over a metre tall it does not tuck under a desk, it stands beside one, and it is fixed rather than mobile, so decide where it lives before it arrives.
+When the filing is the point rather than an afterthought, this is the cabinet to buy. It is a full-height welded-steel unit at 62 by 47 by 101.5 cm, with three deep drawers that each take Foolscap suspension files and open to 100 percent extension, so you reach the file at the very back rather than fishing for it. Two features earn the build score: it locks, with two keys supplied, and it has an anti-tilt mechanism, there to lower the risk of a full cabinet tipping forward. It ships assembled, which matters on a steel unit this size. The trade is plain in its shape: at over a metre tall it does not tuck under a desk, it stands beside one, and it is fixed rather than mobile, so decide where it lives before it arrives.
 
 **Pros**
 - ✓ Three deep Foolscap drawers at 100 percent extension, so the back of each drawer is reachable
-- ✓ Anti-tilt interlock opens one loaded drawer at a time, which lowers the risk of tipping
-- ✓ Welded steel that ships assembled, with a long stated guarantee on the drawer slides
+- ✓ Anti-tilt mechanism, which a tall cabinet should have
+- ✓ Welded steel that ships assembled, with drawer slides guaranteed for 15 years
 
 **Cons**
 - ✗ A full-height footprint that needs its own floor space, not an under-desk slot
@@ -93,7 +93,7 @@ A filing cabinet is bought on a handful of facts, and the one most buyers get wr
 1. **Where it has to go, and how tall that lets it be.** The first measurement is not the cabinet, it is your gap. A mobile cabinet or pedestal under about 60 cm tall can live under a desk; a full-height unit over a metre stands beside one and needs clear floor. Measure the slot under your desk apron before you choose a shape, and if you are also sizing the desk itself our [desk-depth guide](how-deep-should-a-home-office-desk-be.html) covers the clearance a pedestal needs underneath. If you have not bought the desk yet, a [small desk that builds in its own drawers](best-small-home-office-desk-with-drawers-uk.html) carries some of this storage so a separate cabinet is one less thing to fit.
 2. **A4 or Foolscap, and suspension files.** UK filing hangs in suspension files, and those come in A4 and the slightly wider Foolscap. A drawer built only for A4 will not take a Foolscap file, so if your existing files are Foolscap, check the drawer says so, as the pedestal and the full-height pick here both state.
 3. **The lock, and how many keys.** The reason to buy a cabinet rather than a drawer unit is that it locks. Check it comes with a key and whether one key covers every drawer, since a linked lock is one turn to secure the lot. All three of our picks state a lock, and two tell you how many keys come with it; always confirm it on the live listing.
-4. **Mobile or fixed, and anti-tilt.** Casters let a cabinet roll out for the back drawer and away afterwards, which is worth a lot in a small room. A tall fixed cabinet should instead have an anti-tilt interlock so only one loaded drawer opens at once, because a full upper drawer on an empty base is how cabinets tip. If you are tidying the rest of the desk while you are at it, our [desk mat and cable management guide](best-desk-mat-and-cable-management-uk.html) and the [under-desk keyboard tray guide](best-under-desk-keyboard-tray-uk.html) cover the gear that shares that footprint.
+4. **Mobile or fixed, and anti-tilt.** Casters let a cabinet roll out for the back drawer and away afterwards, which is worth a lot in a small room. A tall fixed cabinet should instead have an anti-tilt mechanism, because a full upper drawer pulled out over an empty base can tip it. Load the bottom drawer first. If you are tidying the rest of the desk while you are at it, our [desk mat and cable management guide](best-desk-mat-and-cable-management-uk.html) and the [under-desk keyboard tray guide](best-under-desk-keyboard-tray-uk.html) cover the gear that shares that footprint.
 
 Get those four right and the drawer count takes care of itself: buy the shape that fits your space and your file size, then the one with enough drawers for what you actually keep.
 
