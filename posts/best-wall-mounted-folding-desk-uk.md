@@ -31,9 +31,9 @@ For most rooms the desk to reach for first is the one that does the single job c
 
 ### 2. COSTWAY Wall-Mounted Drop-Leaf Folding Desk - Best Budget
 
-**HSP Score: 8.5 / 10** - A compact 80 by 60 cm leaf for the tightest corner.
+**HSP Score: 8.4 / 10** - A compact 80 by 60 cm leaf for the tightest corner.
 
-Scorecard: Capability 7.6/10 - Versatility 8.5/10 - Build 8.5/10 - Value 8.9/10 - Fit 8.9/10
+Scorecard: Capability 7.6/10 - Versatility 8.5/10 - Build 8.5/10 - Value 8.5/10 - Fit 8.9/10
 
 Fit for this guide: The least desk for the least space: an 80 by 60 cm leaf for a corner too tight for anything larger.
 
@@ -106,7 +106,7 @@ The test for a wall desk is not how it photographs but what the room looks like 
 ## FAQ
 
 **Q: What is a drop-leaf wall desk?**
-A: It is a work surface fixed straight to the wall on a bracket or hinge. The leaf lifts up when you want to work and drops down out of the way when you are finished, and the whole thing hangs off the wall rather than resting on legs. That is what sets it apart from a table that happens to collapse.
+A: It is a work surface fixed straight to the wall on a bracket or hinge. The leaf folds out when you want to work and folds back against the wall when you are finished, and the whole thing hangs off the wall rather than resting on legs. That is what sets it apart from a table that happens to collapse.
 
 **Q: Can you leave a wall-mounted folding desk up all the time?**
 A: Yes. Folding is an option rather than a rule, so you can keep the leaf raised and use it as a fixed surface every day, dropping it only when you want the room back for something else. The hinge or bracket is built to be left open, not just for the odd session.

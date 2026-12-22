@@ -62,11 +62,11 @@ Scorecard: Capability 8.5/10 - Versatility 8.5/10 - Build 8.0/10 - Value 8.5/10 
 
 Fit for this guide: A curved wooden board your feet can rock and shift on, for anyone whose feet will not stay planted.
 
-Fidgeters know the feeling: sit down and a foot is already jiggling or the legs are shifting about. A fixed rest just gets in the way there, and a rocker is the answer. The StrongTek is a curved board in solid natural wood: the underside is rounded, so it tips back and forth and your feet rock with it instead of sitting locked in one spot. It comes into its own at a standing desk too, where you can rock on it while you are on your feet. Being solid natural wood, it doubles as a plain footstool when you are not at the desk. The trade-off is that it does not adjust: it is one shape at one height, so it is a movement tool rather than a fit correction, and if your real problem is feet that do not reach the floor at all, the adjustable platform above solves that better. Buy this one for the rocking, not the height.
+Fidgeters know the feeling: sit down and a foot is already jiggling or the legs are shifting about. A fixed rest just gets in the way there, and a rocker is the answer. The StrongTek is a curved board in natural wood: the underside is rounded, so it tips back and forth and your feet rock with it instead of sitting locked in one spot. It comes into its own at a standing desk too, where you can rock on it while you are on your feet, once you have checked the maker's weight limit. Do not use it as a step. The trade-off is that it does not adjust: it is one shape at one height, so it is a movement tool rather than a fit correction, and if your real problem is feet that do not reach the floor at all, the adjustable platform above solves that better. Buy this one for the rocking, not the height.
 
 **Pros**
 - ✓ A rounded underside lets your feet rock and shift instead of sitting still
-- ✓ Solid natural wood that doubles as a footstool away from the desk
+- ✓ Natural wood, with no cover to wash
 
 **Cons**
 - ✗ Fixed height and shape, so it corrects movement rather than how far your feet reach
@@ -93,7 +93,7 @@ The three types are not better and worse versions of one thing; they do differen
 
 ## What to check before you buy
 
-Once you have the type, three practical things decide whether it stays put and gets used. The first is the base: on a hard floor a footrest slides unless it has a non-slip underside or enough weight to stay put, so if you are on laminate or wood rather than carpet, check for a grippy base. The second is size and where it sits: measure the gap under your desk, because a broad platform or a wide board needs room to sit without fouling the desk legs or a drawer, and a rest you keep kicking out of the way is a rest you stop using. The third applies mainly to the cushion: a foam top picks up dust and marks, so a removable, washable cover is worth having, while a hard platform or a wooden board just wipes clean. If the rest doubles as a footstool, as the wooden one does, it is also worth a look at how much weight the maker says it takes before you stand on it.
+Once you have the type, three practical things decide whether it stays put and gets used. The first is the base: on a hard floor a footrest slides unless it has a non-slip underside or enough weight to stay put, so if you are on laminate or wood rather than carpet, check for a grippy base. The second is size and where it sits: measure the gap under your desk, because a broad platform or a wide board needs room to sit without fouling the desk legs or a drawer, and a rest you keep kicking out of the way is a rest you stop using. The third applies mainly to the cushion: a foam top picks up dust and marks, so a removable, washable cover is worth having, while a hard platform or a wooden board just wipes clean. If you plan to stand on the wooden rocker at a standing desk, find the maker's weight limit first.
 
 ## How we chose
 
@@ -114,7 +114,7 @@ A: It can, if it has a smooth base and little weight. On laminate, wood or tile,
 A: Either can work, and some let you choose. A flat platform gives your feet a level place to sit; an angled or tilting top lets you point your toes up or down to suit how you like them. The foam cushion here lets you set the angle, while the wooden rocker moves through a range as it tips. Pick whichever feels natural rather than chasing a single correct angle.
 
 **Q: Can a footrest double as a footstool?**
-A: A solid one can. The wooden rocker here is solid natural wood, so it works as a plain footstool away from the desk as well as a rocker under it. A foam cushion is made to rest feet on rather than take standing weight, so check the maker's stated weight limit before you stand on any footrest.
+A: Not as a step. The wooden rocker has a rounded underside, so it tips under you, and a foam cushion is made to rest feet on rather than take standing weight. For reaching a shelf, use a step stool with a stated weight limit.
 
 ---
 

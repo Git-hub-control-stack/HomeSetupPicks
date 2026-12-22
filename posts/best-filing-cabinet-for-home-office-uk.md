@@ -64,11 +64,11 @@ Scorecard: Capability 9.4/10 - Versatility 8.5/10 - Build 9.8/10 - Value 8.5/10 
 
 Fit for this guide: The heavy-duty choice when you file a lot of paper: three Foolscap drawers in a lockable steel cabinet that ships assembled.
 
-When the filing is the point rather than an afterthought, this is the cabinet to buy. It is a full-height welded-steel unit at 62 by 47 by 101.5 cm, with three deep drawers that each take Foolscap suspension files and open to 100 percent extension, so you reach the file at the very back rather than fishing for it. Two features earn the build score: it locks with two keys, and it has an anti-tilt interlock, which lets only one loaded drawer open at a time so a full cabinet cannot topple forward onto you. It ships assembled, which matters on a steel unit this size, and the slides carry a long stated guarantee. The trade is plain in its shape: at over a metre tall it does not tuck under a desk, it stands beside one, and it is fixed rather than mobile, so decide where it lives before it arrives.
+When the filing is the point rather than an afterthought, this is the cabinet to buy. It is a full-height welded-steel unit at 62 by 47 by 101.5 cm, with three deep drawers that each take Foolscap suspension files and open to 100 percent extension, so you reach the file at the very back rather than fishing for it. Two features earn the build score: it locks with two keys, and it has an anti-tilt interlock, which lets only one loaded drawer open at a time and so lowers the risk of a full cabinet tipping forward. It ships assembled, which matters on a steel unit this size, and the slides carry a long stated guarantee. The trade is plain in its shape: at over a metre tall it does not tuck under a desk, it stands beside one, and it is fixed rather than mobile, so decide where it lives before it arrives.
 
 **Pros**
 - ✓ Three deep Foolscap drawers at 100 percent extension, so the back of each drawer is reachable
-- ✓ Anti-tilt interlock opens one loaded drawer at a time, so a full cabinet will not topple
+- ✓ Anti-tilt interlock opens one loaded drawer at a time, which lowers the risk of tipping
 - ✓ Welded steel that ships assembled, with a long stated guarantee on the drawer slides
 
 **Cons**
@@ -104,7 +104,7 @@ Home offices file paper three different ways, so we picked one honest answer for
 ## FAQ
 
 **Q: What is the difference between A4 and Foolscap filing?**
-A: Both are suspension-file sizes that hang on rails inside a drawer, but Foolscap is a little wider than A4, so a Foolscap drawer takes A4 files too while an A4-only drawer will not take Foolscap. If your existing files are the wider Foolscap, buy a cabinet that states Foolscap, like the pedestal or the full-height pick here.
+A: Both are suspension-file sizes that hang on rails inside a drawer, but Foolscap is a little wider than A4, so an A4-only drawer will not take Foolscap files, and you should only count on A4 files hanging in a Foolscap drawer when the listing says it takes both. If your existing files are the wider Foolscap, buy a cabinet that states Foolscap, like the pedestal or the full-height pick here.
 
 **Q: Do these filing cabinets lock?**
 A: Yes, all three state a lock. The compact overall pick closes all three drawers with the same key, and the full-height cabinet comes with two keys; the pedestal locks as well. A lock is the main reason to choose a filing cabinet over an open drawer unit, so confirm it is listed before you buy.
