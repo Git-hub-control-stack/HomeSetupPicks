@@ -1566,3 +1566,39 @@ html[data-theme="dark"] .site-header {
 }
 html[data-theme="dark"] .back-link { opacity: 1; }
 /* ===== END HSP DARK PALETTE R3 ===== */
+
+/* -- Size table and to-scale drawing (spec_table.py, 2026-12-23) ---- */
+.spec-table { width: 100%; table-layout: fixed; border-collapse: collapse; margin-top: 14px; font-size: 16px; line-height: 1.45; }
+.spec-table th, .spec-table td {
+  padding: 11px 14px; text-align: left; vertical-align: top;
+  border-bottom: 1px solid var(--border); color: var(--text);
+  font-variant-numeric: tabular-nums;
+}
+.spec-table thead th { font-weight: 700; border-bottom: 2px solid var(--border-mid); }
+.spec-table tbody th { font-weight: 600; color: var(--text-soft); }
+.spec-table thead th:first-child { width: 26%; }
+.spec-table tbody tr:last-child th, .spec-table tbody tr:last-child td { border-bottom: none; }
+.spec-table .spec-none { color: var(--muted); }
+[data-theme="dark"] .spec-table .spec-none { color: var(--text-soft); }
+.spec-note, .spec-drawing figcaption { font-size: 15px; line-height: 1.5; color: var(--text-soft); margin: 14px 0 0; }
+.spec-drawing { margin: 26px 0 0; padding-top: 22px; border-top: 1px solid var(--border); }
+.spec-shapes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; align-items: start; }
+.spec-shape svg { display: block; width: 100%; height: auto; }
+.spec-tall .spec-shape svg { max-width: 190px; }
+.spec-shape p { margin: 8px 0 0; font-size: 16px; line-height: 1.4; }
+.spec-shape p b { display: block; }
+.spec-box { fill: var(--blue-light); stroke: var(--blue); stroke-width: 2; vector-effect: non-scaling-stroke; }
+.spec-line { stroke: var(--text-soft); stroke-width: 1.5; stroke-dasharray: 6 5; vector-effect: non-scaling-stroke; }
+.spec-a4 { fill: var(--bg); stroke: var(--muted); stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+@media (max-width: 700px) {
+  .spec-table, .spec-table tbody, .spec-table tr, .spec-table td, .spec-table tbody th { display: block; width: auto; }
+  .spec-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .spec-table tr { padding: 9px 0; border-bottom: 1px solid var(--border); }
+  .spec-table tr:last-child { border-bottom: none; }
+  .spec-table th, .spec-table td { padding: 0; border: none; }
+  .spec-table tbody th { margin-bottom: 4px; color: var(--text); font-weight: 700; }
+  .spec-table td { display: flex; justify-content: space-between; gap: 10px; padding: 3px 0; text-align: right; }
+  .spec-table td::before { content: attr(data-pick); text-align: left; color: var(--text-soft); }
+  .spec-shapes { grid-template-columns: 1fr; gap: 12px; }
+  .spec-tall .spec-shapes { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+}

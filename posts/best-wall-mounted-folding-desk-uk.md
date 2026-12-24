@@ -21,7 +21,7 @@ At 80 by 60 cm the COSTWAY has the deepest leaf here, and depth is what separate
 
 **Cons**
 - ✗ No storage at all
-- ✗ Like the other two, it has bracket support under the leaf, where your legs go
+- ✗ The support bracket sits under the leaf, where your legs go
 
 **Who it's for:** Anyone who wants a proper work surface in a room that does other things too.
 **Who it's not for:** Anyone whose wall or floor space is too tight for a 60 cm deep leaf.
@@ -46,7 +46,7 @@ The leaf is 60 cm wide and 40 cm deep, which is a laptop and a mug rather than a
 
 **Cons**
 - ✗ Too shallow for a monitor with a keyboard in front of it
-- ✗ Wall fixings are not mentioned on the pages we read
+- ✗ Wall fixings are not mentioned for this wood-look version
 
 **Who it's for:** Anyone fitting a laptop spot into a hallway, an alcove or the end of a bed.
 **Who it's not for:** Anyone planning to work a full day at it with a separate screen.
@@ -57,13 +57,13 @@ The leaf is 60 cm wide and 40 cm deep, which is a laptop and a mug rather than a
 
 ### 3. SoBuy Wall-Mounted Folding Desk with 7 Storage Compartments - Best with Storage
 
-**HSP Score: 8.6 / 10** - A wide fold-down leaf with 7 shallow compartments for the small things a desk collects.
+**HSP Score: 8.6 / 10** - A wide fold-down leaf with 7 open compartments for the small things a desk collects.
 
 Scorecard: Capability 8.5/10 - Versatility 8.9/10 - Build 8.5/10 - Value 8.0/10 - Fit 8.9/10
 
-Fit for this guide: The pick when small things need a home too: 7 shallow open compartments alongside a fold-down leaf.
+Fit for this guide: The pick when small things need a home too: 7 open compartments behind a fold-down leaf.
 
-This SoBuy pairs a fold-down leaf with 7 open compartments, so the wall holds some of your things as well as the desk. The leaf is the widest here at 90 cm but only 48 cm deep, and with the shelving behind it the open unit reaches as far into the room as the COSTWAY. Treat the shelving as a home for small things: the compartments are about 12 cm deep, and SoBuy rates all the shelves together at 15 kg, with 33 kg for the leaf. That covers notebooks, chargers and paperbacks, not a printer or a row of lever arch files. The whole unit is 78 cm tall, so it needs a clear patch of wall that it will keep for good. SoBuy's page does not mention screws or wall plugs, so ask or check before you buy.
+This SoBuy pairs a fold-down leaf with 7 open compartments, so the wall holds some of your things as well as the desk. The leaf is the widest here at 90 cm but only 48 cm deep, and with the shelving behind it the open unit reaches as far into the room as the COSTWAY. Treat the shelving as a home for small things: the compartments are about 12 cm deep, and SoBuy rates all the shelves together at 15 kg, with 33 kg for the leaf. That covers notebooks, chargers and paperbacks, not a printer or a row of lever arch files. The whole unit is 78 cm tall, so it needs a clear patch of wall that it will keep for good. The shelves adjust, and the listing says the fittings are included for "suitable walls" without naming which.
 
 **Pros**
 - ✓ 7 open compartments for small things
@@ -82,7 +82,7 @@ This SoBuy pairs a fold-down leaf with 7 open compartments, so the wall holds so
 
 ## Quick verdict
 
-In most small rooms the wall desk to fit first is the **[COSTWAY Wall-Mounted Drop-Leaf Folding Desk](https://www.amazon.co.uk/dp/B07KTY4YKC?linkCode=ll2&tag=homesetuppicks-21)**: a plain white leaf with enough depth to work at, which folds down out of the way. If the space is too tight for that, the **[SoBuy Wall-Mounted Drop-Leaf Table, 60 x 40 cm](https://www.amazon.co.uk/dp/B0C6K458DN?linkCode=ll2&tag=homesetuppicks-21)** is sized for a laptop and little else. And if the same wall has to carry your bits and pieces too, the **[SoBuy Wall-Mounted Folding Desk with 7 Storage Compartments](https://www.amazon.co.uk/dp/B00ABUB15C?linkCode=ll2&tag=homesetuppicks-21)** adds shallow open shelving.
+In most small rooms the wall desk to fit first is the **[COSTWAY Wall-Mounted Drop-Leaf Folding Desk](https://www.amazon.co.uk/dp/B07KTY4YKC?linkCode=ll2&tag=homesetuppicks-21)**: a plain white leaf with enough depth to work at, which folds down out of the way. If the space is too tight for that, the **[SoBuy Wall-Mounted Drop-Leaf Table, 60 x 40 cm](https://www.amazon.co.uk/dp/B0C6K458DN?linkCode=ll2&tag=homesetuppicks-21)** is sized for a laptop and little else. And if the same wall has to carry your bits and pieces too, the **[SoBuy Wall-Mounted Folding Desk with 7 Storage Compartments](https://www.amazon.co.uk/dp/B00ABUB15C?linkCode=ll2&tag=homesetuppicks-21)** adds open shelving.
 
 ## What folding flat actually buys you
 
@@ -90,7 +90,7 @@ A free-standing desk, even a small one, owns its patch of floor every hour of th
 
 ## A bigger leaf or a smaller footprint
 
-Two measurements pull against each other: how much surface you get, and how far it reaches into the room when it is up. Mark the full open depth on the floor with tape (60 cm for the COSTWAY and the shelved SoBuy, 40 cm for the small one), then put your chair behind the line and sit down. If you cannot pull the chair out, go smaller. Screen distance matters as well, and our guide to [how deep a home office desk should be](how-deep-should-a-home-office-desk-be.html) turns that into a figure you can measure. Do not count on a [monitor arm](best-monitor-arm-uk.html) to rescue a shallow leaf: most clamp over the back edge of a desk, and on a wall desk that edge is against the wall.
+Two measurements pull against each other: how much surface you get, and how far it reaches into the room when it is up. Mark the full open depth on the floor with tape (60 cm for the COSTWAY and the shelved SoBuy, 40 cm for the small one), then put your chair behind the line and sit down. If you cannot pull the chair out, go smaller. Check the wall too: a dropped leaf can hang lower than the open height in the table, so leave clear wall below. Screen distance matters as well, and our guide to [how deep a home office desk should be](how-deep-should-a-home-office-desk-be.html) turns that into a figure you can measure. Do not count on a [monitor arm](best-monitor-arm-uk.html) to rescue a shallow leaf: most clamp over the back edge of a desk, and on a wall desk that edge is against the wall.
 
 ## When storage earns its place on the wall
 
@@ -98,11 +98,11 @@ Ask what is on your desk now. If it is a charger, a notebook and a few pens, the
 
 ## What to check on the listing before you fix one up
 
-Check the stated surface size against the wall and the chair rather than against the picture, because a drop leaf looks roomier in photos than it measures. Read the weight rating as the ceiling for everything on the desk together, leaning elbows included, rather than a target to test. Then check what fixings come in the box and what the maker says about the wall, because a loaded leaf puts real leverage on its mounting. None of the pages we read for these three says which types of wall suit them. Find out what your wall is made of before you order, and if it is plasterboard or you are unsure, ask a fitter first.
+Check the stated surface size against the wall and the chair rather than against the picture, because a drop leaf looks roomier in photos than it measures. Read the weight rating as the ceiling for everything on the desk together, leaning elbows included, rather than a target to test. Then check what fixings come in the box and what the maker says about the wall, because a loaded leaf puts real leverage on its mounting. None of the makers' details for these three exact versions says which types of wall suit them. Find out what your wall is made of before you order, and if it is plasterboard or you are unsure, ask a fitter first.
 
 ## How we chose
 
-We looked for desks that fix to the wall, fold down when you finish, and can be ordered from Amazon UK, then kept one for each kind of space. Two of the three are SoBuy because they do different jobs, not because we favour the brand. Sizes, materials and weight ratings come from the listings and the makers' own pages and size drawings. Where a maker says nothing, we say so. We have not fitted or worked at any of them, so all three are spec-checked rather than hands-on. There is no price or star count here, since both change too fast to stay honest in print.
+We looked for desks that fix to the wall, fold down when you finish, and can be ordered from Amazon UK, then kept one for each kind of space. Two of the three are SoBuy because they do different jobs, not because we favour the brand. Sizes, materials and weight ratings come from the listings and the makers' own pages and size drawings. Where a maker says nothing, we say so. We also looked at the HOMCOM Folding Wall-Mounted Drop-Leaf Table and left it out: it folds to 16 cm deep and comes with shelves and a blackboard, so it is closer to a wall cabinet than a leaf that disappears. We have not fitted or worked at any of the three picks, so they are spec-checked rather than hands-on. There is no price or star count here, since both change too fast to stay honest in print.
 
 ## FAQ
 

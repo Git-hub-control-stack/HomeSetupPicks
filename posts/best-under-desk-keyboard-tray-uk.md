@@ -6,24 +6,24 @@ An under-desk keyboard tray does one plain job: it lifts the keyboard and mouse 
 
 ### 1. VIVO Large Keyboard Tray (69 x 28 cm platform, extra-sturdy C-clamp) - Best Overall
 
-**HSP Score: 9.2 / 10** - A large, extra-sturdy clamp-on tray that fits most desks and keyboards. The sensible default.
+**HSP Score: 9.2 / 10** - A large clamp-on tray for desktops 13 to 32 mm thick. The sensible default.
 
 Scorecard: Capability 9.4/10 - Versatility 8.5/10 - Build 8.9/10 - Value 8.9/10 - Fit 9.8/10
 
-Fit for this guide: The large, extra-sturdy default: a 69 by 28 cm platform that clamps to most desks and takes a full keyboard and mouse.
+Fit for this guide: The large default: a 69 by 28 cm platform for desktops 13 to 32 mm thick, with room for keyboard and mouse.
 
-Reach for this one first: it covers the common case without asking you to measure anything exotic. The platform is 69 by 28 cm, roomy enough that the mouse sits next to the keyboard instead of in front of it, and the mount is VIVO's heavier C-clamp design rather than a token bracket. It is a fixed-height tray, so it does the sliding-out job and nothing more, which for most desks is exactly the brief. It is rated to 5kg. The clamp takes a desktop from about 13 to 32 mm thick, converted from the maker's inches, so measure a chunky top before you order. It needs about 84cm of clear desk edge, clamps included.
+Reach for this one first if your desktop is between about 13 and 32 mm thick, which is the first thing to measure (converted from the maker's inches). The platform is 69 by 28 cm, roomy enough that the mouse sits next to the keyboard instead of in front of it, and the mount is VIVO's extra-sturdy C-clamp. It is a fixed-height tray, so it does the sliding-out job and nothing more. It is rated to 5kg. It needs about 84cm of clear desk edge, clamps included.
 
 **Pros**
 - ✓ 69 by 28 cm platform takes a full keyboard and a mouse side by side, not stacked
-- ✓ Extra-sturdy C-clamp mount rather than a light bracket, so a heavier keyboard sits steady
-- ✓ Clamps on with no drilling, so it comes off again cleanly when you move desks
+- ✓ VIVO's heavier clamp design, rated to 5kg
+- ✓ Clamps on with no drilling
 
 **Cons**
 - ✗ Fixed height, so it slides out but will not raise or lower the keyboard
 - ✗ Only takes a desktop up to about 32 mm thick, so a chunky top rules it out
 
-**Who it's for:** Most people who want the keyboard and mouse off the desktop on one wide, steady tray and nothing more.
+**Who it's for:** Most people who want the keyboard and mouse off the desktop on one wide tray and nothing more.
 **Who it's not for:** Anyone who wants to change the keyboard's height, or whose desk has no clear front edge to clamp.
 
 [Check price](https://www.amazon.co.uk/dp/B07HFDJCSL?linkCode=ll2&tag=homesetuppicks-21)
@@ -32,24 +32,23 @@ Reach for this one first: it covers the common case without asking you to measur
 
 ### 2. Duronic DKTPX2 Under-Desk Keyboard Tray (68 x 28 cm, two C-clamps) - Best Budget
 
-**HSP Score: 8.7 / 10** - A two-clamp tray that fits keyboard, mouse and mat for the least money. The spend-less route.
+**HSP Score: 8.7 / 10** - A two-clamp tray that fits a keyboard, mouse and mat. The simpler tray.
 
 Scorecard: Capability 8.9/10 - Versatility 8.0/10 - Build 8.5/10 - Value 8.9/10 - Fit 8.9/10
 
-Fit for this guide: The spend-less tray that still fits a keyboard, mouse and mat, for desktops up to 43 mm thick.
+Fit for this guide: The simpler tray that still fits a keyboard, mouse and mat, for desktops up to 43 mm thick.
 
-The honest budget case: at a smaller outlay this Duronic tray does the part that matters, which is to give you a sliding platform almost the same size as the overall pick. Its 68 by 28 cm board takes a keyboard, a mouse and a standard mouse mat. The trade is the desk edge it needs: Duronic says square edges only, not bevelled ones, up to 43 mm thick, and with its clamps the tray is 85cm wide. The slide itself is 21.5cm. For a tray you fit once and forget, the saving is a fair one.
+This is the simpler tray, and it does the part that matters: a sliding platform almost the same size as the overall pick. Its 68 by 28 cm board takes a keyboard, a mouse and a standard mouse mat. The trade is the desk edge it needs: Duronic says square edges only, not bevelled ones, up to 43 mm thick, and with its clamps the tray is 85cm wide. The slide itself is 21.5cm.
 
 **Pros**
 - ✓ Clamps to desktops up to 43 mm thick, more than the overall pick takes
 - ✓ Fits a keyboard, mouse and a standard mouse mat
-- ✓ The lowest outlay of the three
 
 **Cons**
 - ✗ Needs a square desk edge, because Duronic rules out bevelled ones
 - ✗ Fixed height, so it will not help if your desk is too high for you
 
-**Who it's for:** Anyone who wants the keyboard and mouse off the desk for the least money.
+**Who it's for:** Anyone with a square-edged desk up to 43 mm thick who wants a plain sliding tray.
 **Who it's not for:** A bevelled desk, or a shared one where the tray has to move up and down.
 
 [Check price](https://www.amazon.co.uk/dp/B08JVP9Q2F?linkCode=ll2&tag=homesetuppicks-21)
@@ -58,25 +57,25 @@ The honest budget case: at a smaller outlay this Duronic tray does the part that
 
 ### 3. VIVO Large Height-Adjustable Keyboard Tray (27 x 11 in, C-clamp) - Best Premium
 
-**HSP Score: 8.9 / 10** - A large clamp-on tray that adjusts for height as well as sliding out. The buy-up for setting keyboard height.
+**HSP Score: 8.9 / 10** - A large clamp-on tray that adjusts for height as well as sliding out. The one for setting keyboard height.
 
 Scorecard: Capability 9.4/10 - Versatility 9.4/10 - Build 8.9/10 - Value 8.5/10 - Fit 8.5/10
 
-Fit for this guide: The buy-up for anyone who wants to set the keyboard's height, not just slide a fixed tray in and out.
+Fit for this guide: The step up for anyone who wants to set the keyboard's height, not just slide a fixed tray in and out.
 
-The reason to pay up for this VIVO over the fixed overall pick is a single feature that the others do not have: height adjustment. Its 27 by 11 inch platform clamps on in the same way, but the brackets have five height settings, 0.6 inches apart, so you choose how far below the desktop the tray sits. VIVO gives a range from just under the desk surface to 7 inches below it, depending on the setting and how thick the desk is. It does not go above the desktop. That matters when the desk itself sits too high for you and cannot be changed, or when more than one person uses the same desk and wants the keyboard at a different level. It is the same clamp-on job as the overall pick with one extra axis of fit, and you pay for the mechanism. With its clamps it is about 84cm wide. If your desk height already suits you, that adjustment is spend you may never use, which is what the value mark reflects.
+The reason to choose this VIVO over the fixed overall pick is a single feature the others do not have: height adjustment. Its 68 by 28 cm platform clamps on in the same way, but the brackets have five height settings, about 15 mm apart, so roughly 6 cm of adjustment in all. Where that puts the tray depends on how thick the desk is as well: VIVO gives a range from just under the desk surface to 7 inches below it. That is about 18 cm at the lowest, and it never goes above the desktop. That matters when the desk itself sits too high for you and cannot be changed, or when more than one person uses the same desk and wants the keyboard at a different level. With its clamps it is about 84cm wide. If your desk height already suits you, you may never touch the adjustment.
 
 **Pros**
 - ✓ Five height settings below the desktop, not just a single fixed drop
-- ✓ Large 27 by 11 inch platform takes a full keyboard and mouse
+- ✓ 68 by 28 cm platform takes a full keyboard and mouse
 - ✓ Clamps to desktops up to 85 mm thick once you move the clamp (65 mm as supplied)
 
 **Cons**
-- ✗ Costs more than the fixed overall pick for a feature a fitting desk does not need
+- ✗ The height settings add nothing if your desk is already at a comfortable height
 - ✗ An adjustable mount has more parts to set than a fixed tray, so it takes a little longer to dial in
 
 **Who it's for:** Anyone on a desk that is too high, or a shared desk, who needs to set the keyboard level rather than accept one drop.
-**Who it's not for:** A desk up to about 32 mm thick and already at a comfortable height, where the fixed overall pick does the same job for less.
+**Who it's not for:** A desk up to about 32 mm thick and already at a comfortable height, where the fixed overall pick does the same job.
 
 [Check price](https://www.amazon.co.uk/dp/B08KFQGRQ1?linkCode=ll2&tag=homesetuppicks-21)
 
@@ -84,13 +83,13 @@ The reason to pay up for this VIVO over the fixed overall pick is a single featu
 
 ## Quick verdict
 
-For most desks the **[VIVO Large Keyboard Tray (69 x 28 cm platform, extra-sturdy C-clamp)](https://www.amazon.co.uk/dp/B07HFDJCSL?linkCode=ll2&tag=homesetuppicks-21)** is the one to buy: a wide, steady platform on a heavier clamp, fixed height, no drilling. If you want the same job done for less, the **[Duronic DKTPX2 Under-Desk Keyboard Tray (68 x 28 cm, two C-clamps)](https://www.amazon.co.uk/dp/B08JVP9Q2F?linkCode=ll2&tag=homesetuppicks-21)** is almost the same size. And if your desk is too high and you cannot change it, the **[VIVO Large Height-Adjustable Keyboard Tray (27 x 11 in, C-clamp)](https://www.amazon.co.uk/dp/B08KFQGRQ1?linkCode=ll2&tag=homesetuppicks-21)** adds the one thing the others lack, a keyboard height you can set.
+For a desktop 13 to 32 mm thick the **[VIVO Large Keyboard Tray (69 x 28 cm platform, extra-sturdy C-clamp)](https://www.amazon.co.uk/dp/B07HFDJCSL?linkCode=ll2&tag=homesetuppicks-21)** is the one to buy: a wide platform on a heavier clamp, fixed height, no drilling. If you want a simpler tray for a square-edged desk, the **[Duronic DKTPX2 Under-Desk Keyboard Tray (68 x 28 cm, two C-clamps)](https://www.amazon.co.uk/dp/B08JVP9Q2F?linkCode=ll2&tag=homesetuppicks-21)** is almost the same size. And if your desk is too high and you cannot change it, the **[VIVO Large Height-Adjustable Keyboard Tray (27 x 11 in, C-clamp)](https://www.amazon.co.uk/dp/B08KFQGRQ1?linkCode=ll2&tag=homesetuppicks-21)** adds the one thing the others lack, a keyboard height you can set.
 
 ## What decides a keyboard tray
 
 A clamp-on keyboard tray is bought on four physical measurements, in order.
 
-1. **The desk edge the clamp has to grip.** This is the one that stops most trays fitting, so check it first. The clamp needs a flat, accessible front edge with nothing right underneath it. A front apron panel under the lip, or a top thicker than the clamp will open, are the usual blockers. It is the same measuring job as fitting a monitor arm to the front of the desk, and our [monitor arm desk-fit guide](monitor-arm-desk-fit-explained.html) walks through measuring the edge and the no-clear-edge fallback.
+1. **The desk edge the clamp has to grip.** This is the one that stops most trays fitting, so check it first. The clamp needs a flat, accessible front edge with nothing right underneath it. A front apron panel under the lip, or a top thicker than the clamp will open, are the usual blockers. Measure the width between the desk legs too. A desk with storage on both sides often fails here: RayGar's own page gives 57 cm of leg space on its white 120 cm desk, too narrow for any of these three. Any drop comes out of your knee room, so measure that sitting down. It is the same measuring job as fitting a monitor arm to the front of the desk, and our [monitor arm desk-fit guide](monitor-arm-desk-fit-explained.html) walks through measuring the edge and the no-clear-edge fallback.
 2. **Platform size against your keyboard and mouse.** Match the board to your kit: a number-pad keyboard with the mouse riding along too needs the wide trays here (about 69cm across), while a compact keyboard, or a mouse kept up on the desktop, frees you to pick a narrower one.
 3. **Pull-out distance.** This sets how far the keyboard comes out from under the desk toward you. The three here are close: Duronic gives 21.5cm, and VIVO's product pages give 8.5 inches (about 21.6cm) for both of its trays. Sliding back in needs room too, and VIVO asks for 12 inches of clear space under the desk.
 4. **Fixed or adjustable height.** Most trays sit at one fixed drop below the desktop, which is fine if the desk is already at a height that suits you. If the desk is too high, the adjustable pick lets you choose how far below it the keyboard sits.
@@ -110,7 +109,7 @@ A: A tightened clamp bears on the desk edge, so the thing to protect is that edg
 A: Often not, because a sliding tray wants the same space under the front edge that a centre drawer uses. If your desk has a drawer right where the keyboard would sit, plan to mount the tray off to one side of it, or check the tray clears the drawer before you buy. If you would rather give that under-desk space over to storage than a tray, our [filing cabinet guide](best-filing-cabinet-for-home-office-uk.html) covers mobile cabinets and pedestals that tuck into it.
 
 **Q: Does a keyboard tray work with a standing desk?**
-A: Yes. It clamps to the desktop and travels up and down with it, so the keyboard stays in reach at either height. There is nothing extra to set once it is on; it simply rides along with the surface as the desk moves.
+A: Yes, if the frame leaves about 85 cm of clear front edge and, for the VIVO trays, 30.5 cm of clear depth. The tray clamps to the desktop, so it goes up and down with it.
 
 **Q: A tray, or just lower the desk?**
 A: If your desk height already adjusts, dropping the desk is the simpler move. A tray is the answer when the desk is fixed at a height that suits writing or the monitor but higher than you want the keyboard, since it lowers only the keyboard and mouse and leaves the desktop where it is. Our [standing desk height guide](standing-desk-height-explained.html) covers setting a desk's own height.
