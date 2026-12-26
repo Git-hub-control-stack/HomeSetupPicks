@@ -19,7 +19,7 @@ The one place a mat goes wrong is space, so measure before you buy. Width is the
 ## FAQ
 
 **Q: Can a desk mat replace a mouse pad?**
-A: Yes. A desk mat gives the mouse the same kind of surface a pad does, just a great deal more of it, so there is no reason to keep a separate pad once a mat is down. The mat simply carries the keyboard and the desk around it as well, which is the part a mouse pad never set out to do.
+A: Yes. A desk mat gives the mouse the same kind of surface a pad does, just a great deal more of it, so with most mice there is no reason to keep a separate pad once a mat is down. The mat simply carries the keyboard and the desk around it as well, which is the part a mouse pad never set out to do.
 
 **Q: Will an ordinary mouse work on a desk mat?**
 A: On a cloth or leather-look mat, almost always, because those are the matte surfaces an optical mouse reads best. The surface a mouse fights is a bare glass or high-gloss desktop, and giving it a mat is one way to fix exactly that. If you use a mouse that asks for a hard pad, check the mat's surface before buying.

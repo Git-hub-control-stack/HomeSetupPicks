@@ -12,18 +12,18 @@ Scorecard: Capability 8.9/10 - Versatility 8.5/10 - Build 8.0/10 - Value 8.9/10 
 
 Fit for this guide: It sets to three heights, so most people can match it to where their feet fall without changing their chair.
 
-If you are not sure which type you want, start here, because a platform that adjusts fits the widest range of setups. The HUANUO is a firm under-desk footrest that locks to three heights, so you raise or lower it until your feet sit flat and your knees land near a right angle rather than accepting one fixed level. The top is a textured surface rather than a smooth one. Because the height moves, one footrest can work for a tall desk and a short chair or the other way round, which is exactly the mismatch that leaves feet hanging in the first place. The honest limit is that it is a hard platform: it holds your feet at a chosen height, but it does not give underfoot the way a cushion does, and it stays where you set it rather than moving with you. For most people at a fixed desk, adjustability is the thing worth having, and this is where the money goes furthest.
+If you are not sure which type you want, start here, because a platform that adjusts fits the widest range of setups. The HUANUO is a firm under-desk footrest that adjusts by hand to three heights, so you raise or lower it until your feet are supported rather than accepting one fixed level. The top is a textured surface rather than a smooth one. Because the height moves, one footrest can work for a tall desk and a short chair or the other way round, which is exactly the mismatch that leaves feet hanging in the first place. The honest limit is that it is a hard platform: it does not give underfoot the way a cushion does, and the top is not fixed level either, because HUANUO says it tilts and rocks back and forth. For most people at a fixed desk, adjustability is the thing worth having, and this is where the money goes furthest.
 
 **Pros**
-- ✓ Three locked heights, so you match it to your chair instead of the other way round
+- ✓ Three set heights, so you match it to your chair instead of the other way round
 - ✓ A textured top surface, not a bare smooth platform
 
 **Cons**
 - ✗ A hard surface, so there is no give underfoot if you want something to sink into
-- ✗ It holds one position at a time rather than letting your feet move as you sit
+- ✗ The top tilts and rocks, which will not suit you if you want a surface that stays still
 
 **Who it's for:** Anyone whose feet do not reach the floor and who wants one rest that can be set to the right height.
-**Who it's not for:** Not the one if you specifically want cushioning underfoot, or the freedom to keep your feet moving.
+**Who it's not for:** Not the one if you specifically want cushioning underfoot.
 
 [Check price](https://www.amazon.co.uk/dp/B09XHYTFHC?linkCode=ll2&tag=homesetuppicks-21)
 
@@ -85,11 +85,11 @@ If you are not sure, get the **[HUANUO Adjustable Under Desk Footrest](https://w
 
 ## First, check the chair is the reason
 
-Before you buy anything, work out why your feet are not reaching the floor, because half the time the footrest is fixing a chair that is set wrong. When you raise the seat so your forearms sit level with the desk, you often lift your feet clear of the floor at the same time; that is the classic home-office mismatch, and a footrest fills the gap the seat height opened up. So try the chair first. If it drops low enough for your feet to sit flat while your arms still reach the desk, you may not need a footrest at all. If it does not, or if lowering it leaves you reaching up to type, then your feet need their own support and a footrest is the right call. Our [office chair guide](best-office-chair-under-300-uk.html) works through setting the seat height, and it is worth reading first so you buy a footrest because you need one, not because the chair was never set up. If you are not sure what height that should be, our guide to [office chair height](office-chair-height-explained.html) sets it out.
+Before you buy anything, work out why your feet are not reaching the floor, because sometimes the real problem is a chair that is set wrong. When you raise the seat so your forearms sit level with the desk, you often lift your feet clear of the floor at the same time; that is the classic home-office mismatch, and a footrest fills the gap the seat height opened up. So try the chair first. If it drops low enough for your feet to sit flat while your arms still reach the desk, you may not need a footrest at all. If it does not, or if lowering it leaves you reaching up to type, then your feet need their own support and a footrest is the right call. Our [office chair guide](best-office-chair-under-300-uk.html) works through setting the seat height, and it is worth reading first so you buy a footrest because you need one, not because the chair was never set up. If you are not sure what height that should be, our guide to [office chair height](office-chair-height-explained.html) sets it out.
 
 ## Platform, cushion or rocker
 
-The three types are not better and worse versions of one thing; they do different jobs, so match the type to your reason for buying. A platform is the pick when the problem is height: it is firm, it sets to a level, and it holds your feet where the floor should be. A cushion is the pick when your feet more or less reach already and you just want something soft to rest them on, with a bit of tilt to angle them. A rocker is the pick when sitting still is the thing you cannot do, or when you want something to shift your feet on at a standing desk. Read your own complaint back before choosing: "my feet dangle" points to the platform, "I want somewhere soft" points to the cushion, and "I fidget" points to the rocker. If you use a [standing desk](best-standing-desk-small-home-office-uk.html) as well as sitting, the rocker is the one that carries over to time on your feet; for long spells standing, an [anti-fatigue standing mat](best-anti-fatigue-mat-for-standing-desk-uk.html) is the usual thing underfoot instead.
+The three types are not better and worse versions of one thing; they do different jobs, so match the type to your reason for buying. A platform is the pick when the problem is height: it is firm and it lifts your feet to a set level. A cushion is the pick when your feet more or less reach already and you just want something soft to rest them on, with a bit of tilt to angle them. A rocker is the pick when sitting still is the thing you cannot do, or when you want something to shift your feet on at a standing desk. Read your own complaint back before choosing: "my feet dangle" points to the platform, "I want somewhere soft" points to the cushion, and "I fidget" points to the rocker. If you use a [standing desk](best-standing-desk-small-home-office-uk.html) as well as sitting, the rocker is the one that carries over to time on your feet; for long spells standing, an [anti-fatigue standing mat](best-anti-fatigue-mat-for-standing-desk-uk.html) is the usual thing underfoot instead.
 
 ## What to check before you buy
 
@@ -111,7 +111,7 @@ A: It depends on your reason for wanting one. Feet that dangle want a firm platf
 A: It can, if it has a smooth base and little weight. On laminate, wood or tile, look for a non-slip underside or a rest with enough weight to stay put. On carpet it is much less of an issue. It is the first thing to check if you are not sitting on carpet, because a rest that slides is one you stop using.
 
 **Q: Should the footrest be flat or angled?**
-A: Either can work, and some let you choose. A flat platform gives your feet a level place to sit; an angled or tilting top lets you point your toes up or down to suit how you like them. The foam cushion here lets you set the angle, while the wooden rocker moves through a range as it tips. Pick whichever feels natural rather than chasing a single correct angle.
+A: Either can work, and some let you choose. A flat platform gives your feet a level place to sit; an angled or tilting top lets you point your toes up or down to suit how you like them. The foam cushion here lets you set the angle, the HUANUO platform tilts under your feet, and the wooden rocker moves through a range as it tips. Pick whichever feels natural rather than chasing a single correct angle.
 
 **Q: Can a footrest double as a footstool?**
 A: Not as a step. The wooden rocker has a rounded underside, so it tips under you, and a foam cushion is made to rest feet on rather than take standing weight. For reaching a shelf, use a step stool with a stated weight limit.

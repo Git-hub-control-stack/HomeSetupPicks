@@ -1,6 +1,6 @@
 # Best Monitor Arm UK 2026
 
-Monitor arms are bought on three numbers, and most of the ways an arm disappoints trace back to one of them: the VESA pattern on the back of your monitor, the weight the arm is rated to carry, and the edge of desk the clamp needs to grip. Get those three right and nearly any decent arm will hold a screen at eye level for years. Get one wrong and no brand name will save you. So this guide leads with the numbers: what each pick is actually rated for, per its own listing, and how to check your monitor and desk against them before you spend anything.
+Monitor arms are bought on three numbers, and most of the ways an arm disappoints trace back to one of them: the VESA pattern on the back of your monitor, the weight the arm is rated to carry, and the edge of desk the clamp needs to grip. Get those three right and nearly any decent arm will hold a screen at eye level. Get one wrong and no brand name will save you. So this guide leads with the numbers: what each pick is actually rated for, per its own listing, and how to check your monitor and desk against them before you spend anything.
 
 ## Top picks
 
@@ -87,7 +87,7 @@ For most desks the **[HUANUO Single Monitor Arm (13-32in, 9kg, VESA 75/100)](htt
 
 ## Check the three numbers before you buy
 
-1. **VESA pattern.** Look at the back of your monitor for four screw holes in a square - 75x75mm or 100x100mm. The overall and premium picks take both (the budget pick publishes no VESA figure we could verify), but a few slim monitors have no holes at all and need an adapter plate from the monitor's maker before any arm will fit. Our [guide to whether a monitor arm will fit your monitor](monitor-arm-vesa-compatibility-explained.html) walks through finding the pattern, reading the weight rating and the no-holes case in full.
+1. **VESA pattern.** Look at the back of your monitor for four screw holes in a square - 75x75mm or 100x100mm. The overall and premium picks take both (the budget pick publishes no VESA figure we could verify), but a few slim monitors have no holes at all and need a separate adapter plate before any arm will fit. Our [guide to whether a monitor arm will fit your monitor](monitor-arm-vesa-compatibility-explained.html) walks through finding the pattern, reading the weight rating and the no-holes case in full.
 2. **Panel weight.** It's in your monitor's spec sheet, stand excluded. Compare it to the arm's published rating and leave headroom: an arm loaded to its ceiling drifts and sags sooner than one cruising at half load.
 3. **Desk edge.** A clamp needs a few centimetres of clear, solid edge - not glass, and not on top of a cross-beam. If the edge is awkward, the overall pick lists a grommet option that bolts through a cable hole instead.
 
@@ -103,7 +103,7 @@ Home Setup Picks is new, and we'd rather be straight about method than imply mil
 A: If the desk has a few centimetres of solid, accessible edge, a clamp fits. Glass desks, very thick tops and edges with support beams underneath are the usual blockers - measure the edge thickness against the arm listing's clamp range, or use a grommet mount through a cable hole where the arm includes one. Our [full desk-fit check](monitor-arm-desk-fit-explained.html) measures the edge and walks the grommet route in detail.
 
 **Q: How do I know if my monitor is VESA compatible?**
-A: Check the back for four screw holes in a 75mm or 100mm square, or search your monitor's model number plus "VESA". Monitors without holes need the maker's own adapter bracket, if one exists, before any arm here will take them.
+A: Check the back for four screw holes in a 75mm or 100mm square, or search your monitor's model number plus "VESA". Monitors without holes need an adapter bracket, bought separately, before any arm here will take them.
 
 **Q: Can these arms hold an ultrawide monitor?**
 A: The Ergotron is the only pick here rated for ultrawides by name, up to 34 inches and 11.3kg. A light ultrawide can sit within the HUANUO's 9kg and 32in ratings on paper, but wide panels twist an arm harder than their weight suggests, so we'd match an ultrawide to the arm that's rated for it.

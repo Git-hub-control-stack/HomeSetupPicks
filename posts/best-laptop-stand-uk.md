@@ -47,7 +47,7 @@ The mStand is the same idea as the LS1 taken to a higher finish, and for some de
 - ✗ Its Space Grey, MacBook-styled look sits best beside Apple kit and can feel plain next to a black PC laptop
 - ✗ No more adjustable than the LS1, so what you gain is finish and a larger laptop fit, not flexibility
 
-**Who it's for:** Anyone who wants the sturdiest fixed riser, a 16 inch laptop supported, and a cable tucked away.
+**Who it's for:** Anyone who wants a one-piece aluminium riser, a 16 inch laptop supported, and a cable tucked away.
 **Who it's not for:** Anyone happy with a plain riser, or who needs the height to change.
 
 [Check price](https://www.amazon.co.uk/dp/B01F01DRW6?linkCode=ll2&tag=homesetuppicks-21)
@@ -68,7 +68,7 @@ A stand is only half the job; where it puts the screen is the other half. Aim to
 
 ## Quick verdict
 
-For most desks the stand to buy is the **[SOUNDANCE LS1 Laptop Stand (Aluminium Fixed Riser, 10-15.6in)](https://www.amazon.co.uk/dp/B07NXR9R22?linkCode=ll2&tag=homesetuppicks-21)**: a fixed aluminium riser that sets a 10 to 15.6 inch laptop at the right height and asks nothing more of you. If your laptop is larger, or you want a lead tucked out of sight, the **[Rain Design mStand Laptop Stand (Single-Piece Aluminium, Space Grey)](https://www.amazon.co.uk/dp/B01F01DRW6?linkCode=ll2&tag=homesetuppicks-21)** takes up to a 16 inch machine and has a cable outlet. If you would rather have height adjustment, use the checklist above to choose a good adjustable stand rather than settling for the first link you find.
+For most desks the stand to buy is the **[SOUNDANCE LS1 Laptop Stand (Aluminium Fixed Riser, 10-15.6in)](https://www.amazon.co.uk/dp/B07NXR9R22?linkCode=ll2&tag=homesetuppicks-21)**: a fixed aluminium riser that lifts a 10 to 15.6 inch laptop to one fixed height and asks nothing more of you. If your laptop is larger, or you want a lead tucked out of sight, the **[Rain Design mStand Laptop Stand (Single-Piece Aluminium, Space Grey)](https://www.amazon.co.uk/dp/B01F01DRW6?linkCode=ll2&tag=homesetuppicks-21)** takes up to a 16 inch machine and has a cable outlet. If you would rather have height adjustment, use the checklist above to choose a good adjustable stand rather than settling for the first link you find.
 
 ## How we chose
 

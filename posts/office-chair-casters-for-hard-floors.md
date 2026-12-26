@@ -10,7 +10,7 @@ A hard-floor caster swaps the hard plastic for a soft tread, usually polyurethan
 
 ## How to tell which ones you have
 
-You do not need the box or the model number to find out which casters are on your chair. Tip the chair back and look at a wheel. A hard, usually black plastic wheel with no separate tread is a carpet caster. A wheel with a softer band around its edge, often grey or a translucent off-white, is the hard-floor type. Most chairs ship with the carpet kind unless the listing says otherwise, so if you cannot remember choosing soft casters, you almost certainly have the hard ones.
+You do not need the box or the model number to find out which casters are on your chair. Tip the chair back and look at a wheel. A hard, usually black plastic wheel with no separate tread is a carpet caster. A wheel with a softer band around its edge, often grey or a translucent off-white, is the hard-floor type. Many chairs ship with the carpet kind, so if you cannot remember choosing soft casters, check the wheels before you roll the chair on a floor you care about.
 
 ## Swapping them, and the other way round the problem
 

@@ -12,7 +12,7 @@ Scorecard: Capability 8.9/10 - Versatility 8.0/10 - Build 8.0/10 - Value 8.9/10 
 
 Fit for this guide: The desk-mat half of this title wants one surface for keyboard and mouse, and 89 x 43 cm gives it.
 
-The Nordik earns its place on footprint. Its listing gives the size as 89x43cm and the material as leather in a pebble black finish. That width is the figure that decides everything: it's enough for a full-size keyboard and a mouse to share one surface, which is the whole point of a mat over a mouse pad. The catch is depth rather than width. A pad 43cm deep wants a desk deeper than that, with room left behind it for a monitor foot or an arm clamp, so measure from the front edge backwards before ordering. If that measurement comes back short, the search to run is for a smaller desk pad rather than this one squeezed in at an angle. Beyond size, colour and the material name, this listing commits to very little, and the build score reflects that rather than guessing at thickness or backing.
+The Nordik earns its place on footprint. Its listing gives the size as 89x43cm and the material as leather in a pebble black finish. That width is the figure that decides everything: it's enough for a full-size keyboard and a mouse to share one surface, which is the whole point of a mat over a mouse pad. The catch is depth rather than width. A pad 43cm deep wants a desk deeper than that, with room left behind it for a monitor foot or an arm clamp, so measure from the front edge backwards before ordering. If that measurement comes back short, the search to run is for a smaller desk pad rather than this one squeezed in at an angle. Beyond size, colour and the material name, this listing commits to very little.
 
 **Pros**
 - ✓ 89x43cm puts a full-size keyboard and a mouse on one continuous surface
@@ -38,7 +38,7 @@ Scorecard: Capability 8.0/10 - Versatility 8.0/10 - Build 8.0/10 - Value 8.5/10 
 
 Fit for this guide: The cable half of this title starts at the extension block, and a 415mm box hides it and its slack.
 
-This box has one job: the extension block. The listing puts the outside length at 415mm and describes the material as electrically safe ABS, which is D-Line's wording about its own product rather than anything we have tested. The block and the slack that normally loops across the carpet both have to live inside the same shell, so 415mm of outside length is the figure to hold your own block up against before deciding this one is big enough. What it doesn't do is tidy the runs arriving at it, only the mess at the end of them, so plan on a handful of clips or a sleeve for the cable that crosses the floor. Measure the gap it will live in first, and use all three of the listing's figures while you are there: 165mm wide and 135mm tall is what has to clear a desk leg or a cupboard shelf, and that is more often the constraint than the 415mm length.
+This box has one job: the extension block. The listing puts the outside length at 415mm and describes the material as electrically safe ABS, which is D-Line's wording about its own product rather than anything we have tested. The block and the slack that normally loops across the carpet both have to live inside the same shell, and 415mm is the outside length, so your block has to be shorter than that. D-Line says its two sizes take most 6-way or 4-way blocks between them, and this is the larger one. What it doesn't do is tidy the runs arriving at it, only the mess at the end of them, so plan on a handful of clips or a sleeve for the cable that crosses the floor. Measure the gap it will live in first, and use all three of the listing's figures while you are there: 165mm wide and 135mm tall is what has to clear a desk leg or a cupboard shelf, and that is more often the constraint than the 415mm length.
 
 **Pros**
 - ✓ 415mm of outside length, listed by D-Line for hiding extension blocks and their wiring
@@ -48,7 +48,7 @@ This box has one job: the extension block. The listing puts the outside length a
 - ✗ Overkill for a lone laptop charger, which a cable clip already keeps tidy
 - ✗ Fixed footprint at 415mm long, 165mm wide and 135mm tall, so the gap has to be measured first
 
-**Who it's for:** Desks where the power strip is the eyesore, and sit-stand owners whose block currently dangles on its own lead.
+**Who it's for:** Desks where the power strip is the eyesore.
 **Who it's not for:** A laptop charger and nothing else, where two clips are enough.
 
 [Check price](https://www.amazon.co.uk/dp/B0076XD7HC?linkCode=ll2&tag=homesetuppicks-21)
@@ -70,11 +70,11 @@ A box lives where the block lives: on the floor, at the back of the desktop, ins
 
 ## Quick verdict
 
-If the desktop itself is the problem, start with the **[Nordik Leather Desk Mat (Pebble Black, 89x43cm)](https://www.amazon.co.uk/dp/B086X1HZ8W?linkCode=ll2&tag=homesetuppicks-21)**: it is sized for a keyboard and mouse together, and it is the quickest way to make a tired desk look deliberate. If the tangle bothers you more than the surface, the **[D-Line Cable Tidy Box Large (415mm, Black)](https://www.amazon.co.uk/dp/B0076XD7HC?linkCode=ll2&tag=homesetuppicks-21)** goes first, and the block gets settled before a single other cable is touched. Most desks want both, and in that order.
+If the desktop itself is the problem, start with the **[Nordik Leather Desk Mat (Pebble Black, 89x43cm)](https://www.amazon.co.uk/dp/B086X1HZ8W?linkCode=ll2&tag=homesetuppicks-21)**: it is sized for a keyboard and mouse together, and it covers a tired desktop in one go. If the tangle bothers you more than the surface, the **[D-Line Cable Tidy Box Large (415mm, Black)](https://www.amazon.co.uk/dp/B0076XD7HC?linkCode=ll2&tag=homesetuppicks-21)** goes first, and the block gets settled before a single other cable is touched. Most desks want both: box first, mat last.
 
 ## How we chose
 
-Neither of these has lived on our desk for months, so the honest label is spec-checked, and we'd rather say that than imply a test we haven't run. We read each live listing, took only the figures it genuinely publishes, scored both against the same criteria we use on every guide, and left the blanks blank instead of filling them with adjectives. Where a maker makes a claim about its own product, as D-Line does about its ABS shell, we say whose claim it is. Nothing here is paid for. We publish no price and no star rating on purpose: whatever the live page shows you today is more accurate than anything we could freeze into this one.
+We have not used either of these, so the honest label is spec-checked, and we'd rather say that than imply a test we haven't run. We read each live listing, took only the figures it genuinely publishes, scored both against the same criteria we use on every guide, and left the blanks blank instead of filling them with adjectives. Where a maker makes a claim about its own product, as D-Line does about its ABS shell, we say whose claim it is. Nothing here is paid for. We publish no price and no star rating on purpose: whatever the live page shows you today is more accurate than anything we could freeze into this one.
 
 ## FAQ
 

@@ -6,11 +6,11 @@ Glare is almost never the screen's fault. It is a light behind you, a window to 
 
 Once you can name the source, the checklist's own fix is to move the thing causing it rather than to cover the symptom: "You might need to move the screen or even the desk and/or shield the screen from the source of the reflections." A quarter-turn of the monitor often clears a reflection on its own. So can sliding the desk so the window sits to one side, rather than behind or in front of you, where no accessory would have reached.
 
-The screen's own angle is part of this. A monitor tilted back a few degrees throws a ceiling light's reflection up and away from your line of sight. The checklist also notes you are not stuck with a screen that will not move: "Swivel and tilt need not be built in; you can add a swivel and tilt mechanism." A [monitor arm](best-monitor-arm-uk.html) is the usual way to add that movement to a screen whose own stand is fixed. It lets you swing the screen off a reflection without shifting the whole desk.
+The screen's own angle is part of this. Tilting a monitor back can bring a ceiling light into view on the glass, so if that is your reflection, try tipping the screen slightly down instead. The checklist also notes you are not stuck with a screen that will not move: "Swivel and tilt need not be built in; you can add a swivel and tilt mechanism." A [monitor arm](best-monitor-arm-uk.html) is the usual way to add that movement to a screen whose own stand is fixed. It lets you swing the screen off a reflection without shifting the whole desk.
 
 ## Windows and blinds
 
-A window is the brightest thing in most rooms, so it is the first reflection to beat. The checklist is plain about where to start: "Check that blinds work. Blinds with vertical slats can be more suitable than horizontal ones." Vertical slats turn to block low side-on sun through the day without dropping the room into darkness. That is why they tend to suit a desk better than a horizontal blind, which is either all the way up or all the way down.
+A window is the brightest thing in most rooms, so it is the first reflection to beat. The checklist is plain about where to start: "Check that blinds work. Blinds with vertical slats can be more suitable than horizontal ones." Vertical slats turn to block low side-on sun through the day without dropping the room into darkness. That is why they can suit a desk better than a horizontal blind, whose slats do less about light coming in from the side.
 
 If you are placing a desk from scratch, the easiest win is to sit side-on to the window rather than facing it or backing onto it. Facing the window puts bright sky behind your screen and washes the picture out; backing onto it drops the window's reflection straight onto the glass. Side-on keeps the daylight for the room and off the screen. Getting the screen itself to the right height and distance while you are at it is a separate job, and our guide on [where your monitor should sit](monitor-height-explained.html) covers that.
 
@@ -24,7 +24,7 @@ A monitor light bar is the tidiest version of that, because it sits above the sc
 
 Only when the room is sorted do the on-screen fixes earn their place, and the checklist is blunt about the order: "If these measures do not work, consider anti-glare screen filters as a last resort and seek specialist help." A filter is the last move, not the first, because it dims the picture as well as the reflection and it cannot do anything about a window you never moved.
 
-Two cheaper changes sit above the filter. A matte panel scatters a reflection instead of mirroring it, so a bright source reads as a soft haze rather than a sharp image. It reduces a reflection rather than removing it. And the plainest setting of all is the one the checklist singles out: "Screens that use dark characters on a light background are less prone to glare and reflections." A document in dark text on white, rather than white text on a dark theme, simply gives a reflection less dark area to show up against.
+Two other things help before a filter. A matte panel scatters a reflection instead of mirroring it, so a bright source reads as a soft haze rather than a sharp image. It reduces a reflection rather than removing it. And the plainest setting of all is the one the checklist singles out: "Screens that use dark characters on a light background are less prone to glare and reflections." A document in dark text on white, rather than white text on a dark theme, simply gives a reflection less dark area to show up against.
 
 ## FAQ
 

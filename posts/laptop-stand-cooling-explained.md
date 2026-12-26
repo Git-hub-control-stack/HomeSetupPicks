@@ -2,9 +2,9 @@
 
 ## What lifting a laptop does for heat, and what it does not
 
-A laptop pulls in cool air through vents on its underside and pushes the warm air out at the sides or the back. Set the machine flat on a desk and those intake vents sit barely clear of the surface, half-breathing air the laptop has already warmed; drop it onto a bed, a cushion or a carpet and the vents are blocked outright. Raising the laptop on a stand opens a clear gap under the whole base, so the intakes draw from the cooler air of the room instead of from their own exhaust. That is the entire cooling story of a plain stand: it uncovers the vents, and no more than that.
+Many laptops pull in cool air through vents on the underside and push the warm air out at the sides or the back. Set the machine flat on a desk and those intake vents sit barely clear of the surface, half-breathing air the laptop has already warmed; drop it onto a bed, a cushion or a carpet and the vents are blocked outright. Raising the laptop on a stand opens a clear gap under the whole base, so the intakes draw from the cooler air of the room instead of from their own exhaust. That is the entire cooling story of a plain stand: it uncovers the vents, and no more than that.
 
-Which is why "a laptop stand" and "a cooling stand" are not the same object. A stand that lifts the screen on a solid shelf can leave that shelf sitting right under the intake vents, capping them as surely as the desk did. The ones that help with heat are open underneath, a frame or a pair of rails rather than a tray, so air reaches the base across its full width. If cooling is on your mind, that open body is the feature to look for, and it is the one the fixed aluminium risers in our [best laptop stand guide](best-laptop-stand-uk.html) are built around.
+Which is why "a laptop stand" and "a cooling stand" are not the same object. A stand that lifts the screen on a solid shelf can leave that shelf sitting right under the intake vents, capping them as surely as the desk did. The ones that help with heat are open underneath, a frame or a pair of rails rather than a tray, so air reaches the base across its full width. If cooling is on your mind, that open body is the feature to look for, and it is what the SOUNDANCE LS1 in our [best laptop stand guide](best-laptop-stand-uk.html) offers.
 
 ## A stand lifts, a cooling pad blows
 

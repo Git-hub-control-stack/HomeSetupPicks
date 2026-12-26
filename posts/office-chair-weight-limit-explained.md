@@ -1,8 +1,8 @@
 # How Much Weight Can An Office Chair Hold
 
-## The standard most chairs are built to
+## The British Standard for office chairs
 
-Standard office work chairs in the UK are built and tested to a British Standard, and that standard sets the weight the chair is built around. For an ordinary task chair the standard is BS EN 1335, and it designs the chair for a person of up to 110kg using it for up to eight hours a day. The testing house SATRA lists it as "EN 1335-2:2018 (Safety, stability, strength and durability) - eight-hour use up to 110 kg". That 110kg is a design basis rather than a number stamped on the chair, so what you actually look for is the maximum user weight the maker prints on the listing. Most mainstream chairs state somewhere between 110kg and 120kg; a few budget models state as little as 80kg, which is worth catching before you buy.
+There is a British Standard for office work chairs, and it sets the weight a chair tested to it is built around. For an ordinary task chair the standard is BS EN 1335, which covers a person of up to 110kg using the chair for up to eight hours a day. Not every chair on sale claims to meet it, so check that the listing names the standard. The testing house SATRA lists it as "EN 1335-2:2018 (Safety, stability, strength and durability) - eight-hour use up to 110 kg". That 110kg is a design basis rather than a number stamped on the chair, so what you actually look for is the maximum user weight the maker prints on the listing. That figure varies from chair to chair: the three in our under-300 round-up all list 150kg, and others are rated lower, which is worth catching before you buy.
 
 ## What lets a chair hold more
 
@@ -10,7 +10,7 @@ A heavier rating is not one strong part, it is the whole chair agreeing to it. T
 
 ## How strict the number is
 
-The printed limit comes from testing the weakest link, usually the gas lift, the base or the frame joints, under a load applied and released over many repeated cycles, with more cycles asked of a chair meant for heavier daily use. Because the standards build in a safety margin, a chair does not fail the moment you pass its number. But the margin is there to be left alone rather than spent: sitting at or above the stated weight wears the cylinder and joints faster, and most makers treat going over the limit as grounds to void the warranty. A chair also takes more than your standing weight for an instant each time you drop into it, so the sensible move is to leave some headroom rather than match your weight to the figure exactly.
+The printed limit is the most the maker says the chair should carry, so treat it as a ceiling. Do not count on a hidden safety margin above it: the listing will not tell you whether there is one or how big it is. Going over the limit puts more load on the cylinder, base and joints than the maker allows for, and it may also affect the warranty, so check the terms. A chair also takes more than your standing weight for an instant each time you drop into it, so the sensible move is to leave some headroom rather than match your weight to the figure exactly.
 
 ## Reading the number before you buy
 
@@ -19,10 +19,10 @@ Find the maximum user weight on the listing or spec sheet first, where it is usu
 ## FAQ
 
 **Q: What is a standard office chair weight limit?**
-A: Around 110kg for a typical task chair. UK office chairs are generally built to BS EN 1335, which designs the chair for a user of up to 110kg over an eight-hour day, and most listings state a maximum user weight of 110kg to 120kg. Some budget chairs are rated lower, down to about 80kg, so it is worth checking rather than assuming.
+A: There is no single limit. The British Standard for office work chairs, BS EN 1335, covers a user of up to 110kg over an eight-hour day, but each maker states its own maximum user weight. Some chairs list 150kg and others are rated lower, so check the listing rather than assuming.
 
 **Q: How strict are office chair weight limits?**
-A: Strict enough to take seriously. The number is an engineering limit, set by testing the weakest component to a load over many cycles with a safety margin built in, so passing it slightly on the odd occasion is not a sudden failure. But sitting at or above the rating day after day wears the cylinder and joints faster and usually voids the warranty, so treat the figure as a real ceiling and leave yourself some headroom.
+A: Strict enough to take seriously. The number is the most the maker says the chair should carry, and nothing on a listing tells you how much margin, if any, sits above it. Going over it can also affect the warranty, so treat the figure as a real ceiling and leave yourself some headroom.
 
 **Q: What makes an office chair hold more weight?**
 A: A stronger version of every part that carries the load. A reinforced gas cylinder, a metal five-star base instead of nylon, and sturdier frame and seat joints all raise what a chair can take, which is why a genuine heavy-duty rating is backed by a tougher test standard such as BS 5459-2 (150kg, 24-hour use) rather than resting on a number alone.

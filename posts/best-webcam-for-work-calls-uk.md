@@ -56,24 +56,24 @@ The Brio 100 is Logitech's smaller, simpler take on the same job, and it gets th
 
 ### 3. Anker PowerConf C200 2K Webcam (AI Noise-Cancelling Mics) - Best Premium
 
-**HSP Score: 8.3 / 10** - 2K resolution with AI noise-cancelling mics. The buy-once pick.
+**HSP Score: 8.8 / 10** - 2K resolution with AI noise-cancelling mics. The buy-once pick.
 
-Scorecard: Capability 8.9/10 - Versatility 8.0/10 - Build 8.9/10 - Value 8.0/10 - Fit 8.0/10
+Scorecard: Capability 9.4/10 - Versatility 8.5/10 - Build 8.9/10 - Value 8.5/10 - Fit 8.5/10
 
-Fit for this guide: Its 2K sharpness is mostly thrown away on a call, so the real upgrade here is the AI noise-cancelling of its mics.
+Fit for this guide: Its 2K sharpness is mostly thrown away on a call, but the noise-cancelling mics, autofocus and privacy cover all earn their place there.
 
-The step up here is the Anker C200, and it is worth being clear about what that step actually buys. Its headline feature is a 2K sensor, but a video call will not carry that extra detail to the far end however sharp your own side looks, so the resolution mostly benefits local recordings you make yourself. What does earn its place on a call is the AI noise-cancelling on its mics, which is designed to cut background noise so the person listening hears more of you and less of your room. The trade-off is that it drops the physical privacy shutter both Logitechs have, so covering the lens here means a stick-on cover or turning the camera to face the wall. Choose it if how you sound on a call matters to you more than another crisp face on the grid.
+The step up here is the Anker C200, and it is worth being clear about what that step actually buys. Its headline feature is a 2K sensor, but a video call will not carry that extra detail to the far end however sharp your own side looks, so the resolution mostly benefits local recordings you make yourself. What does earn its place on a call is the AI noise-cancelling on its mics, which is designed to cut background noise so the person listening hears more of you and less of your room. It also focuses automatically and has a sliding privacy cover built in, so the step up costs you neither. Choose it if how you sound on a call matters to you more than another crisp face on the grid.
 
 **Pros**
 - ✓ AI noise-cancelling on its mics, built to cut room noise for whoever is listening
 - ✓ A 2K sensor for sharp local recordings when you are not on a live call
 
 **Cons**
-- ✗ No physical privacy shutter, unlike both Logitechs, so covering the lens takes an add-on
+- ✗ Its mics still sit an arm's length from your mouth, so a headset does better on longer calls
 - ✗ Its 2K resolution is largely wasted on a call, which compresses the image anyway
 
 **Who it's for:** Anyone whose first priority is sounding clear to the other side, or who also records sharp local video off-call.
-**Who it's not for:** Anyone who wants a hardware lens cover, or who only ever joins live calls where the 2K never shows.
+**Who it's not for:** Anyone who only ever joins live calls, where the 2K never shows.
 
 [Check price](https://www.amazon.co.uk/dp/B09MFMTMPD?linkCode=ll2&tag=homesetuppicks-21)
 
@@ -81,18 +81,18 @@ The step up here is the Anker C200, and it is worth being clear about what that 
 
 ## Quick verdict
 
-For most work calls the camera we would fit is the **[Logitech C920S HD Pro Webcam (1080p, Autofocus, Privacy Shutter)](https://www.amazon.co.uk/dp/B07MM4V7NR?linkCode=ll2&tag=homesetuppicks-21)**: 1080p is all a call carries, and the C920S builds on it with a glass lens and two mics. If you want that same call-ready 1080p with fewer extras, the **[Logitech Brio 100 Full HD Webcam (1080p, Auto Light, Privacy Shutter)](https://www.amazon.co.uk/dp/B0CDGHRV61?linkCode=ll2&tag=homesetuppicks-21)** goes without the autofocus and the second mic. And if clean audio matters to you more than a slightly sharper picture, the **[Anker PowerConf C200 2K Webcam (AI Noise-Cancelling Mics)](https://www.amazon.co.uk/dp/B09MFMTMPD?linkCode=ll2&tag=homesetuppicks-21)** is the one to look at, though its 2K resolution and its missing hardware shutter both count against it for a call.
+For most work calls the camera we would fit is the **[Logitech C920S HD Pro Webcam (1080p, Autofocus, Privacy Shutter)](https://www.amazon.co.uk/dp/B07MM4V7NR?linkCode=ll2&tag=homesetuppicks-21)**: 1080p is all a call carries, and the C920S builds on it with a glass lens and two mics. If you want that same call-ready 1080p with fewer extras, the **[Logitech Brio 100 Full HD Webcam (1080p, Auto Light, Privacy Shutter)](https://www.amazon.co.uk/dp/B0CDGHRV61?linkCode=ll2&tag=homesetuppicks-21)** goes without the autofocus and the second mic. And if clean audio matters to you more than a slightly sharper picture, the **[Anker PowerConf C200 2K Webcam (AI Noise-Cancelling Mics)](https://www.amazon.co.uk/dp/B09MFMTMPD?linkCode=ll2&tag=homesetuppicks-21)** is the one to look at, though the extra resolution is lost on a call.
 
 ## What a work call actually needs from a camera
 
 1. **Resolution is the spec that sells cameras and the one a call throws away.** A meeting app compresses and downscales your video on the way out, so a 2K or higher sensor spends most of its detail before the call ever sends it. A clean 1080p image, which every pick here manages, is as much as the other side is going to see. Put the money on the lens, the focus and the light instead.
 2. **Field of view decides how much of your room turns up.** The C920S frames at 78 degrees, which holds one person without much of the wall behind them; the Brio 100 is tighter still at 58 degrees. Ultra-wide cameras that boast a big view are built for a group around a table, and on a solo desk they mostly invite the clutter behind you into the shot. Narrower is usually the friend of a tidy call.
-3. **Focus and light do more for how you look than megapixels.** Autofocus keeps you sharp as you move, which is the C920S's edge over the fixed-focus Brio 100. Auto light correction, which both Logitechs list, brightens the picture in a dim room, but it cannot add light that is not there, so a bright window behind you can still leave you in shadow. Lighting your face from the front does as much for a call as any camera setting, and a monitor light bar throwing its light onto the desk in front of you beats a lamp off to the side; our [monitor light bar guide](best-monitor-light-bar-uk.html) covers those.
-4. **The mic and the shutter are the two details people forget.** A webcam's own mics are fine for a quick call, but for anything longer a headset, a dedicated microphone or a hands-free [speakerphone](best-speakerphone-for-work-calls-uk.html) will sound better to whoever is on the other end, because the camera sits too far from your mouth. A physical privacy shutter, which the C920S and Brio 100 both have, is a surer way to be off camera than a software switch. And get the camera to eye level first: a webcam perched on a low laptop looks up at your chin. If your screen already sits on a stand or an arm, that is half solved, and our [monitor arm guide](best-monitor-arm-uk.html) covers getting the screen, and the camera on top of it, to the right height.
+3. **Focus and light do more for how you look than megapixels.** Autofocus keeps you sharp as you move; the C920S and the C200 have it and the Brio 100 does not. Auto light correction, which both Logitechs list, brightens the picture in a dim room, but it cannot add light that is not there, so a bright window behind you can still leave you in shadow. Lighting your face from the front does as much for a call as any camera setting, and a desk lamp you can aim at your face does that. A monitor light bar points down at the desk, so it is for the keyboard rather than your face; our [monitor light bar guide](best-monitor-light-bar-uk.html) covers those.
+4. **The mic and the shutter are the two details people forget.** A webcam's own mics are fine for a quick call, but for anything longer a headset, a dedicated microphone or a hands-free [speakerphone](best-speakerphone-for-work-calls-uk.html) will sound better to whoever is on the other end, because the camera sits too far from your mouth. A physical privacy shutter, which all three cameras here have, is a surer way to be off camera than a software switch. And get the camera to eye level first: a webcam perched on a low laptop looks up at your chin. If your screen already sits on a stand or an arm, that is half solved, and our [monitor arm guide](best-monitor-arm-uk.html) covers getting the screen, and the camera on top of it, to the right height.
 
 ## How we chose
 
-We started from the call, not the camera. Each pick had to answer one question: does it make you look and sound better on a work call, or does it only win a spec sheet? That is the test that set the order here, and it is why the camera with the biggest sensor lands third. None of the three has been on our own desks, so they are marked spec-checked rather than hands-on, and every figure comes from the maker's live listing read on the day, with nothing invented where a listing goes quiet. No maker paid to appear, and you will not see prices or star ratings on the page: they change too often for a page like this to keep up.
+We started from the call, not the camera. Each pick had to answer one question: does it make you look and sound better on a work call, or does it only win a spec sheet? That is the test that set the order here, and it is why the camera with the highest resolution does not come first. None of the three has been on our own desks, so they are marked spec-checked rather than hands-on, and every figure comes from the maker's live listing read on the day, with nothing invented where a listing goes quiet. No maker paid to appear, and you will not see prices or star ratings on the page: they change too often for a page like this to keep up.
 
 ## FAQ
 
@@ -106,7 +106,7 @@ A: Almost always. A laptop camera is a tiny sensor squeezed into a thin lid and 
 A: For short calls, yes. For anything longer, a headset or a dedicated microphone will sound clearer to the people listening, because a webcam's mics sit an arm's length from your mouth. Treat the camera as the picture and the audio as a separate decision.
 
 **Q: Do I need a privacy shutter?**
-A: It is reassuring rather than essential. A physical shutter, which the C920S and Brio 100 both have, blocks the lens itself, which many people trust more than a software "camera off". The Anker C200 leaves it out, so if that matters to you, factor in a stick-on cover.
+A: It is reassuring rather than essential. A physical shutter blocks the lens itself, which many people trust more than a software "camera off". All three cameras here have one built in.
 
 **Q: Will these work with Teams, Zoom and Google Meet?**
 A: Yes. All three connect over standard USB, and the main meeting apps let you choose your webcam in their camera settings on Windows or Mac.

@@ -37,11 +37,11 @@ Scorecard: Capability 8.9/10 - Versatility 8.5/10 - Build 9.4/10 - Value 8.5/10 
 
 Fit for this guide: The cordless everyday pick: it pairs to a laptop and phone at once and lasts a full day away from the lead.
 
-The Evolve2 65 cuts the cable without the usual Bluetooth faff. It ships with the Link 380 USB dongle, so the laptop connection is quick and stable, and it holds that link while it is also paired to your phone through multipoint, which means a mobile call can land without unpairing anything. Jabra rates it at up to 37 hours on a charge, comfortably a working week of calls between top-ups, and its three-microphone system keeps your voice clear to the far end. It is certified for Microsoft Teams, so the answer, end and mute controls drive the app directly. Rather than active noise cancellation it leans on passive isolation from its on-ear cushions, which dulls a steady background without cutting it. If you want to get up on calls or keep a phone and laptop live at once, this is the one.
+The Evolve2 65 cuts the cable without the usual Bluetooth faff. It ships with the Link 380 USB dongle, so the laptop connection is quick and stable, and it holds that link while it is also paired to your phone through multipoint, which means a mobile call can land without unpairing anything. Jabra rates it at up to 35 hours of talk time on a charge, or 24 with the busylight on, and its three-microphone system keeps your voice clear to the far end. It is certified for Microsoft Teams, so the answer, end and mute controls drive the app directly. Rather than active noise cancellation it leans on passive isolation from its on-ear cushions, which dulls a steady background without cutting it. If you want to get up on calls or keep a phone and laptop live at once, this is the one.
 
 **Pros**
 - ✓ Multipoint holds a laptop and a phone at once, so a mobile call does not mean re-pairing
-- ✓ Up to 37 hours of battery with a Link 380 USB dongle, cordless at the desk without a fiddly handshake
+- ✓ Up to 35 hours of talk time with the busylight off, and a Link 380 USB dongle that comes ready paired
 
 **Cons**
 - ✗ It uses passive isolation rather than active noise cancelling, so a steady background is dulled but not actively reduced
@@ -69,7 +69,7 @@ The Voyager Focus 2 is the one built for a room that is not quiet. Its listing t
 - ✓ A charge stand gives it a fixed spot on the desk to sit and top up between calls
 
 **Cons**
-- ✗ Check the listing for battery life before you count on it for a full day of calls
+- ✗ Poly quotes up to 25 hours of talk time with the noise cancelling off, but its data sheet gives 16 with it on
 - ✗ Like any wireless set it needs charging, and at an already quiet desk the noise cancelling earns little of its keep
 
 **Who it's for:** Anyone sharing a room or working somewhere with a steady background hum who wants it quietened while they call.
@@ -89,7 +89,7 @@ The headset aisle is sorted by feature count, which makes the most loaded one lo
 
 ## The upgrade the other end hears is the microphone
 
-It is easy to spend on the earcups and forget that, on a call, the part that changes other people's experience is the microphone. A laptop mic sits half a desk away and hauls in whatever else the room is doing, from the cooling fan to your own typing; a headset parks a dedicated mic a few centimetres from your lips, so your voice lands in front of that din instead of under it. A boom that reaches towards the mouth, like the ones on the H390 and the Voyager Focus 2, gets closest of all, and it is the single step the far end notices most. The Evolve2 65 keeps its mics in the earcup rather than on a boom, which looks tidier and still beats a laptop, just by a smaller margin. If being understood first time matters on your calls, weigh the mic before anything else on the sheet.
+It is easy to spend on the earcups and forget that, on a call, the part that changes other people's experience is the microphone. A laptop mic sits half a desk away and hauls in whatever else the room is doing, from the cooling fan to your own typing; a headset parks a dedicated mic a few centimetres from your lips, so your voice lands in front of that din instead of under it. A boom that reaches towards the mouth, which all three headsets here have, gets closest of all, and it is the single step the far end notices most. On the Evolve2 65 the boom is also the mute control: raise it to mute, lower it to talk. If being understood first time matters on your calls, weigh the mic before anything else on the sheet.
 
 ## What active noise cancelling does, and what it doesn't
 
@@ -101,7 +101,7 @@ Three smaller specs settle the rest. Multipoint lets a headset hold a connection
 
 ## How we chose
 
-We judged them against a single working day of wall-to-wall calls at one home desk, with two questions: which headset is the least bother to live with, and which lands your voice most cleanly for whoever is listening. Answer those and a thin feature list stops being a weakness: it is the whole reason the wired H390 leads for a fixed desk, while the Voyager Focus 2 only comes into its own once the room behind you is actually noisy. As for how we know: we have not had any of these on our heads, so all three are spec-checked rather than tested in person. Every figure is lifted from the maker's own listing, and any detail a listing skips we leave blank rather than invent. Nobody paid to be here. There are no pound prices or star counts in the copy either, because both move around far too much for a number typed in today to still be right in a month. What a headset settles is only the sound at your own ears. The picture is a separate buy, handled in our [webcam guide](best-webcam-for-work-calls-uk.html); for a still sharper voice, a dedicated [desk microphone](best-usb-microphone-for-home-office-uk.html) goes further than any earcup mic; and for a private room where nothing clamped to your ears appeals, a [speakerphone](best-speakerphone-for-work-calls-uk.html) carries the call out loud.
+We judged them against a single working day of wall-to-wall calls at one home desk, with two questions: which headset is the least bother to live with, and which lands your voice most cleanly for whoever is listening. Answer those and a thin feature list stops being a weakness: it is the whole reason the wired H390 leads for a fixed desk, while the Voyager Focus 2 only comes into its own once the room behind you is actually noisy. As for how we know: we have not had any of these on our heads, so all three are spec-checked rather than tested in person. Every figure is lifted from the maker's own listing, and any detail a listing skips we leave blank rather than invent. Nobody paid to be here. There are no pound prices or star counts in the copy either, because both move around far too much for a number typed in today to still be right in a month. A headset covers both how you hear and how you sound. The picture is a separate buy, handled in our [webcam guide](best-webcam-for-work-calls-uk.html); for a still sharper voice, a dedicated [desk microphone](best-usb-microphone-for-home-office-uk.html) goes further than any earcup mic; and for a private room where nothing clamped to your ears appeals, a [speakerphone](best-speakerphone-for-work-calls-uk.html) carries the call out loud.
 
 ## FAQ
 
@@ -115,7 +115,7 @@ A: A desk you sit at all day rarely needs wireless. Plug a wired headset in and 
 A: Not to the person you are calling. ANC takes the edge off a constant drone for you, the wearer, so you hear less of the room while you talk; how you come across at the other end is the mic's doing entirely. If your calls are hard to follow, look at mic quality and placement first. The two kinds of noise cancelling on a headset get muddled constantly, so if the spec sheets have you second-guessing, our [ANC versus a noise-cancelling mic explainer](headset-anc-vs-noise-cancelling-mic-explained.html) sorts out which word does which job.
 
 **Q: What is multipoint, and do I need it?**
-A: It is the trick that keeps a wireless headset talking to two devices together, typically a work laptop and your own phone, so an incoming mobile call lands without you unpairing and pairing again. If you take calls on both at your desk it is a real convenience; if everything runs through the laptop you will not miss it. Of these three, the Evolve2 65 is the one we can confirm has it; if you need it on the Voyager, check its listing.
+A: It is the trick that keeps a wireless headset talking to two devices together, typically a work laptop and your own phone, so an incoming mobile call lands without you unpairing and pairing again. If you take calls on both at your desk it is a real convenience; if everything runs through the laptop you will not miss it. Of these three, both wireless picks have it: the Evolve2 65 and the Voyager Focus 2 can each hold two devices at once.
 
 **Q: Will any of these just work with Teams, Zoom and Meet?**
 A: Yes. Any meeting app treats a headset as a plain audio input, picked up over its USB lead or Bluetooth link the moment you plug in or pair, with nothing to install. What certification changes is the buttons: a Teams or Meet badge wires the headset's answer, end and mute keys into that one app. Both wireless picks here hold the Microsoft Teams badge. Skip the badge and the call sounds identical; you simply mute from the meeting window rather than from the earcup.

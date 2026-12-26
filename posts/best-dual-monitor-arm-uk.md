@@ -113,7 +113,7 @@ These are spec-checked picks: we have not mounted any of the three ourselves. We
 A: Usually yes, as long as each screen sits inside the arm's stated size range and under its per-arm weight rating on its own. A matched pair is routine on all three picks; mixing a small panel with a much larger one only works on the arm whose range reaches the bigger screen, which here means the overall BONTEC or the Fellowes, both listed for 32 inch screens. Confirm whether the BONTEC's 9kg max load is per arm or for both screens before you pair a heavy large panel with a second one.
 
 **Q: Do both my monitors need the same VESA pattern?**
-A: Each monitor just needs one of the patterns the arm supports (75x75 or 100x100 on these picks); the two screens do not have to match each other. Check the back of each monitor for the four-hole square, or search its model number plus "VESA". A screen with no holes needs its maker's adapter plate first.
+A: Each monitor just needs one of the patterns the arm supports (75x75 or 100x100 on these picks); the two screens do not have to match each other. Check the back of each monitor for the four-hole square, or search its model number plus "VESA". A screen with no holes needs an adapter bracket first, bought separately.
 
 **Q: Does a two-screen setup need extra cable management?**
 A: A second screen adds another set of power and video cables across the desk, so check whether a mount's listing mentions cable routing down the pole, and plan on clips or a tray if it does not. Our [desk mat and cable management guide](best-desk-mat-and-cable-management-uk.html) covers the rest of the run.
@@ -122,7 +122,7 @@ A: A second screen adds another set of power and video cables across the desk, s
 A: A dual clamp grips the same kind of edge a single arm needs, but it carries both screens together, so a flimsy or very thin top feels that combined load. Glass tops, very thick edges and spots over a support beam are the usual blockers; a grommet mount through a cable hole is the fallback where the listing includes one. Our [desk-fit guide](monitor-arm-desk-fit-explained.html) measures it properly.
 
 **Q: What if one of my monitors is heavier than the other?**
-A: That is fine as long as the heavier screen is under the per-arm rating on its own, because each arm carries its own screen rather than sharing a load. Set the tension on each arm to its screen; a lighter panel on the other side simply needs less.
+A: That is fine as long as the heavier screen is under the per-arm rating on its own, because each arm carries its own screen rather than sharing a load. If the arms have tension screws, set each one to its own screen the way the manual says.
 
 **Q: Should I get a dual arm or two single arms?**
 A: A dual arm on one pole keeps a tidy centre and takes one clamp point; two single arms give each screen its own base and a wider total spread, but use two clamp points and cost more. For a standard side-by-side pair, one dual mount is the simpler and cheaper route. Our [single monitor arm guide](best-monitor-arm-uk.html) covers the one-screen case.

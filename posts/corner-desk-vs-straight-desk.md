@@ -2,7 +2,7 @@
 
 ## When a straight desk is the safe default
 
-A straight desk is the shape that asks the least of your room. It stands against one wall, takes the smallest footprint of the three desk shapes, and drops into almost any layout without you planning the room around a corner or an awkward angle. The desk maker VersaDesk puts its case plainly: a straight desk fits "cleanly against a wall", takes "the smallest footprint of the three shapes", and works "in almost any room layout without forcing you to plan around a corner or an awkward angle". It also suits a single screen or a laptop, where the work sits in front of you and nothing has to wrap around you. For a small home office that might one day become a nursery, a guest room or a shared space, that modest footprint is what keeps your choices open.
+A straight desk is the shape that asks the least of your room. It stands against one wall, takes the smallest footprint of the three desk shapes, and drops into almost any layout without you planning the room around a corner or an awkward angle. The desk maker VersaDesk puts its case plainly: a straight desk fits "cleanly against a wall", takes "the smallest footprint of the three shapes", and works "in almost any room layout". It also suits a single screen or a laptop, where the work sits in front of you and nothing has to wrap around you. For a small home office that might one day become a nursery, a guest room or a shared space, that modest footprint is what keeps your choices open.
 
 ## What a corner desk actually changes
 

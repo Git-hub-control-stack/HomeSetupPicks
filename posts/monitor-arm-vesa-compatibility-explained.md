@@ -4,7 +4,7 @@
 
 The mounting pattern on the back of a monitor is not something each maker invents. It is a published standard, VESA's Flat Display Mounting Interface, so an arm built by one company and a screen built by another are drawn to the same measurements and simply meet. That is why you can bolt a no-name arm to a Dell or a Samsung without either one knowing about the other.
 
-For a desktop monitor the pattern is a square of four threaded holes, and it comes in two sizes: 75 mm to a side or 100 mm to a side. The standard scales up from there, into wider multi-hole patterns meant for larger displays and televisions, but the desk end of it is those two small squares. VESA sorts displays by size and weight, and an ordinary desktop monitor, weighing up to about 14 kg, sits in the band that uses the small four-hole square. So the real question behind "is my monitor VESA compatible" is "does it sit in that mainstream band", and almost every screen bought for a desk does.
+For a desktop monitor the pattern is a square of four threaded holes, and it comes in two sizes: 75 mm to a side or 100 mm to a side. The standard scales up from there, into wider multi-hole patterns meant for larger displays and televisions, but the desk end of it is those two small squares. VESA sorts displays by size and weight, and its four-hole band for desktop screens runs from 12 to 22.9 inches and up to 14 kg. Larger desktop monitors often carry the same small square, but the standard has other patterns at those sizes, so look at the back of yours rather than assume.
 
 ## Finding the pattern on the back of your screen
 
@@ -26,7 +26,7 @@ Two honest cautions come with that route. The adapter is its own purchase, not a
 
 ## Clamp or grommet: the desk has to fit too
 
-Fit is not only about the monitor. An arm has to grab the desk, and it does that one of two ways, so the desk gets a vote as well. A clamp pinches the desk edge between a top plate and a screw pad from below, which suits most desks that have a free, solid edge a few centimetres deep. A grommet mount instead drops a bolt through a hole in the desktop and tightens underneath, which is the answer when the edge will not take a clamp, because it is pushed against a wall, thicker than the clamp opens, or a sheet of glass a clamp would strain.
+Fit is not only about the monitor. An arm has to grab the desk, and it does that one of two ways, so the desk gets a vote as well. A clamp pinches the desk edge between a top plate and a screw pad from below, which suits most desks that have a free, solid edge a few centimetres deep. A grommet mount instead drops a bolt through a hole in the desktop and tightens underneath, which is the answer when the edge will not take a clamp, because it is pushed against a wall or thicker than the clamp opens. Glass is different: it needs an arm whose maker names glass support.
 
 Better arms list both fittings and include the parts for each; a cheaper one may name only the clamp. It is worth checking which one your desk needs before you order, because the wrong fitting means the arm turns up and will not go on at all. Our [guide to whether an arm fits your desk](monitor-arm-desk-fit-explained.html) measures the edge out in full and covers glass tops and the grommet route. If lifting the screen off its stand leaves a tangle of cable on show, which it usually does, the tidy-up is its own small job that our [desk mat and cable management guide](best-desk-mat-and-cable-management-uk.html) covers.
 

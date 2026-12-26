@@ -35,7 +35,7 @@ The Woozoo is the fan most home offices should start with, because it cools the 
 
 Scorecard: Capability 8.5/10 - Versatility 8.0/10 - Build 8.5/10 - Value 8.9/10 - Fit 8.5/10
 
-Fit for this guide: The only pick here with a published quiet figure, EasyAcc's 25 decibels, running off USB, though just two speeds and a hand-tilted head.
+Fit for this guide: The lowest noise rating of the two, EasyAcc's 25 decibels, running off USB, though just two speeds and a hand-tilted head.
 
 Where the EasyAcc parts from the Woozoo is purpose: it is a personal fan, not a room one. EasyAcc lists a 9-inch USB desk fan with two speeds and a head that tilts through 180 degrees, so you aim it at yourself rather than sweep it across a room. What earns it the budget slot is the number on the box: EasyAcc rates it at 25 decibels, lower than the Woozoo's 35, so on paper it is the quieter of the two at its gentlest. As with any fan that figure comes with no speed attached, so read it as the floor it can reach rather than the level it runs at all day, and with two speeds rather than ten there is less room to trim the breeze. It runs off USB, which means a spare port or a plug adapter rather than its own mains lead.
 

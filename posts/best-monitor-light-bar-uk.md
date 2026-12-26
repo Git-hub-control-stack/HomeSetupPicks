@@ -111,7 +111,7 @@ A: They are two names for the same measure: how accurately a light shows colour 
 A: The auto-dimming is genuinely handy, and since every bar here has it, it is not a tie-breaker between them. The motion sensor on the premium is the smaller extra, switching the bar off when you leave and on when you return. Neither makes the light better or the colour truer, so weigh both as convenience rather than a reason to pay more.
 
 **Q: Will a light bar fit my monitor?**
-A: They sit on the top edge of the screen, so fit comes down to your monitor's top edge and, on a curved screen, how far the curve pulls the ends of a straight bar away from the panel. All three here publish their own length, 45cm, 50cm and 52cm, so you can hold that against the width of your screen. Of the three, only the ScreenBar Pro's listing names curved monitors, and none publishes a bezel figure we could verify, so the bar's own listing is where to check before ordering.
+A: They sit on the top edge of the screen, so fit comes down to your monitor's top edge and, on a curved screen, how far the curve pulls the ends of a straight bar away from the panel. All three here publish their own length, 45cm, 50cm and 52cm, so you can hold that against the width of your screen. Of the three, only the ScreenBar Pro's listing names curved monitors. Measure the thickness of your monitor before ordering. BenQ gives 1cm to 3cm for the ScreenBar and 0.43cm to 6.5cm for the Pro. We found no figure for the Quntis.
 
 **Q: Can I use a light bar with a monitor arm?**
 A: Yes, and little changes: the bar sits on the monitor rather than on the desk, so it travels with the screen whenever you move the [arm](best-monitor-arm-uk.html). Get the arm's fit right first, since it is the thing carrying both.

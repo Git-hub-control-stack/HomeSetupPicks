@@ -6,7 +6,7 @@ The choice is really about what the chair's back and seat are made from, and the
 
 ## Airflow and warmth
 
-Breathability is the one trait mesh has that a padded seat cannot copy. Because the weave is open, room air moves through a mesh back rather than being trapped against you, so it never builds the warmth a solid panel holds. Foam under cloth does the reverse and keeps heat in, which is cosy in a cold box room in January and sticky in a warm loft in July. Which of those suits you is the buying fork our [office chair guide](best-office-chair-under-300-uk.html) works through pick by pick, so this page leaves that call there and sticks to how the two materials behave once the chair is yours.
+Breathability is the one trait mesh has that a padded seat cannot copy. Because the weave is open, room air moves through a mesh back rather than being trapped against you, so it holds less warmth than a solid panel. Foam under cloth does the reverse and keeps heat in, which is cosy in a cold box room in January and sticky in a warm loft in July. Which of those suits you is the buying fork our [office chair guide](best-office-chair-under-300-uk.html) works through pick by pick, so this page leaves that call there and sticks to how the two materials behave once the chair is yours.
 
 ## Cleaning and everyday upkeep
 
@@ -14,7 +14,7 @@ This is where the two part company most clearly, and it rarely makes the spec sh
 
 ## How each one ages
 
-Both materials wear, just in different ways, and the quality inside each matters more than the material name. Fabric wears by abrasion, and the UK measure for that is the Martindale rub test, which rubs a swatch against an abrasive surface until it shows wear. The fabric retailer The Millshop Online puts office and other heavy seating in the "30,000+ rubs" band, with ordinary household chairs and sofas lower at 15,000 to 25,000, so a Martindale figure on a chair meant for all-day use is a number worth looking for on the listing. Beyond abrasion, fabric can pill into little bobbles and fade in a sunny window over the years. Mesh ages differently: a cheap panel can slacken or fray at the front seat edge where your legs press, while a good one holds its tension and is often warrantied for the best part of a decade. A PU skin can crack or peel once the surface hardens. So which one lasts is answered less by mesh-or-fabric than by how well the particular chair is put together.
+Both materials wear, just in different ways, and the quality inside each matters more than the material name. Fabric wears by abrasion, and the UK measure for that is the Martindale rub test, which rubs a swatch against an abrasive surface until it shows wear. The fabric retailer The Millshop Online puts office and other heavy seating in the "30,000+ rubs" band, with ordinary household chairs and sofas lower at 15,000 to 25,000, so a Martindale figure on a chair meant for all-day use is a number worth looking for on the listing. Beyond abrasion, fabric can pill into little bobbles and fade in a sunny window over the years. Mesh ages differently: a cheap panel can slacken or fray at the front seat edge where your legs press, while a good one holds its tension. Warranties vary, so check the length on the listing: SIHOO gives three years on its full-mesh M57. A PU skin can crack or peel once the surface hardens. So which one lasts is answered less by mesh-or-fabric than by how well the particular chair is put together.
 
 ## Colour, weight and the room
 
@@ -26,7 +26,7 @@ Fabric wins on looks if that matters to you, because it comes in a wide run of c
 A: Mesh is, comfortably. A mesh panel wipes down with a damp cloth, as does a faux-leather seat, so spills and dust come off in seconds. Woven fabric absorbs dust, crumbs and spills and holds smells, so it wants vacuuming now and then and spot-cleaning before a spill sets. If the chair sits in a kitchen-diner or you often eat at the desk, the wipe-clean materials save you the most bother.
 
 **Q: Which lasts longer, mesh or fabric?**
-A: It turns on how well the chair is built more than on the material. For a fabric chair, the thing to check is its Martindale rub rating, where office-grade seating is usually 30,000 rubs or more, and fabric can also pill and fade over the years. A good mesh panel holds its tension for a long time and is often warrantied for close to a decade, though a cheap one can sag or fray at the seat edge. Judge the specific chair, not the badge on it.
+A: It turns on how well the chair is built more than on the material. For a fabric chair, the thing to check is its Martindale rub rating, where office-grade seating is usually 30,000 rubs or more, and fabric can also pill and fade over the years. A good mesh panel holds its tension for a long time, though a cheap one can sag or fray at the seat edge, so check how long the warranty runs. Judge the specific chair, not the badge on it.
 
 **Q: Can you get a chair that is both mesh and fabric?**
 A: Yes, and it is common: a great many chairs pair a mesh back for airflow with a padded, fabric-topped seat for a softer sit. If that is what you want, read the listing closely, because a chair labelled "mesh" may only use it on the backrest while the seat is foam. Knowing which part is which keeps the chair from surprising you when it arrives.

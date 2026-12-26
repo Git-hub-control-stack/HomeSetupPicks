@@ -47,7 +47,7 @@ This is the flat mat for someone who wants more floor underfoot and a thickness 
 **Pros**
 - ✓ Padded, with a non-slip underside
 - ✓ About 51cm x 99cm in the size we checked, so much more room to move than on the Duronic
-- ✓ The only one of the three with a thickness we can quote: 3/4 inch, which is 19mm
+- ✓ A stated thickness of 3/4 inch, which is 19mm
 
 **Cons**
 - ✗ The listing does not call it waterproof, so a proper spill needs mopping up quickly
@@ -68,14 +68,14 @@ Scorecard: Capability 8.5/10 - Versatility 8.0/10 - Build 8.0/10 - Value 8.5/10 
 
 Fit for this guide: A contoured, non-flat surface for people who like to keep changing stance, less suited to staying planted for focused desk work.
 
-This is the one for people who cannot stand still, and would rather not. Ergodriven sells the Topo Comfort Mat as a non-flat standing table mat, a contoured surface that keeps your stance changing while you are up. Its material is PU, short for polyurethane, but nothing we have read says how dense that PU is, and PU covers everything from soft foam to a firm skin, so we will not promise it outlasts the two foam mats. The listing also gives no size or thickness, so if floor space is tight, check the measurements on the product page before you order. Buy it for the movement, not as a plain cushion to stand still on.
+This is the one for people who cannot stand still, and would rather not. Ergodriven sells the Topo Comfort Mat as a non-flat standing table mat, a contoured surface that keeps your stance changing while you are up. Ergodriven describes the Topo as polyurethane foam and gives no density figure on its product page, so we will not promise it outlasts the two flat mats. The Amazon listing gives no size, but Ergodriven's own page puts the standard Topo at roughly 74cm by 67cm. It also sells a smaller Topo Mini, so check which one you are ordering. Buy it for the movement, not as a plain cushion to stand still on.
 
 **Pros**
 - ✓ A contoured terrain surface built for shifting your stance while you stand
 - ✓ Sold specifically as a standing desk mat
 
 **Cons**
-- ✗ The listing states no size or thickness, so you have to find the footprint elsewhere
+- ✗ Up to 69mm high at its tallest point, so it is a bigger step up than a flat mat
 - ✗ The terrain is the point, so it is not the mat for standing still in one spot
 
 **Who it's for:** Restless standers and anyone who likes to actively move about on their feet while they work.
@@ -95,7 +95,7 @@ Here is the part the listings gloss over. Most cheap standing mats are foam, eit
 
 ## Standing desk mat thickness: what the number tells you
 
-Thickness gets quoted like a headline number, and on its own it is close to meaningless. Of the three picks, we have a stated figure for only one: the Sky Solutions, sold as 3/4 inch, which is 19mm. What each mat is made of matters more than that number. A thick slab of cheap foam that crushes flat under your weight supports you less than a thinner mat in a resilient material that holds its shape, so read thickness and material together, never thickness alone. Very soft, thick foam can also feel less steady, because you sink further into it with every shift of weight. Too thin and there is little to it. The Topo's listing gives no thickness, and we have not found one for the Duronic.
+Thickness gets quoted like a headline number, and on its own it is close to meaningless. Two of the three picks have a stated figure: the Sky Solutions is sold as 3/4 inch, which is 19mm, and Ergodriven puts the flatter part of the Topo at about 22mm. What each mat is made of matters more than that number. A thick slab of cheap foam that crushes flat under your weight supports you less than a thinner mat in a resilient material that holds its shape, so read thickness and material together, never thickness alone. Very soft, thick foam can also feel less steady, because you sink further into it with every shift of weight. Too thin and there is little to it. We have not found a thickness for the Duronic.
 
 ## What size standing desk mat do you need?
 
@@ -111,7 +111,7 @@ Two unglamorous details separate a mat you keep from one you kick into a corner.
 
 ## How we chose
 
-We split the shortlist by shape first: two flat mats that differ day to day, one compact and waterproof, one longer, plus a single terrain mat. Every feature and figure we name comes from the product's listing or its maker's own product page; where a listing is vague, as the Topo's is on size, we say so rather than guess a figure. None of the three has been on our own floor, so they are spec-checked rather than hands-on, and each call rests on what the mat is made of and how it is put together. We only looked at mats you can order through Amazon UK, so a mat sold only through its maker's own shop is not here. Prices and star ratings are left off, since both move from week to week.
+We split the shortlist by shape first: two flat mats that differ day to day, one compact and waterproof, one longer, plus a single terrain mat. Every feature and figure we name comes from the product's listing or its maker's own product page; where a listing leaves out a size or a thickness, we say so rather than guess a figure. None of the three has been on our own floor, so they are spec-checked rather than hands-on, and each call rests on what the mat is made of and how it is put together. We only looked at mats you can order through Amazon UK, so a mat sold only through its maker's own shop is not here. Prices and star ratings are left off, since both move from week to week.
 
 ## FAQ
 

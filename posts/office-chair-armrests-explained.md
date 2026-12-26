@@ -10,7 +10,7 @@ The check takes a tape measure and two numbers. The first is the height of your 
 
 "Has it got arms" is the wrong question. "What do the arms do" is the one that decides it, and there are only a handful of answers.
 
-- Fixed arms do not move at all. They are the cheapest to make and the most likely to fail the desk check, because there is no way to drop them under a high desk or a tray.
+- Fixed arms do not move at all. They are the cheapest to make and the most likely to fail the desk check, because there is no way to drop them under a low desk edge or a tray.
 - Height-adjustable arms slide up and down, so you can set them under the desk edge or up to meet your forearms. The more elaborate ones also shift forward and back or pivot inward; the mesh chair in [our office chair guide](best-office-chair-under-300-uk.html) moves its arms in three of those planes.
 - Flip-up arms fold straight up, so the chair slides fully under the desk when you stand. That is why they turn up on compact chairs built for tight rooms.
 - Removable arms unbolt and come off for good, a one-time decision rather than a daily one.
@@ -20,14 +20,14 @@ None of these is "the ergonomic type" in the abstract. The right one is whicheve
 
 ## What the arms are for once they fit
 
-Armrests are somewhere to rest your forearms in the gaps, when your hand is on the mouse rather than mid-sentence on the keyboard. The checklist spells that out in its section on the mouse, asking "Is there support for the device user's wrist and forearm?" and answering that "Support can be gained from, for example, the desk surface or arm of a chair. If not, a separate supporting device may help." So a chair arm is one route to that support, the desk edge is another, and a [wrist rest](best-wrist-rest-uk.html) is the separate supporting device the checklist points to when neither reaches.
+Armrests are somewhere to rest your forearms in the gaps, when your hand is on the mouse rather than mid-sentence on the keyboard. The checklist spells that out in its section on the mouse, asking "Is there support for the device user's wrist and forearm?" and answering that "Support can be gained from, for example, the desk surface or arm of a chair. If not, a separate supporting device may help." So a chair arm is one route to that support, the desk edge is another, and a [wrist rest](best-wrist-rest-uk.html) is one kind of separate supporting device you could use when neither reaches.
 
 What the arms do not do is set your working height. That is the seat's job: you bring the chair up until your forearms sit level with the desk, and only then raise the arms to meet them. If you skip ahead and set the arms before the seat, they land in the wrong place the instant the seat moves, so [set the seat height first](office-chair-height-explained.html) and treat the arms as the last adjustment, not the first.
 
 ## FAQ
 
 **Q: Do you really need armrests on an office chair?**
-A: No, not as a rule. Armrests give your forearms somewhere to rest when your hands are off the keyboard, but the HSE's checklist is clear that arms which stop you pulling up to the desk do more harm than good. A chair with the right seat and back and no arms, or arms you would only fold away, is a sound choice rather than a compromise, and often the better one on a small or shallow desk.
+A: No, not as a rule. Armrests give your forearms somewhere to rest when your hands are off the keyboard, but the HSE's checklist warns that they can stop you getting close enough to the desk to work comfortably. A chair with the right seat and back and no arms, or arms you would only fold away, is a sound choice rather than a compromise, and often the better one on a small or shallow desk.
 
 **Q: Which armrest type is best?**
 A: There is no single best type, only the one that clears your desk and suits how you work. Height-adjustable arms suit most desks because you can drop them under the edge; flip-up arms suit a small room because the chair slides fully away; no arms suit a shallow desk where anything fixed would catch. Measure your desk-edge height against the arm's lowest setting and let that decide, not a count of features on the listing.

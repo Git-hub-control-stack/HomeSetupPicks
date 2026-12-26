@@ -2,7 +2,7 @@
 
 ## Lifting weight is not the same as holding it
 
-A standing desk gives you two different numbers to think about, even when the listing prints only one. There is the weight the frame can hold while it sits still, and there is the weight its motors can raise and lower. Those are not the same job, and the figure makers put front and centre is usually the first one. FlexiSpot's own spec for the E7 frame, for instance, calls its capacity a "payload static" of 125 kg, and the word that matters there is static: it is measured with the desk standing still and the load spread evenly across the top.
+A standing desk gives you two different numbers to think about, even when the listing prints only one. There is the weight the frame can hold while it sits still, and there is the weight its motors can raise and lower. Those are not the same job, and the figure a maker puts front and centre can be the first one. FlexiSpot's page for the E7 Pro frame, for instance, headlines a 573 lb load capacity, about 260 kg, but its spec list splits that into 573 lb static and 396 lb dynamic, about 180 kg. The dynamic figure is the one for a desk that is moving.
 
 A desk that moves has the harder task. Raising a load against gravity, and doing it smoothly through the whole height range, asks more of the legs than holding that same load in one place, and it asks the most when the weight is bunched at one end rather than spread out. So read a static or maximum figure as a ceiling rather than a target. Load a desk to the number on the box and you have left the motors nothing in hand for the day you add a second monitor or a heavier screen.
 
@@ -10,7 +10,7 @@ A desk that moves has the harder task. Raising a load against gravity, and doing
 
 The way to use the number is to work out your own load and hold it against the rating, rather than trusting that a desk quoting a big figure will swallow anything. Add up the things that live on the surface: the desktop itself, if the maker's figure is for the bare frame, then your monitors, a monitor arm, a laptop, a dock and a lamp. Each of those prints its own weight on its own listing, so you are adding real figures rather than guessing at a total.
 
-It is worth checking the limits of the smaller things in that pile too, because the desk is not the only part with a rating. A monitor arm has a much lower ceiling of its own: the arm in our [monitor arm guide](best-monitor-arm-uk.html) is rated to hold 9 kg, so a heavy or oversized screen can be too much for the arm long before it troubles the desk. Read each component's number the same way you read the desk's, and let the strictest limit in the chain set what you can mount.
+It is worth checking the limits of the smaller things in that pile too, because the desk is not the only part with a rating. A monitor arm has a much lower ceiling of its own: the top pick in our [monitor arm guide](best-monitor-arm-uk.html) is rated to hold 9 kg, so a heavy or oversized screen can be too much for the arm long before it troubles the desk. Read each component's number the same way you read the desk's, and let the strictest limit in the chain set what you can mount.
 
 ## One motor or two, and where the load sits
 
